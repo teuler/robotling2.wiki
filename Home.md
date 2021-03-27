@@ -7,7 +7,9 @@ It features include:
 
 ## Content
 
-1. [Electronics](https://github.com/teuler/robotling2/wiki/Electronics)
+1. Mechanics
+2. [Electronics](https://github.com/teuler/robotling2/wiki/Electronics)
+3. PCBs
 
 ## Repository structure
 
