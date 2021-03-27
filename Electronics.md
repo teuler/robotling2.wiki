@@ -1,6 +1,9 @@
 ## Electronics board for the Robotling2
 
-...
+Top side of board (w/o Display Pack; see inset):
 
-[<img src="https://github.com/teuler/robotling2/blob/master/pictures/xxx.png" alt="Drawing" width="720"/>](https://github.com/teuler/hexbotling/blob/master/pictures/Hexbotling_board1_v1.png)
+[<img src="https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_a.png" alt="Drawing" width="720"/>](https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_a.png)
 
+Bottom side of board w/ RP2040 Pico:
+
+[<img src="https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_b.png" alt="Drawing" width="720"/>](https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_b.png)
