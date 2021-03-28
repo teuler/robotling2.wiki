@@ -22,7 +22,7 @@ The "Robotling2" is a small, simple 6-legged robot using the new Raspberry Pi mi
 ```
 ├───boards                         PCB as .fzz (Fritzing), BOM
 ├───code                           (Micro)Python code
-|    ├───robotling2                Firmware
+|    └───robotling2                Firmware
 ├───pictures                       Pictures for WiKi
 └───printed_parts                  Printed parts, .stl
 ```
