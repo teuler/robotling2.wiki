@@ -2,17 +2,14 @@
 
 The "Robotling2" is a small, simple 6-legged robot using the new Raspberry Pi microcontroller [RP2040](https://www.raspberrypi.org/documentation/rp2040/getting-started/) as brain. To move around, it uses a simplified tripod walk that requires only three servo motors - inspired by a 20 year old book called ["Insectronics"](https://www.amazon.com/Insectronics-Build-Walking-Robot-Robotics-ebook/dp/B000W10R32).
 
-
-[<img src="https://github.com/teuler/robotling2/blob/main/pictures/GIF_assembly.gif" alt="Drawing" width="720"/>](https://github.com/teuler/robotling2/blob/main/pictures/GIF_assembly.gif)
-
-https://github.com/teuler/robotling2/blob/main/pictures/GIF_assembly.gif
-
 Features:
 * Robotling2 PCB hosts a [RP2040 Pico](https://www.raspberrypi.org/documentation/rp2040/getting-started/), controls 3 servos and features a servo "port" with connectors for 3 analog sensors, 1 digital I/O, I²C and UART (all 5V-tolerant).
 * Optional color display ([Pico Display Pack](https://shop.pimoroni.com/products/pico-display-pack))
 * All parts 3D printed (except battery case)
 * Requires only 3 micro servos (e.g. Tower Pro MG90)
 * Runs on 2 AAA batteries
+
+[<img src="https://github.com/teuler/robotling2/blob/main/pictures/GIF_assembly.gif" alt="Drawing" width="720"/>](https://github.com/teuler/robotling2/blob/main/pictures/GIF_assembly.gif)
 
 ## Content
 
