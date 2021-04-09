@@ -34,7 +34,7 @@ Clone and prepare MicroPython:
    git submodule update --init
    git submodule update --init lib/tinyusb
    cd ../../mpy-cross
-   make
+   make -j 8
    ```
 
 Clone and prepare the Pimoroni repository:
