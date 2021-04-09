@@ -21,6 +21,7 @@ Clone and prepare the pico SDK:
    export PICO_SDK_PATH=~/pico/pico-sdk
    cd pico-sdk
    git submodule update --init
+   ```
 
 Clone and prepare MicroPython:
    ```
@@ -33,6 +34,7 @@ Clone and prepare MicroPython:
    git submodule update --init lib/tinyusb
    cd ../../mpy-cross
    make
+   ```
 
 Clone and prepare the Pimoroni repository:
    ```
