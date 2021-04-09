@@ -30,7 +30,7 @@ Clone and prepare MicroPython:
    git submodule update --init lib/tinyusb
    git submodule update --init lib/pico-sdk
    cd lib/pico-sdk
-   ### git submodule update --init
+   git submodule update --init
    git submodule update --init lib/tinyusb
    cd ../../mpy-cross
    make
