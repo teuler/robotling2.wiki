@@ -25,6 +25,7 @@ Clone and prepare the pico SDK:
 
 Clone and prepare MicroPython:
    ```
+   cd ~/pico
    git clone https://github.com/micropython/micropython
    cd micropython
    git submodule update --init lib/tinyusb
