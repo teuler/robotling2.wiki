@@ -58,14 +58,16 @@ These instructions were compiled from [here](https://github.com/v923z/micropytho
    git clone https://github.com/v923z/micropython-ulab ulab
    ```
 
-7. Build:
+7. Build the firmware:
    ```
    cd ~/pico/micropython/ports/rp2
    make clean
    make -j 8 USER_C_MODULES=../../../pimoroni-pico/micropython/modules/micropython.cmake
    ```
 
-8. To deploy the firmware, open a Windows explorer window:
+8. Deploy the firmware:
+
+   Open a Windows explorer window:
    ```
    explorer.exe .
    ```
