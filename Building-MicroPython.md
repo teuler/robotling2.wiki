@@ -1,1 +1,4 @@
-STart
+The following instructions briefly explain how to build the current MicroPython firmware for the [rp2040 Pico board](https://www.raspberrypi.org/documentation/rp2040/getting-started/) and include the [`ulab`](https://github.com/v923z/micropython-ulab) math/vector library and the libraries for the [pico display pack](https://shop.pimoroni.com/products/pico-display-pack) module. These instructions were compiled from [here](https://github.com/v923z/micropython-ulab#rp2-based-boards) and [here](https://github.com/pimoroni/pimoroni-pico/blob/main/setting-up-the-pico-sdk.md).
+
+
+ make -j 16 USER_C_MODULES=../../../pimoroni-pico/micropython/modules/micropython.cmake
