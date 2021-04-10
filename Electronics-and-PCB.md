@@ -1,6 +1,6 @@
-## Electronics board for the Robotling2
+## Electronics
 
-> Note: _The pictures show PCB version v0.2, which differs slightly from the current version (v0.3)._
+> Note: _The pictures show PCB version v0.2, which differs slightly from the current version v0.3 (see below)._
 
 Top side of board (w/o Display Pack; see inset):
 
@@ -10,4 +10,4 @@ Bottom side of board w/ RP2040 Pico:
 
 [<img src="https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_b_tn.jpg" alt="Drawing" width="720"/>](https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_b_tn.jpg)
 
-
+## PCB
