@@ -18,7 +18,7 @@ Connector | Description | MicroPython
 **J2** | Socket for a [5V step-up voltage converter](https://www.pololu.com/product/2562) module, which supplies all 5V functions on the board. |
 **J3** | Selects the voltage source for the Pico. With sensor port to the left, setting the jumper [oo]o connects the Pico to the 5V step-up voltage converter, o[oo] connects it directly to the battery |
 **M1,2,3** | Connectors for servos 1, 2 and 3, with `D` marking the digital signal (usually yellow) |
-**Sensor port** | From top left to bottom right: <br>(i) UART channel 1, <br>(ii) I²C, <br>(iii) analog-in channel 0, <br>(iv) analog-in channel 1, <br>(v) digital I/O pin, and (vi) analog-in channel 2. <br>Except for the I²C connector (which has a 3V line), all connectors feature 5V support and ground. | <br>`D4` (rx)<br>`D5` (tx)
+**Sensor port** | From top left to bottom right: <br>(i) UART channel 1, <br>(ii) I²C, <br>(iii) analog-in channel 0, <br>(iv) analog-in channel 1, <br>(v) digital I/O pin, and (vi) analog-in channel 2. <br>Except for the I²C connector (which has a 3V line), all connectors feature 5V support and ground. | <br>`D4`(rx), `D5`(tx) <br>`D0`(sda), `D1`(scl) 
 
 ## PCB
 
