@@ -43,12 +43,6 @@ These instructions were compiled from [here](https://github.com/v923z/micropytho
    ```
    cd ~/pico
    git clone https://github.com/pimoroni/pimoroni-pico.git
-
-   tom@MARVIN8:~/pico$ cd pimoroni-pico
-   tom@MARVIN8:~/pico/pimoroni-pico$ mkdir build
-   tom@MARVIN8:~/pico/pimoroni-pico$ cd build
-   tom@MARVIN8:~/pico/pimoroni-pico/build$ cmake ..
-   tom@MARVIN8:~/pico/pimoroni-pico/build$ make
    ```
 
 6. Clone the ulab repository into a subfolder of the Pimoroni folder :
