@@ -1,6 +1,6 @@
 ## Electronics
 
-> Note: _The pictures show PCB version v0.2, which differs slightly from the current version v0.3 (see below)._
+> Note: _The pictures show PCB version v0.2, which differs slightly from the current version v0.3 (see [below](https://github.com/teuler/robotling2/wiki/Electronics-and-PCB#pcb))._
 
 Top side of board (w/o Display Pack; see inset):
 
