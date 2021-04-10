@@ -28,8 +28,8 @@ The current version is v0.3, which is shown here:
 
 [<img src="https://github.com/teuler/robotling2/blob/main/pictures/robotling2_board_v3.png" alt="Drawing" width="720"/>](https://github.com/teuler/robotling2/blob/main/pictures/robotling2_board_v3.png)
 
-* v0.3 - Minor revisions
+* __v0.3 - Minor revisions__
   - Servo motor M3 nows uses pin 21 instead of pin 9, because pin 9 is affected by the pico display board (ie. the PWM control of the RGB LED; for details, see [here](https://github.com/pimoroni/pimoroni-pico/issues/119))
   - A new jumper (J3) allows to select from which voltage source the Pico is supplied - directly the battery or the 5V step-up converter. Supplying the Pico directly from 2 AAA batteries seem to have the disadvantage that even when the batteries are still quite o.k., voltage drops (e.g. by activating the motors) cause the Pico to reboot.
-* v0.2 - Initial release
+* __v0.2 - Initial release__
 
