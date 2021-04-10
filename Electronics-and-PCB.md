@@ -14,10 +14,11 @@ Bottom side of board w/ RP2040 Pico:
 
 Connector | Description | MicroPython
 --- | --- | ---
-**J1** | Selects the voltage source for the Pico. With sensor port to the left, setting the jumper [oo]o connects the Pico to the 5V step-up voltage converter, o[oo] connects it directly to the battery |
+**J1** | Battery connector (e.g. a 2x AAA battery pack) |
 **J2** | Socket for a [5V step-up voltage converter](https://www.pololu.com/product/2562) module, which supplies all 5V functions on the board. |
 **J3** | Selects the voltage source for the Pico. With sensor port to the left, setting the jumper [oo]o connects the Pico to the 5V step-up voltage converter, o[oo] connects it directly to the battery |
 **M1,2,3** | Connectors for servos 1, 2 and 3, with `D` marking the digital signal (usually yellow) |
+**Sensor port*** | From top left to bottom right: <br>(i) UART channel 1, <br>(ii) I²C, <br>(iii) analog-in channel 0, <br>(iv) analog-in channel 1, <br>(v) digital I/O pin, and (vi) analog-in channel 2. <br>Except for the I²C connector (which has a 3V line), all connectors feature 5V support and ground.
 
 ## PCB
 
