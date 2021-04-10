@@ -20,7 +20,7 @@ Connector | Description | MicroPython
 **M1,2,3** | Connectors for servos 1, 2 and 3, with `D` marking the digital signal (usually yellow) |
 **Sensor port** | From top left to bottom right: |
 <br> | (i) UART channel 1, <br>(ii) I²C, <br>(iii) analog-in channel 0, <br>(iv) analog-in channel 1, <br>(v) digital I/O pin, <br>(vi) analog-in channel 2 | `D4`(rx),`D5`(tx) <br>`D0`(sda),`D1`(scl) <br>`D26`(ADC0) <br>`D27`(ADC1) <br>`D3` <br>`D28`(ADC2) |
-<br> | Except for the I²C connector (which has a 3V line), all connectors feature 5V support and ground. | 
+<br> | Note that except for the I²C connector, which has a 3V line, all connectors feature 5V support and ground. | 
 
 ## PCB
 
