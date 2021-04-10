@@ -14,9 +14,8 @@ Robotling2 is a small, simple 6-legged robot using the new Raspberry Pi microcon
 ### Content
 
 1. Mechanics
-2. [Electronics](https://github.com/teuler/robotling2/wiki/Electronics)
-3. PCBs
-4. [Building MicroPython](https://github.com/teuler/robotling2/wiki/Building-MicroPython)
+2. [Electronics and PCB](https://github.com/teuler/robotling2/wiki/Electronics-and-PCB)
+3. [Building MicroPython](https://github.com/teuler/robotling2/wiki/Building-MicroPython)
 
 ## Repository structure
 
