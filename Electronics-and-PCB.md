@@ -24,6 +24,6 @@ The current version is v0.3, which is shown here:
 [<img src="https://github.com/teuler/robotling2/blob/main/pictures/robotling2_board_v3.png" alt="Drawing" width="720"/>](https://github.com/teuler/robotling2/blob/main/pictures/robotling2_board_v3.png)
 
 * v0.3 - Minor revisions
-  - ... 
+  - Servo motor M3 nows uses pin 21 instead of pin 9, because pin 9 is affected by the pico display board (ie. the PWM control of the RGB LED; for details, see [here](https://github.com/pimoroni/pimoroni-pico/issues/119))
 * v0.2 - Initial release
 
