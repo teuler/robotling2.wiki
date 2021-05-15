@@ -9,7 +9,8 @@ Robotling2 is a small, simple 6-legged robot using the new Raspberry Pi microcon
 * Board controls 3 servos and features a "sensor port" with connectors for 3 analog sensors (5V-tolerant), 1 digital I/O, I²C, and UART, as well as 5V and 3.3V power.
 * Fits an optional color display ([Pico Display Pack](https://shop.pimoroni.com/products/pico-display-pack))
 * All parts 3D printed (except battery case)
-* Requires only 3 micro servos (e.g. Tower Pro MG90) and runs on 2 AAA batteries
+* Requires only 3 micro servos (e.g. Tower Pro MG90) 
+* Runs on a ~1Ah 1-cell Lipo battery
 
 ### Content
 
