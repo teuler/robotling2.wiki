@@ -2,7 +2,7 @@
 
 Robotling2 is a small, simple 6-legged robot using the new Raspberry Pi microcontroller [RP2040](https://www.raspberrypi.org/documentation/rp2040/getting-started/) as brain. To move around, it uses a simplified tripod walk that requires only three servo motors - inspired by a 20 year old book called ["Insectronics"](https://www.amazon.com/Insectronics-Build-Walking-Robot-Robotics-ebook/dp/B000W10R32).
 
-[<img src="https://github.com/teuler/robotling2/blob/main/pictures/GIF3.gif" alt="Drawing" width="1024"/>](https://github.com/teuler/robotling2/blob/main/pictures/GIF3.gif)
+[<img src="https://github.com/teuler/robotling2/blob/main/pictures/GIF3.gif" alt="Drawing" width="720"/>](https://github.com/teuler/robotling2/blob/main/pictures/GIF3.gif)
 
 ### Features
 * Robotling2 PCB hosts a [RP2040 Pico](https://www.raspberrypi.org/documentation/rp2040/getting-started/)
@@ -14,7 +14,7 @@ Robotling2 is a small, simple 6-legged robot using the new Raspberry Pi microcon
 
 ### History
 
-For history, see release notes in [ReadMe]().
+For history, see release notes in [ReadMe](https://github.com/teuler/robotling2/blob/main/README.md).
 
 ### Content
 
