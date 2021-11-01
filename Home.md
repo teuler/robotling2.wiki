@@ -12,6 +12,14 @@ Robotling2 is a small, simple 6-legged robot using the new Raspberry Pi microcon
 * Requires only 3 micro servos (e.g. Tower Pro MG90) 
 * Runs on a ~1Ah 1-cell Lipo battery
 
+### History
+
+2021-11-01
+* New sensor head for Time-of-flight distance sensors by Pololu [#4064](https://www.pololu.com/product/4064/specs)
+
+2021-02-15 
+* Initial release
+
 ### Content
 
 1. Mechanics
