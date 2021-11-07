@@ -22,12 +22,14 @@ For history, see release notes in [ReadMe](https://github.com/teuler/robotling2/
 2. [Electronics and PCB](https://github.com/teuler/robotling2/wiki/Electronics-and-PCB)
 3. [Building MicroPython](https://github.com/teuler/robotling2/wiki/Building-MicroPython)
 
+
 ## Repository structure
 
 ```
 ├───boards                         PCB as .fzz (Fritzing), BOM as .pdf
-├───code                           (Micro)Python code
-|    └───robotling2                Firmware
+├───code                           
+|    ├───mmbasic                   MMBasic code
+|    └───micropython               MicroPython code
 ├───pictures                       Pictures for WiKi
 └───printed_parts                  Printed parts, .stl, .fcstd
 ```
