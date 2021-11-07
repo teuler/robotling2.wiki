@@ -28,21 +28,23 @@ Just for completeness, this is how the firmeware can be build under Windows 10's
    ```
    sudo apt install cmake gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib
    ```
-
-
-But this installs an old compiler version. Being usually a Windows person, I did not figure out to prevent this. Therefore, my awkward solution:
-sudo apt remove gcc-arm-none-eabi
-cd /opt
-sudo wget "https://developer.arm.com/-/media/Files/downloads/gnu-rm/10-2020q4/gcc-arm-none-eabi-10-2020-q4-major-x86_64-linux.tar.bz2"
-sudo tar -jxf gcc-arm-none-eabi-10-2020-q4-major-x86_64-linux.tar.bz2
-sudo rm gcc-arm-none-eabi-10-2020-q4-major-x86_64-linux.tar.bz2
-export PATH="/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:$PATH"
-
-Now the firmware can be build:
-cd ~/PicoMite/PicoMite
-mkdir build
-cd build
-cmake ..
-make PicoMite
+   However, this installs a compiler version that is too old and produces a `region RAM overflowed` error when trying to build PicoMite.
+   My awkward solution is as follows:
+   ```
+   sudo apt remove gcc-arm-none-eabi
+   cd /opt
+   sudo wget "https://developer.arm.com/-/media/Files/downloads/gnu-rm/10-2020q4/gcc-arm-none-eabi-10-2020-q4-major-x86_64-linux.tar.bz2"
+   sudo tar -jxf gcc-arm-none-eabi-10-2020-q4-major-x86_64-linux.tar.bz2
+   sudo rm gcc-arm-none-eabi-10-2020-q4-major-x86_64-linux.tar.bz2
+   export PATH="/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:$PATH"
+   ```
+3. Now the firmware can be build:
+   ```
+   cd ~/PicoMite/PicoMite
+   mkdir build
+   cd build
+   cmake ..
+   make PicoMite
+   ```
 
 
