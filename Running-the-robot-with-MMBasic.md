@@ -2,7 +2,14 @@
 
 [MMBasic](https://mmbasic.com/) is an implementation of Microsoft BASIC, which runs directly on a selection of microcontrollers, including the [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) featuring the rp2040 chip. The MMBasic interpreter was created by Geoff Graham; for the full story and detailed information on supported hardware see his [website](https://geoffg.net/). The ["PicoMite"](https://geoffg.net/picomite.html) is a Raspberry Pi Pico running an MMBasic version implemented by Geoff Graham and Peter Mather.
 
-MMBasic allows direcly accessing the microcontroller's hardware, supports many communication protocols, contains drivers for displays and SD cards, and is surprisingly fast. The PicoMite firmware is [open source](https://github.com/UKTailwind/PicoMite) and supported by an active [forum](http://www.thebackshed.com/forum/Microcontrollers). In addition, an excellent [manual](https://geoffg.net/Downloads/picomite/PicoMite_User_Manual.pdf) is available.
+MMBasic allows direcly accessing the microcontroller's hardware, supports many communication protocols, contains drivers for displays and SD cards, and is surprisingly fast. MMBasic features a built-in editor with syntax-colouring, which means all one needs to program is a terminal program, such as [TeraTerm](https://www.heise.de/download/product/tera-term-51776). The PicoMite firmware is [open source](https://github.com/UKTailwind/PicoMite) and supported by an active [forum](http://www.thebackshed.com/forum/Microcontrollers). In addition, an excellent [manual](https://geoffg.net/Downloads/picomite/PicoMite_User_Manual.pdf) is available.
+
+## MMBasic firmware
+
+How to load the MMBasic firmware onto the Pico is described in the [manual](https://geoffg.net/Downloads/picomite/PicoMite_User_Manual.pdf). Therefore, here only a few hints that I found useful:
+
+- Before loading the PicoMite firmware onto a microcontroller that contains a different firmware (e.g. MicroPython), it can be useful to first "nuke" the controller, meaning to [reset the flash completely](https://www.raspberrypi.com/documentation/microcontrollers/raspberry-pi-pico.html#resetting-flash-memory).
+
 
 
 https://www.pololu.com/product/4064
