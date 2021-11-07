@@ -20,7 +20,9 @@ For history, see release notes in [ReadMe](https://github.com/teuler/robotling2/
 
 1. Mechanics
 2. [Electronics and PCB](https://github.com/teuler/robotling2/wiki/Electronics-and-PCB)
-3. [Building MicroPython](https://github.com/teuler/robotling2/wiki/Building-MicroPython)
+3. Software  
+3.1 [MMBasic](https://github.com/teuler/robotling2/wiki/Running-the-robot-with-MMBasic)  
+3.2 [Building MicroPython for the Pico](https://github.com/teuler/robotling2/wiki/Building-MicroPython) 
 
 
 ## Repository structure
