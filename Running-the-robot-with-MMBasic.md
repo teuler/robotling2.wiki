@@ -16,7 +16,7 @@ How to load the MMBasic firmware onto the Pico is described in the [manual](http
 Just for completeness, this is how the firmeware can be build under Windows 10's Linux Subsystem (Ubuntu 20.04).
 
 1. Cloning `PicoMite` and the Pico-SDK:
-   '''
+   ```
    git clone https://github.com/teuler/PicoMite.git
    cd PicoMite
    git clone https://github.com/raspberrypi/pico-sdk.git
