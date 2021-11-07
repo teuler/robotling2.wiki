@@ -9,7 +9,7 @@ MMBasic allows direcly accessing the microcontroller's hardware, supports many c
 How to load the MMBasic firmware onto the Pico is described in the [manual](https://geoffg.net/Downloads/picomite/PicoMite_User_Manual.pdf). Therefore, here only a few hints that I found useful:
 
 - Before loading the PicoMite firmware onto a microcontroller that contains a different firmware (e.g. MicroPython), it can be useful to first "nuke" the controller, meaning to [reset the flash completely](https://www.raspberrypi.com/documentation/microcontrollers/raspberry-pi-pico.html#resetting-flash-memory).
-- When updating the MMBasic firmware, simply entering `update firmware` brings up the RPI-RP2 drive.
+- Instead of using the BOOTSEL button, simply entering `update firmware` brings up the RPI-RP2 drive and a new version of the MMBasic firmware can be uploaded.
 
 
 
