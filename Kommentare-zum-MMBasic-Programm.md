@@ -196,32 +196,44 @@ End
   Fährt den Roboter herunter
 
 
-```R.Mode()``` - Liefert den aktuellen Status (`mode`) des Roboters zurück.
+- ```R.Mode()```  
+  Liefert den aktuellen Status (`mode`) des Roboters zurück.
 
-```R.CreateSensor i, pin, type, nAv, mode``` - Initialisiert den Sensor `i` des Typs `type` am Pin `pin`.
-   - `type` kann `SHARP_IR_15` oder `POLOLU_TOF_50` sein
-   - `nAv` ist die Anzahl der Messungen, die gemittelt werden ("sliding average")
-   - `mode` kann beim Typ `POLOLU_TOF_50` 0 (verwende Interrupts) oder 1 (benutze `Pulsin`) sein
+- ```R.CreateSensor i, pin, type, nAv, mode```  
+  Initialisiert den Sensor `i` des Typs `type` am Pin `pin`.
+     - `type` kann `SHARP_IR_15` oder `POLOLU_TOF_50` sein
+     - `nAv` ist die Anzahl der Messungen, die gemittelt werden ("sliding average")
+     - `mode` kann beim Typ `POLOLU_TOF_50` 0 (verwende Interrupts) oder 1 (benutze `Pulsin`) sein
 
-```R.Dist_cm(i)``` - Liefert die gemessene Distanz (in cm) für Sensor `i` zurück.
+- ```R.Dist_cm(i)```  
+  Liefert die gemessene Distanz (in cm) für Sensor `i` zurück.
 
-```R.SetLED state``` - Schaltet die LED auf dem Robotling2-Board an (1) oder aus (0).
+- ```R.SetLED state```  
+  Schaltet die LED auf dem Robotling2-Board an (1) oder aus (0).
 
-```R.SetRGBLED rgb, mode``` - Setzt die RGB-LED auf dem Breakout des PicoDisplays auf die Farbe `rgb`.
-   - `mode` kann 0 (nur Farbe setzen), 1 (Pulsieren starten) oder 2 (Pulsieren anhalten) sein.
+- ```R.SetRGBLED rgb, mode```  
+  Setzt die RGB-LED auf dem Breakout des PicoDisplays auf die Farbe `rgb`.
+     - `mode` kann 0 (nur Farbe setzen), 1 (Pulsieren starten) oder 2 (Pulsieren anhalten) sein.
 
-```R.Splash t_ms``` - Zeigt den Splash-Screen mit Versionsinformationen für `t_ms` Millisekunden an.
+- ```R.Splash t_ms```  
+  Zeigt den Splash-Screen mit Versionsinformationen für `t_ms` Millisekunden an.
 
-```R.CreateGUI``` - Erzeuge GUI auf dem Display.
+- ```R.CreateGUI```  
+  Erzeuge GUI auf dem Display.
 
-```R.UpdateGUI``` - Aktualisiere die GUI auf dem Display.
+- ```R.UpdateGUI```  
+  Aktualisiere die GUI auf dem Display.
 
-```R.OnKey key, cb$``` - Hänge die Routine mit dem Namen `cb$` an den Schalter `key` auf dem Display-Breakout.
-   - `key` kann `R.KEY_A`, `R.KEY_B`, `R.KEY_X` oder `R.KEY_Y` sein
+- ```R.OnKey key, cb$```  
+  Hänge die Routine mit dem Namen `cb$` an den Schalter `key` auf dem Display-Breakout.
+     - `key` kann `R.KEY_A`, `R.KEY_B`, `R.KEY_X` oder `R.KEY_Y` sein
 
-```R.MoveServos dt_ms, a1_deg, a2_deg, a3_deg``` - Bewege die Servomotoren innerhalb von `dt_ms` Millisekunden zu den Winkeln `a1_deg`, `a2_deg` und `a3_deg`. Der Befehl stößt die Bewegung an und kehrt sofort zurück; die Bewegung selbst wird von einer Interrupt-Routine am laufen gehalten.
+- ```R.MoveServos dt_ms, a1_deg, a2_deg, a3_deg```  
+  Bewege die Servomotoren innerhalb von `dt_ms` Millisekunden zu den Winkeln `a1_deg`, `a2_deg` und `a3_deg`. 
+  Der Befehl stößt die Bewegung an und kehrt sofort zurück; die Bewegung selbst wird von einer Interrupt-Routine am laufen gehalten.
 
-```R.isMoving() As integer``` - Liefert 1 zurück, wenn eine Bewegung im Gange ist, ansonsten 0.
+- ```R.isMoving() As integer```  
+  Liefert 1 zurück, wenn eine Bewegung im Gange ist, ansonsten 0.
 
 ```
 ' - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
