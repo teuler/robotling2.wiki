@@ -1,6 +1,11 @@
-Im Folgenden werden Auschnitte des [Programms](https://github.com/teuler/robotling2/blob/main/code/mmbasic/robasling_v1_01.bas) erklärt.
+- [Das Hauptprogramm](#Programm)
+- [Die Roboter-API](#API)
 
-### 1. Definitionen
+### <a name="Programm"></a> Das Hauptprogramm
+
+In diesem Abschnitt wird das Hauptprogramm ausschnittweise erklärt. Das komplette Programm findet man [hier](https://github.com/teuler/robotling2/blob/main/code/mmbasic/robasling_v1_01.bas)..
+
+#### 1. Definitionen
 
 Nach den Versionsinformationen folgen Angaben über die Optionen, die gesetzt sein sollten, damit das Programm Geräte (wie z.B. das Display) an den erwarteten Pins findet.
 ```
@@ -48,7 +53,7 @@ Const R.D_OBJECT  = 5  ' Distance threshold (cm) for obstacle
 Const R.D_MAX     = 30 ' Max. displayed distance (cm)
 ```
 
-### 2. Initialisierung 
+#### 2. Initialisierung 
 
 Da es in dieser Implementierung von MMBasic keine Funktionsbibliotheken in getrennten Dateien gibt, muss der gesammte Code in eine Programmdatei. Um nicht immer durch jede Menge Code scrollen zu müssen, um ans Hauptprogramm zu kommen, sind alle Funktionen des Roboters inklusive der Initialisierung weiter hinten. Um in den Initialisierungsbereich zu kommen, wird hier ein verpöntes `GoTo`verwendet; die Initialisierungsroutine springt anschließend nach `RobotMain`, und das Hauptprogramm kann beginnen.
 
@@ -61,7 +66,7 @@ RobotMain:
   Dim integer n, running = 0, ev = 0
 ```
 
-### 3. Sensoren verbinden und Anzeige starten
+#### 3. Sensoren verbinden und Anzeige starten
 
 Nun werden die drei oben genannten Distanzsensoren initialisiert und mit den Pins am Sensorport verbunden. Anschließend wird ein Splash-Screen gezeigt, die GUI des TFT-Display initialisiert und das Pulsieren der RGB-LED gestartet. Diese zeigt über die Farbe an, in welchem Zustand sich der Roboter gerade befindet - grün freier Weg und vorwärts laufen, gelb Hinderniss entdeckt, rot Abgrund detektiert.
 ```
@@ -77,7 +82,7 @@ Nun werden die drei oben genannten Distanzsensoren initialisiert und mit den Pin
   ' Start heartbeat
   R.SetRGBLED C_READY, START_BEAT
 ```
-### 4. Tasten für Programmstart und -abbruch festlegen
+#### 4. Tasten für Programmstart und -abbruch festlegen
 
 Der folgende Code verbindet zwei der Tasten auf dem TFT-Display-Breakout mit Interrupt-Routinen, die das Programm starten (`A`) oder beenden (`X`).
 ```
@@ -93,7 +98,7 @@ Der folgende Code verbindet zwei der Tasten auf dem TFT-Display-Breakout mit Int
   R.OnKey R.KEY_A, "StartProg"
   R.OnKey R.KEY_X, "AbortProg"
 ```
-### 5. Mögliche Ereignisse definieren
+#### 5. Mögliche Ereignisse definieren
 
 Hier werden Ereignisse definiert, die der Roboter mit seinen Sensoren erkennen kann. Die Bitmuster stellen da, wo im "Sichtfeld" ein Hindernis bzw. eine Kante erscheint.
 ```
@@ -109,7 +114,7 @@ Hier werden Ereignisse definiert, die der Roboter mit seinen Sensoren erkennen k
   Const EV_CLF    = &B111000
 ```
 
-### 6. Hauptschleife
+#### 6. Hauptschleife
 
 Nun wird darauf gewartet, dass der Benutzer `A` drückt und den Roboter loslaufen lässt.
 ```
@@ -176,97 +181,42 @@ Wenn die Hauptschleife verlassen wurde, hält der Roboter an und schaltet ab. Da
 End
 ```
 
-### Roboter API
+### <a name="API"></a> Die Roboter-API
 
-```
-  Const END_OF_MOVE    = 1
-  Const START_BEAT     = 1
-  Const STOP_BEAT      = 2
-  Const USE_PULSIN     = 1
+```R.Move mode, vel``` - Lässt den Roboter abhängig von `mode`zu loslaufen.  
+   - `mode` kann die Werte `STOP`, `FORWARD`, `TURN_LEFT`, `TURN_RIGHT` oder `BACKWARD` annehmen.  
+   - `vel` gibt die Geschwindigkeit in Prozent an.
 
-  Const C_READY        = RGB(8,64,0)
-  Const C_OK           = RGB(96,255,0)
-  Const C_WARN         = RGB(ORANGE)
-  Const C_DETECT_CLIFF = RGB(RED)
-  Const C_DETECT_OBJ   = RGB(ORANGE)
-```
+```R.Stop``` - Hält den Roboter an.
 
-```
-R.Move mode, vel
-```
-Lässt den Roboter abhängig von `mode`zu loslaufen.  
-- `mode` kann die Werte `STOP`, `FORWARD`, `TURN_LEFT`, `TURN_RIGHT` oder `BACKWARD` annehmen.  
-- `vel` gibt die Geschwindigkeit in Prozent an.
+```R.Shutdown``` - Fährt den Roboter herunter
 
-```
-R.Stop
-```
-Hält den Roboter an.
+```R.Mode()``` - Liefert den aktuellen Status (`mode`) des Roboters zurück.
 
-```
-R.Shutdown
-```
-Fährt den Roboter herunter
+```R.CreateSensor i, pin, type, nAv, mode``` - Initialisiert den Sensor `i` des Typs `type` am Pin `pin`.
+   - `type` kann `SHARP_IR_15` oder `POLOLU_TOF_50` sein
+   - `nAv` ist die Anzahl der Messungen, die gemittelt werden ("sliding average")
+   - `mode` kann beim Typ `POLOLU_TOF_50` 0 (verwende Interrupts) oder 1 (benutze `Pulsin`) sein
 
-```
-R.Mode()
-```
-Liefert den aktuellen Status (`mode`) des Roboters zurück.
-```
-```
-R.CreateSensor i, pin, type, nAv, mode
-```
-Initialisiert den Sensor `i` des Typs `type` am Pin `pin`.
-- `type` kann `SHARP_IR_15` oder `POLOLU_TOF_50` sein
-- `nAv` ist die Anzahl der Messungen, die gemittelt werden ("sliding average")
-- `mode` kann beim Typ `POLOLU_TOF_50` 0 (verwende Interrupts) oder 1 (benutze `Pulsin`) sein
+```R.Dist_cm(i)``` - Liefert die gemessene Distanz (in cm) für Sensor `i` zurück.
 
-```
-R.Dist_cm(i)
-```
-Liefert die gemessene Distanz (in cm) für Sensor `i` zurück.
+```R.SetLED state``` - Schaltet die LED auf dem Robotling2-Board an (1) oder aus (0).
 
-```
-R.SetLED state
-```
-Schaltet die LED auf dem Robotling2-Board an (1) oder aus (0).
+```R.SetRGBLED rgb, mode``` - Setzt die RGB-LED auf dem Breakout des PicoDisplays auf die Farbe `rgb`.
+   - `mode` kann 0 (nur Farbe setzen), 1 (Pulsieren starten) oder 2 (Pulsieren anhalten) sein.
 
-```
-R.SetRGBLED rgb, mode
-```
-Setzt die RGB-LED auf dem Breakout des PicoDisplays auf die Farbe `rgb`.
-- `mode` kann 0 (nur Farbe setzen), 1 (Pulsieren starten) oder 2 (Pulsieren anhalten) sein.
+```R.Splash t_ms``` - Zeigt den Splash-Screen mit Versionsinformationen für `t_ms` Millisekunden an.
 
-```
-R.Splash t_ms
-```
-Zeigt den Splash-Screen mit Versionsinformationen für `t_ms` Millisekunden an
+```R.CreateGUI``` - Erzeuge GUI auf dem Display.
 
-```
-R.CreateGUI
-```
-Erzeuge GUI auf dem Display.
+```R.UpdateGUI``` - Aktualisiere die GUI auf dem Display.
 
-```
-R.UpdateGUI
-```
-Aktualisiere die GUI auf dem Display.
+```R.OnKey key, cb$``` - Hänge die Routine mit dem Namen `cb$` an den Schalter `key` auf dem Display-Breakout.
+   - `key` kann `R.KEY_A`, `R.KEY_B`, `R.KEY_X` oder `R.KEY_Y` sein
 
-```
-R.OnKey key, cb$
-```
-Hänge die Routine mit dem Namen `cb$` an den Schalter `key` auf dem Display-Breakout.
-- `key` kann `R.KEY_A`, `R.KEY_B`, `R.KEY_X` oder `R.KEY_Y` sein
+```R.MoveServos dt_ms, a1_deg, a2_deg, a3_deg``` - Bewege die Servomotoren innerhalb von `dt_ms` Millisekunden zu den Winkeln `a1_deg`, `a2_deg` und `a3_deg`. Der Befehl stößt die Bewegung an und kehrt sofort zurück; die Bewegung selbst wird von einer Interrupt-Routine am laufen gehalten.
 
-```
-R.MoveServos dt_ms, a1_deg, a2_deg, a3_deg
-```
-Bewege die Servomotoren innerhalb von `dt_ms` Millisekunden zu den Winkeln `a1_deg`, `a2_deg` und `a3_deg`. Der Befehl stößt die Bewegung an und kehrt sofort zurück; die Bewegung selbst wird von einer Interrupt-Routine am laufen gehalten.
-
-```
-R.isMoving() As integer
-```
-Liefert 1 zurück, wenn eine Bewegung im Gange ist, ansonsten 0.
+```R.isMoving() As integer``` - Liefert 1 zurück, wenn eine Bewegung im Gange ist, ansonsten 0.
 
 ```
 ' - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
@@ -299,6 +249,21 @@ Sub R.Log(type, msg$)
   Local integer i = Min(Max(0, type), Bound(R.MsgType$()))
   Print R.MsgType$(i),"|" +msg$
 End Sub
+
+```
+  Const END_OF_MOVE    = 1
+  Const START_BEAT     = 1
+  Const STOP_BEAT      = 2
+  Const USE_PULSIN     = 1
+
+  Const C_READY        = RGB(8,64,0)
+  Const C_OK           = RGB(96,255,0)
+  Const C_WARN         = RGB(ORANGE)
+  Const C_DETECT_CLIFF = RGB(RED)
+  Const C_DETECT_OBJ   = RGB(ORANGE)
+```
+
+
 
 ' --------------------------------------------------------------------------
 ' Internal methods
