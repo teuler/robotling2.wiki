@@ -185,8 +185,8 @@ End
 
 - ```R.Move mode, vel```  
   Lässt den Roboter abhängig von `mode`zu loslaufen.  
-     - `mode` kann die Werte `STOP`, `FORWARD`, `TURN_LEFT`, `TURN_RIGHT` oder `BACKWARD` annehmen.  
-     - `vel` gibt die Geschwindigkeit in Prozent an.
+  `mode` kann die Werte `STOP`, `FORWARD`, `TURN_LEFT`, `TURN_RIGHT` oder `BACKWARD` annehmen.   
+  `vel` gibt die Geschwindigkeit in Prozent an.  
 
 - ```R.Stop```  
   Hält den Roboter an.
@@ -200,10 +200,10 @@ End
   Liefert den aktuellen Status (`mode`) des Roboters zurück.
 
 - ```R.CreateSensor i, pin, type, nAv, mode```  
-  Initialisiert den Sensor `i` des Typs `type` am Pin `pin`.
-     - `type` kann `SHARP_IR_15` oder `POLOLU_TOF_50` sein
-     - `nAv` ist die Anzahl der Messungen, die gemittelt werden ("sliding average")
-     - `mode` kann beim Typ `POLOLU_TOF_50` 0 (verwende Interrupts) oder 1 (benutze `Pulsin`) sein
+  Initialisiert den Sensor `i` des Typs `type` am Pin `pin`.  
+  `type` kann `SHARP_IR_15` oder `POLOLU_TOF_50` sein  
+  `nAv` ist die Anzahl der Messungen, die gemittelt werden ("sliding average")  
+  `mode` kann beim Typ `POLOLU_TOF_50` den Wert `USE_PULSIN` (=benutze `Pulsin`) annehmen.  
 
 - ```R.Dist_cm(i)```  
   Liefert die gemessene Distanz (in cm) für Sensor `i` zurück.
@@ -212,8 +212,8 @@ End
   Schaltet die LED auf dem Robotling2-Board an (1) oder aus (0).
 
 - ```R.SetRGBLED rgb, mode```  
-  Setzt die RGB-LED auf dem Breakout des PicoDisplays auf die Farbe `rgb`.
-     - `mode` kann 0 (nur Farbe setzen), 1 (Pulsieren starten) oder 2 (Pulsieren anhalten) sein.
+  Setzt die RGB-LED auf dem Breakout des PicoDisplays auf die Farbe `rgb`.  
+  `mode` kann weggelassen werden (=nur Farbe setzen), `START_BEAT` (Pulsieren starten) oder `STOP_BEAT` (Pulsieren anhalten) sein.  
 
 - ```R.Splash t_ms```  
   Zeigt den Splash-Screen mit Versionsinformationen für `t_ms` Millisekunden an.
@@ -225,8 +225,8 @@ End
   Aktualisiere die GUI auf dem Display.
 
 - ```R.OnKey key, cb$```  
-  Hänge die Routine mit dem Namen `cb$` an den Schalter `key` auf dem Display-Breakout.
-     - `key` kann `R.KEY_A`, `R.KEY_B`, `R.KEY_X` oder `R.KEY_Y` sein
+  Hänge die Routine mit dem Namen `cb$` an den Schalter `key` auf dem Display-Breakout.  
+  `key` kann `R.KEY_A`, `R.KEY_B`, `R.KEY_X` oder `R.KEY_Y` sein.  
 
 - ```R.MoveServos dt_ms, a1_deg, a2_deg, a3_deg```  
   Bewege die Servomotoren innerhalb von `dt_ms` Millisekunden zu den Winkeln `a1_deg`, `a2_deg` und `a3_deg`. 
@@ -235,199 +235,10 @@ End
 - ```R.isMoving() As integer```  
   Liefert 1 zurück, wenn eine Bewegung im Gange ist, ansonsten 0.
 
-```
-' - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-' Other commands
-'
-Sub R.Spin(tout_ms, untilMoveDone)
-  ' Wait for maximally `tout_ms' or until condition
-  Local integer i,j, t,t0, dt, n = Max(0, tout_ms) /SPIN_STEP_MS
-  t0 = Timer
-  If R.DISPLAY And _is_gui_ready Then R.UpdateGUI
-  Do
-    t = Timer
-    _cb_updateRGBLED
-    _cb_updateSensors
-    _cb_gait
-    If untilMoveDone = 1 And _serv_nSteps = 0 Then Exit Sub
-    t = Timer -t
-    If t > SPIN_STEP_MS Then
-      Print "Spin too long"
-    Else
-      Pause Max(1, SPIN_STEP_MS -t)
-    EndIf
-    n = n -1
-  Loop Until (n = 0) Or ((Timer -t0) > tout_ms)
-End Sub
+- ```R.Spin tout_ms, untilMoveDone```
+  Wartet für `tout_ms' Millisekunden; wenn `untilMoveDone = END_OF_MOVE` kehrt die Funktion bereits zurück, wenn die laufende Bewegung
+  abgeschlossen ist. Diese Routine muss statt `Pause` aufgerufen werden, da `R.Spin` verschiedene Prozesse am Laufen hält, wie z.B. das 
+  Auslesen der Sensoren, das Pulsieren der RGB-LED und das Updaten der GUI auf dem Display.
 
-Sub R.Log(type, msg$)
-  ' Log a message
-  If Not(R.VERBOSE) Then Exit Sub
-  Local integer i = Min(Max(0, type), Bound(R.MsgType$()))
-  Print R.MsgType$(i),"|" +msg$
-End Sub
-
-```
-  Const END_OF_MOVE    = 1
-  Const START_BEAT     = 1
-  Const STOP_BEAT      = 2
-  Const USE_PULSIN     = 1
-
-  Const C_READY        = RGB(8,64,0)
-  Const C_OK           = RGB(96,255,0)
-  Const C_WARN         = RGB(ORANGE)
-  Const C_DETECT_CLIFF = RGB(RED)
-  Const C_DETECT_OBJ   = RGB(ORANGE)
-```
-
-
-
-' --------------------------------------------------------------------------
-' Internal methods
-'
-' ISRs to measure the length of pulses w/o having to wait for the result
-' (other than with PULSIN)
-Sub _cb_pulse0
-  If Pin(_ISRPulse(0,0)) Then _ISRPulse(0,1) = Timer: Exit Sub
-  _ISRPulse(0,2) = Timer -_ISRPulse(0,1)
-End Sub
-
-Sub _cb_pulse1[B
-  If Pin(_ISRPulse(1,0)) Then _ISRPulse(1,1) = Timer: Exit Sub
-  _ISRPulse(1,2) = Timer -_ISRPulse(1,1)
-End Sub
-
-Sub _cb_pulse2
-  If Pin(_ISRPulse(2,0)) Then _ISRPulse(2,1) = Timer: Exit Sub
-  _ISRPulse(2,2) = Timer -_ISRPulse(2,1)
-End Sub
-
-Sub _cb_updateSensors
-  ' Update sensor data -> _sensors(i,2)
-  Local integer j
-  For j=0 To MAX_SENSORS-1
-    If _sensors(j,0) <> NONE Then R.Sensor(j) = R.Dist_cm(j)
-  Next j
-End Sub
-
-Sub _cb_updateRGBLED
-  ' Keep LED pulsing
-  Local integer r,g,b
-  r = Int(100*(_rgbLED_col >> 16)/255)
-  g = Int(100*((_rgbLED_col And &H00FF00) >> 8)/255)
-  b = Int(100*(_rgbLED_col And &HFF)/255)
-  If _rgbLED_n > 0 Then
-    Local float f = Abs(_rgbLED_i)/_rgbLED_n
-    r = Int(r*f)
-    g = Int(g*f)
-    b = Int(b*f)
-    If Sgn(_rgbLED_i) < 0 Then
-      _rgbLED_i = Choice(Abs(_rgbLED_i) > 0, _rgbLED_i+1, 1)
-    Else
-      _rgbLED_i = Choice(_rgbLED_i < _rgbLED_n, _rgbLED_i+1, -(_rgbLED_n-1))
-    EndIf
-  EndIf
-  PWM 3, 1000, 100-r, 100-g
-  PWM 4, 1000, 100-b,
-End Sub
-
-Sub _cb_moveServos
-  ' Keeps the servos updated (Timer 1)
-  If _serv_nSteps > 0 And R.SERVOS_ON Then
-    Local integer i
-    For i=0 To 2
-      _serv_curPos(0,i) = _serv_curPos(0,i) +_serv_step(0,i)
-      _serv_curPos(1,i) = _serv_curPos(1,i) +_serv_step(1,i)
-      'Print _serv_curPos(1,i)
-    Next i
-    PWM 5, SERV_FREQ_HZ, _serv_curPos(1,0)
-    PWM 2, SERV_FREQ_HZ,,_serv_curPos(1,1)
-    PWM 1, SERV_FREQ_HZ, _serv_curPos(1,2)
-    _serv_nSteps = _serv_nSteps -1
-    If _serv_nSteps = 0 Then
-      PWM 5, SERV_FREQ_HZ, _serv_trgPos(1,0)
-      PWM 2, SERV_FREQ_HZ,,_serv_trgPos(1,1)
-      PWM 1, SERV_FREQ_HZ, _serv_trgPos(1,2)
-      For i=0 To 2
-        _serv_curPos(0,i) = _serv_trgPos(0,i)
-        _serv_curPos(1,i) = _serv_trgPos(1,i)
-      Next i
-    EndIf
-  EndIf
-End Sub
-
-Sub _cb_gait
-  ' Keeps gait updated and robot walking (Timer 2)
-  Local integer i, a0,a1, v
-  Local float vel = 1/Max(1, (_curVel/100))
-  R.SetLED 1
-  If _newState = RBOT_STOPPING Then
-    ' Stop robot immediately
-    i = GAIT_I_STOP
-    R.MoveServos _gait(3,i), _gait(0,i), _gait(1,i), _gait(2,i)
-    _gaitPtr = _gait(4,i)
-    _state = RBOT_STOPPING
-    _newState = RBOT_NONE
-    R.Log NONE, "Stopping ..."
-  Else
-    If _serv_nSteps = 0 Then
-      ' Servo move has ended
-      If _state = RBOT_STOPPING Then
-        ' Robot has stopped
-        _state = RBOT_IDLE
-        R.Log NONE, "Idle."
-      Else
-        If _newState = RBOT_NONE Then
-          ' No new state requested
-          If _gaitPtr >= 0 Then
-            ' If gait ongoing, start next servo move
-            i = _gaitPtr
-            a0 = _gait(0,i) *_dir(0)
-            a1 = _gait(1,i) *_dir(1)
-            R.MoveServos _gait(3,i)*vel, a0, a1, _gait(2,i)
-            _gaitPtr = _gait(4,i)
-          EndIf
-        ElseIf _newState <> RBOT_IDLE Then
-          ' A new state was requested ...
-          Math set 1, _dir()
-          If _newState = RBOT_TURN_L Then
-            i = GAIT_I_TURN
-            _dir(0) = -1
-          ElseIf _newState = RBOT_TURN_R Then
-            i = GAIT_I_TURN
-            _dir(1) = -1
-          Else
-            i = GAIT_I_WALK
-            If _newState = RBOT_BACKING Then
-              Math set -1, _dir()
-            EndIf
-          EndIf
-          v = _gait(3,i)
-          a0 = _gait(0,i) *_dir(0)
-          a1 = _gait(1,i) *_dir(1)
-          R.MoveServos v*vel, a0, a1, _gait(2,i)
-          _gaitPtr = _gait(4,i)
-          _state = _newState
-          _newState = RBOT_NONE
-          R.Log INFO, "New state ->" +R.State$(_state)
-        EndIf
-      Else
-        R.Log ERR, "Should not happen"
-      EndIf
-    EndIf
-  EndIf
-  R.SetLED 0
-  'Print "#", _state, _newState, i, _gaitPtr, _serv_nSteps
-End Sub
-
-Function _Angle2Duty(i, a_deg) As float
-  ' Converts angle (deg) into duty cycle (%) for servo motor i
-  Local float a, r, t
-  a = Min(Max(a_deg, _serv_range_deg(0,i)), _serv_range_deg(1,i))
-  r = (a -_serv_range_deg(0,i)) /Abs(_serv_da(i))
-  t = _serv_range_us(0,i) +_serv_dt(i) *r
-  _Angle2Duty = t /SERV_FREQ_HZ
-End Function
-
-' ---------------------------------------------------------------------------
-```
+- ```R.Log type, msg$```
+  Gibt die Nachricht `msg$` vom Typ `type` (`NONE`, `INFO` oder `ERR`) im Terminal aus.
