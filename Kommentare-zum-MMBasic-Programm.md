@@ -36,6 +36,9 @@ Const R.SERVOS_ON = 1  ' 0=Servos stay off (for testing purposes)
 Const R.DISPLAY   = 1  ' 0=PicoDisplay not used
 Const R.VERBOSE   = 0  ' 0=No logging to the console
 ```
+
+[<img src="https://github.com/teuler/robotling2/blob/main/pictures/tof_sensors.png" alt="Drawing" align="right" width="400"/>](https://github.com/teuler/robotling2/blob/main/pictures/tof_sensors.png)
+
 Der Roboter besitzt drei vorne montierte Abstandssensoren, die schräg nach unten ausgerichtet sind und den Abstand zum Boden messen. Durch diese Anordnung können nicht nur Hindernisse erkannt werden, sondern auch Tischkanten. Hier werden die relevanten Abstände definiert: Alles was im Bereich 5-20 cm gemessen wird, ist "freie Fläche", kleinere Abstände werden als Hindernisse interpretiert, größere als Kanten.
 ```
 Const R.D_CLIFF   = 20 ' Distance threshold (cm) for cliff
