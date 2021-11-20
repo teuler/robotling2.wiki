@@ -18,6 +18,7 @@ Option Base 0
 Option Explicit
 ```
 Es folgt die Definition, wie auf welchen Pin vom Sensorport vorne am Roboter zugegriffen werden kann ...
+[<img src="https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_a_tn.jpg" alt="Drawing" width="720"/>](https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_a_tn.jpg)
 ```
 Const R.TX        = 6  ' COM2
 Const R.RX        = 7  '
