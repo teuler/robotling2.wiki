@@ -119,10 +119,10 @@ Nun wird darauf gewartet, dass der Benutzer `A` drückt und den Roboter loslaufe
 
 Die Hauptschleife: 
 
-    a) `R.Spin 100` (anstatt `Pause 100`) wartet für 100 ms und sorgt dafür, dass Sensoren ausgelesen werden und die LED weiter pulsiert.  
-    b) Die Werte der Distanzsensoren werden in `ev` als Bitmuster kodiert.   
-    c) Je nach Ereignis (`ev`) dreht sich der Roboter vom Hindernis oder der Kante weg; wenn nichts detektiert wird, läuft der Roboter gerade aus.  
-    d) Am Ende der Schleife wird überprüft, ob der Benutzer die `X` Taste auf dem Display-Breakout gedrückt hat.  
+   a) `R.Spin 100` (anstatt `Pause 100`) wartet für 100 ms und sorgt dafür, dass Sensoren ausgelesen werden und die LED weiter pulsiert.  
+   b) Die Werte der Distanzsensoren werden in `ev` als Bitmuster kodiert.   
+   c) Je nach Ereignis (`ev`) dreht sich der Roboter vom Hindernis oder der Kante weg; wenn nichts detektiert wird, läuft der Roboter gerade aus.  
+   d) Am Ende der Schleife wird überprüft, ob der Benutzer die `X` Taste auf dem Display-Breakout gedrückt hat.  
 
 ```
   ' Start moving
