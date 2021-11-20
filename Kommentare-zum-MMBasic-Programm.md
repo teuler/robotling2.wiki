@@ -56,7 +56,7 @@ GoTo InitRobot
 RobotMain:
   Dim integer n, running = 0, ev = 0
 ```
-
+Nun werden die drei oben genannten Distanzsensoren initialisiert und mit den Pins am Sensorport verbunden. Anschließend wird ein Splash-Screen gezeigt, die GUI des TFT-Display initialisiert und das Pulsieren der RGB-LED gestartet. Diese zeigt über die Farbe an, in welchem Zustand sich der Roboter gerade befindet - grün freier Weg und vorwärts laufen, gelb Hinderniss entdeckt, rot Abgrund detektiert.
 ```
   ' Initialize sensors
   R.CreateSensor 0, R.TX, POLOLU_TOF_50, 3, USE_PULSIN
