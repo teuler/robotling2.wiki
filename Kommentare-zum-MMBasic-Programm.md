@@ -1,11 +1,8 @@
+Im Folgenden werden Auschnitte des [Programms](https://github.com/teuler/robotling2/blob/main/code/mmbasic/robasling_v1_01.bas) erklärt.
+
+Nach den Versionsinformationen folgen Angaben über die Optionen, die gesetzt sein sollten, damit das Programm Geräte (wie z.B. das Display) an den erwarteten Pins findet.
 ```
-' Robotling2
-' The MIT Licence (MIT)
-' Copyright (c) 2021 Thomas Euler
-' 2021-11-07 - v1.00, Initial release
-' 2021-11-12 - v1.01, small changes (gait)
-'
-' ---------------------------------------------------------------------------
+[...]
 ' Assumed options:
 '   OPTION COLOURCODE ON
 '   OPTION DISPLAY 64, 80
@@ -14,11 +11,14 @@
 '   OPTION SYSTEM SPI GP18,GP19,GP20
 '   OPTION LCDPANEL ST7789_135, RLANDSCAPE, GP16,GP22,GP17
 '   OPTION GUI CONTROLS 10
-' ---------------------------------------------------------------------------
+```
+Arrays beginnen mit dem Index `0` und alle Variablen müssen explizit deklariert werden.
+```
 Option Base 0
 Option Explicit
-
-' Sensor port pin definitions (robotling2 board)
+```
+Es folgt die Definition, wie auf welchen Pin vom Sensorport vorne am Roboter zugegriffen werden kann ...
+```
 Const R.TX        = 6  ' COM2
 Const R.RX        = 7  '
 Const R.SDA       = 1  ' I2C
@@ -27,23 +27,32 @@ Const R.A0        = 31 ' ADC0
 Const R.A1        = 32 ' ADC1
 Const R.A2        = 34 ' ADC2
 Const R.D0        = 5
-
-' Configuration
+```
+... und ein paar Konstanten, die das Verhalten des Programms generell regeln.
+```
 Const R.SERVOS_ON = 1  ' 0=Servos stay off (for testing purposes)
 Const R.DISPLAY   = 1  ' 0=PicoDisplay not used
 Const R.VERBOSE   = 0  ' 0=No logging to the console
-
+```
+Der Roboter besitzt drei vorne montierte Abstandssensoren, die schräg nach unten ausgerichtet sind und den Abstand zum Boden messen. Durch diese Anordnung können nicht nur Hindernisse erkannt werden, sondern auch Tischkanten. Hier werden die relevanten Abstände definiert: Alles was im Bereich 5-20 cm gemessen wird, ist "freie Fläche", kleinere Abstände werden als Hindernisse interpretiert, größere als Kanten.
+```
 Const R.D_CLIFF   = 20 ' Distance threshold (cm) for cliff
 Const R.D_OBJECT  = 5  ' Distance threshold (cm) for obstacle
 Const R.D_MAX     = 30 ' Max. displayed distance (cm)
+```
 
+Da es in dieser Implementierung von MMBasic keine Funktionsbibliotheken gibt, muss der gesammte Code in eine Programmdatei. Um nicht immer durch jede Menge Code scrollen zu müssen, um ans Hauptprogramm zu kommen, sind alle Funktionen des Roboters inklusive der Initialisierung weiter hinten. Um in den Initialisierungsbereich zu kommen, wird hier ein verpöntes `GoTo`verwendet; die Initialisierungsroutine springt anschließend nach `RobotMain`, und das Hauptprogramm kann beginnen.
+
+```
 ' Initialize hardware
 GoTo InitRobot
 
 ' Start of main program
 RobotMain:
   Dim integer n, running = 0, ev = 0
+```
 
+```
   ' Initialize sensors
   R.CreateSensor 0, R.TX, POLOLU_TOF_50, 3, USE_PULSIN
   R.CreateSensor 1, R.RX, POLOLU_TOF_50, 3, USE_PULSIN
