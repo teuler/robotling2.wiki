@@ -69,7 +69,9 @@ Nun werden die drei oben genannten Distanzsensoren initialisiert und mit den Pin
 
   ' Start heartbeat
   R.SetRGBLED C_READY, START_BEAT
-
+```
+Der folgende Code verbindet zwei der Schalter auf dem TFT-Display-Breakout mit Interrupt-Routinen, die das Programm starten (`A`) oder beenden (`X`).
+```
   ' Set key A to start and key X to stop robot
   Dim integer abort_requested = 0
   Sub StartProg
@@ -81,7 +83,9 @@ Nun werden die drei oben genannten Distanzsensoren initialisiert und mit den Pin
   End Sub
   R.OnKey R.KEY_A, "StartProg"
   R.OnKey R.KEY_X, "AbortProg"
-
+```
+Hier werden Ereignisse definiert, die der Roboter mit seinen Sensoren erkennen kann. Die Bitmuster stellen da, wo im "Sichtfeld" ein Hindernis bzw. eine Kante erscheint.
+```
   ' Possible events
   Const EV_NONE   = 0
   Const EV_OBJ_R  = &B000001
@@ -92,10 +96,15 @@ Nun werden die drei oben genannten Distanzsensoren initialisiert und mit den Pin
   Const EV_CLF_C  = &B010000
   Const EV_CLF_L  = &B100000
   Const EV_CLF    = &B111000
-
+```
+Nun wird darauf gewartet, dass der Benutzer `A` drückt und den Roboter loslaufen lässt.
+```
   ' Wait for key A to start program
   Do While Not(running): R.Spin 100: Loop
+```
 
+Die Hauptschleife: 
+```
   ' Start moving
   Do While running
     R.Spin 100
@@ -136,14 +145,19 @@ Nun werden die drei oben genannten Distanzsensoren initialisiert und mit den Pin
     ' Check if still running
     running = Not(abort_requested)
   Loop
-
+```
+Wenn die Hauptschleife verlassen wurde, hält der Roboter an und schaltet ab. Das Programm endet.
+```
   ' Shutting down
   R.Stop
   R.Spin 2000, END_OF_MOVE
   R.Shutdown
   Print "Done"
 End
+```
 
+
+```
 ' ---------------------------------------------------------------------------
 ' From here on, internal stuff
 '
