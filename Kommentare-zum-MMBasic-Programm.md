@@ -1,5 +1,7 @@
 Im Folgenden werden Auschnitte des [Programms](https://github.com/teuler/robotling2/blob/main/code/mmbasic/robasling_v1_01.bas) erklärt.
 
+### Definitionen
+
 Nach den Versionsinformationen folgen Angaben über die Optionen, die gesetzt sein sollten, damit das Programm Geräte (wie z.B. das Display) an den erwarteten Pins findet.
 ```
 [...]
