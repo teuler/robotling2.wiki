@@ -183,13 +183,19 @@ End
 
 ### <a name="API"></a> Die Roboter-API
 
-```R.Move mode, vel``` - Lässt den Roboter abhängig von `mode`zu loslaufen.  
+```R.Move mode, vel``` 
+Lässt den Roboter abhängig von `mode`zu loslaufen.  
    - `mode` kann die Werte `STOP`, `FORWARD`, `TURN_LEFT`, `TURN_RIGHT` oder `BACKWARD` annehmen.  
    - `vel` gibt die Geschwindigkeit in Prozent an.
 
-```R.Stop``` - Hält den Roboter an.
 
-```R.Shutdown``` - Fährt den Roboter herunter
+```R.Stop``` 
+Hält den Roboter an.
+
+
+```R.Shutdown``` 
+Fährt den Roboter herunter
+
 
 ```R.Mode()``` - Liefert den aktuellen Status (`mode`) des Roboters zurück.
 
