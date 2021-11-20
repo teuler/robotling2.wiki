@@ -1,6 +1,6 @@
 Im Folgenden werden Auschnitte des [Programms](https://github.com/teuler/robotling2/blob/main/code/mmbasic/robasling_v1_01.bas) erklärt.
 
-### Definitionen
+### 1. Definitionen
 
 Nach den Versionsinformationen folgen Angaben über die Optionen, die gesetzt sein sollten, damit das Programm Geräte (wie z.B. das Display) an den erwarteten Pins findet.
 ```
@@ -48,7 +48,7 @@ Const R.D_OBJECT  = 5  ' Distance threshold (cm) for obstacle
 Const R.D_MAX     = 30 ' Max. displayed distance (cm)
 ```
 
-### Initialisierung 
+### 2. Initialisierung 
 
 Da es in dieser Implementierung von MMBasic keine Funktionsbibliotheken in getrennten Dateien gibt, muss der gesammte Code in eine Programmdatei. Um nicht immer durch jede Menge Code scrollen zu müssen, um ans Hauptprogramm zu kommen, sind alle Funktionen des Roboters inklusive der Initialisierung weiter hinten. Um in den Initialisierungsbereich zu kommen, wird hier ein verpöntes `GoTo`verwendet; die Initialisierungsroutine springt anschließend nach `RobotMain`, und das Hauptprogramm kann beginnen.
 
@@ -61,7 +61,7 @@ RobotMain:
   Dim integer n, running = 0, ev = 0
 ```
 
-### Sensoren verbinden und Anzeige starten
+### 3. Sensoren verbinden und Anzeige starten
 
 Nun werden die drei oben genannten Distanzsensoren initialisiert und mit den Pins am Sensorport verbunden. Anschließend wird ein Splash-Screen gezeigt, die GUI des TFT-Display initialisiert und das Pulsieren der RGB-LED gestartet. Diese zeigt über die Farbe an, in welchem Zustand sich der Roboter gerade befindet - grün freier Weg und vorwärts laufen, gelb Hinderniss entdeckt, rot Abgrund detektiert.
 ```
@@ -77,7 +77,7 @@ Nun werden die drei oben genannten Distanzsensoren initialisiert und mit den Pin
   ' Start heartbeat
   R.SetRGBLED C_READY, START_BEAT
 ```
-### Tasten für Programmstart und -abbruch festlegen
+### 4. Tasten für Programmstart und -abbruch festlegen
 
 Der folgende Code verbindet zwei der Tasten auf dem TFT-Display-Breakout mit Interrupt-Routinen, die das Programm starten (`A`) oder beenden (`X`).
 ```
@@ -93,7 +93,7 @@ Der folgende Code verbindet zwei der Tasten auf dem TFT-Display-Breakout mit Int
   R.OnKey R.KEY_A, "StartProg"
   R.OnKey R.KEY_X, "AbortProg"
 ```
-### Mögliche Ereignisse definieren
+### 5. Mögliche Ereignisse definieren
 
 Hier werden Ereignisse definiert, die der Roboter mit seinen Sensoren erkennen kann. Die Bitmuster stellen da, wo im "Sichtfeld" ein Hindernis bzw. eine Kante erscheint.
 ```
@@ -109,7 +109,7 @@ Hier werden Ereignisse definiert, die der Roboter mit seinen Sensoren erkennen k
   Const EV_CLF    = &B111000
 ```
 
-### Hauptschleife
+### 6. Hauptschleife
 
 Nun wird darauf gewartet, dass der Benutzer `A` drückt und den Roboter loslaufen lässt.
 ```
@@ -118,10 +118,10 @@ Nun wird darauf gewartet, dass der Benutzer `A` drückt und den Roboter loslaufe
 ```
 
 Die Hauptschleife: 
-1. `R.Spin 100` (anstatt `Pause 100`) wartet für 100 ms und sorgt dafür, dass Sensoren ausgelesen werden und die LED weiter pulsiert.
-2. Die Werte der Distanzsensoren werden in `ev` als Bitmuster kodiert. 
-3. Je nach Ereignis (`ev`) dreht sich der Roboter vom Hindernis oder der Kante weg; wenn nichts detektiert wird, läuft der Roboter gerade aus.
-4. Am Ende der Schleife wird überprüft, ob der Benutzer die `X` Taste auf dem Display-Breakout gedrückt hat.
+a. `R.Spin 100` (anstatt `Pause 100`) wartet für 100 ms und sorgt dafür, dass Sensoren ausgelesen werden und die LED weiter pulsiert.
+b. Die Werte der Distanzsensoren werden in `ev` als Bitmuster kodiert. 
+c. Je nach Ereignis (`ev`) dreht sich der Roboter vom Hindernis oder der Kante weg; wenn nichts detektiert wird, läuft der Roboter gerade aus.
+d. Am Ende der Schleife wird überprüft, ob der Benutzer die `X` Taste auf dem Display-Breakout gedrückt hat.
 ```
   ' Start moving
   Do While running
