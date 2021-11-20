@@ -17,7 +17,7 @@ Arrays beginnen mit dem Index `0` und alle Variablen müssen explizit deklariert
 Option Base 0
 Option Explicit
 ```
-[<img src="https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_a_tn.jpg" alt="Drawing" align="right" width="320"/>](https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_a_tn.jpg)
+[<img src="https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_a_tn.jpg" alt="Drawing" align="right" width="400"/>](https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_a_tn.jpg)
 
 Es folgt die Definition, wie auf welchen Pin vom Sensorport vorne am Roboter zugegriffen werden kann ...
 ```
