@@ -2,7 +2,7 @@
 
 ### Overview
 
-> Note: _The pictures show PCB version v0.2, which differs slightly from the current version v0.3 (see [below](https://github.com/teuler/robotling2/wiki/Electronics-and-PCB#pcb))._
+> Note: _The pictures show PCB version v0.2, which differs slightly from the current version v0.4 (see [below](https://github.com/teuler/robotling2/wiki/Electronics-and-PCB#pcb))._
 
 Top side of board (w/o Display Pack; see inset):
 
@@ -26,10 +26,13 @@ Connector | Description | MicroPython
 
 ## PCB
 
-The current version is v0.3, which is shown here:
+The current version is v0.4, which is shown here:
 
-[<img src="https://github.com/teuler/robotling2/blob/main/pictures/robotling2_board_v3.png" alt="Drawing" width="720"/>](https://github.com/teuler/robotling2/blob/main/pictures/robotling2_board_v3.png)
+[<img src="https://github.com/teuler/robotling2/blob/main/pictures/robotling2_v4_Leiterplatte.png" alt="Drawing" width="720"/>](https://github.com/teuler/robotling2/blob/main/pictures/robotling2_v4_Leiterplatte.png)
 
+* __v0.4 - Minor revisions__
+  - Pin 22 now available at the sensor port
+  - Pin 9 available via a new 3-pin socket (w/ ground and 5V), e.g. for a NeoPixel (not yet tested)
 * __v0.3 - Minor revisions__
   - Servo motor M3 nows uses pin 21 instead of pin 9, because pin 9 is affected by the pico display board (ie. the PWM control of the RGB LED; for details, see [here](https://github.com/pimoroni/pimoroni-pico/issues/119))
   - A new jumper (J3) allows to select from which voltage source the Pico is supplied - directly the battery or the 5V step-up converter. Supplying the Pico directly from 2 AAA batteries seem to have the disadvantage that even when the batteries are still quite o.k., voltage drops (e.g. by activating the motors) cause the Pico to reboot.
