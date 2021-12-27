@@ -76,7 +76,7 @@ These instructions were compiled from [here](https://github.com/v923z/micropytho
 Building for Nano RP2040 Connect:
 ```
 cd ~/pico/micropython/
-git clone https://github.com/micropython/mynewt-nimble.git
+git submodule update --init lib/mynewt-nimble
 cd ports/rp2
 make -j 8 BOARD=ARDUINO_NANO_RP2040_CONNECT
 ```
