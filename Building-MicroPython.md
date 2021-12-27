@@ -70,3 +70,13 @@ These instructions were compiled from [here](https://github.com/v923z/micropytho
 
    Disconnect the Pico board from the USB cable, press the button on the    board and keep it pressed while plugging in the USB cable. After releasing the button, a drive `RPI-RP2` pops up. Drag the file `firmware.uf2` onto that drive. The board should restart and offer the MicroPython REPL.
 
+
+## Notes
+
+Building for Nano RP2040 Connect:
+```
+cd ~/pico/micropython/
+git clone https://github.com/micropython/mynewt-nimble.git
+cd ports/rp2
+make -j 8 BOARD=ARDUINO_NANO_RP2040_CONNECT
+```
