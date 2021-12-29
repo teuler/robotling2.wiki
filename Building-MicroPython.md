@@ -80,3 +80,8 @@ git submodule update --init lib/mynewt-nimble
 cd ports/rp2
 make -j 8 BOARD=ARDUINO_NANO_RP2040_CONNECT
 ```
+
+It may be necessary to install a higher version of the gcc:
+```
+sudo apt install gcc-10
+```
