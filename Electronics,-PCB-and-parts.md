@@ -61,7 +61,9 @@ R9 | 1x | 220Ω
 Microcontroller | 1x | Raspberry Pi Pico | e.g. Reichelt [RASP PI PICO](https://www.reichelt.de/raspberry-pi-pico-rp2040-cortex-m0-microusb-rasp-pi-pico-p295706.html?&trstct=pol_1&nbc=1)
 Display | 1x | 1.14" RGB LCD Pico Display Pack (Pimoroni) | e.g. Elektorstore [19762](https://www.elektor.de/pimoroni-raspberry-pi-pico-display-pack)
 Battery | 1x | 3,7V 1200mAh LiPo battery, JST-PH Connector | Eckstein [ZB07002](https://eckstein-shop.de/LiPoAkkuLithium-IonPolymerBatterie32C7V1200mAhJST-PHConnector)
-Servo motors | 3x | Tower Pro MG90 or compatible micro servo |
+Charger | 1x | e.g. Adafruit Micro Lipo w/MicroUSB Jack - USB LiIon/LiPoly charger | Exp-Tech [EXP-R15-414](https://www.exp-tech.de/zubehoer/batterien-akkus/lipo-charger/5869/adafruit-micro-lipo-w/microusb-jack-usb-liion/lipoly-charger)
 
+Servo motors | 3x | Tower Pro MG90 or compatible micro servo |
+Distance sensors | 3x | Pololu Distance Sensor w/ Pulse Width Output 50cm | Exp-Tech [EXP-R25-1516](https://www.exp-tech.de/sensoren/lidar/10254/pololu-distance-sensor-w/pulse-width-output-50cm)
 
 
