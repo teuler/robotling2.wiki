@@ -39,3 +39,9 @@ The current version is v0.4, which is shown here:
   - A new jumper (J3) allows to select from which voltage source the Pico is supplied - directly the battery or the 5V step-up converter. Supplying the Pico directly from 2 AAA batteries seem to have the disadvantage that even when the batteries are still quite o.k., voltage drops (e.g. by activating the motors) cause the Pico to reboot.
 * __v0.2 - Initial release__
 
+### Parts
+
+Label(s) | Description(s) | Supplier
+--- | --- | ---
+J1,J3,J4,M1-3 | Diverse male headers |
+Sensor port | 10x2 header, angled | Reichelt [MPE 088-2-020](https://www.reichelt.de/stiftleisten-2-54-mm-2x10-gewinkelt-mpe-088-2-020-p119907.html?&trstct=vrt_pdn&nbc=1)
