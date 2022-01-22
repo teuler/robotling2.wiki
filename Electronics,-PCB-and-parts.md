@@ -48,21 +48,21 @@ Label(s) | | Part | Supplier
 --- | --- | --- | ---
 J1 | 1x | 2x1 pin male header |
 J3, J4, M1-3 | 5x | 3x1 pin male headers |
-Sensor port | 1x | 10x2 pin angled male header | Reichelt [MPE 088-2-020](https://www.reichelt.de/stiftleisten-2-54-mm-2x10-gewinkelt-mpe-088-2-020-p119907.html?&trstct=vrt_pdn&nbc=1)
-J2 | 1x | Pololu 5V Step-Up Voltage Regulator U1V10F5 | Eckstein [PO2564](https://eckstein-shop.de/Pololu5VStep-UpSpannungsreglerU1V10F5)
-S1 | 1x | Switch | Eckstein [AF805](https://eckstein-shop.de/AdafruitBreadboard-friendlySPDTSlideSwitchSchiebeschalter)
+Sensor port | 1x | 10x2 pin angled male header | Reichelt <br>[MPE 088-2-020](https://www.reichelt.de/stiftleisten-2-54-mm-2x10-gewinkelt-mpe-088-2-020-p119907.html?&trstct=vrt_pdn&nbc=1)
+J2 | 1x | Pololu 5V Step-Up Voltage Regulator U1V10F5 | Eckstein <br>[PO2564](https://eckstein-shop.de/Pololu5VStep-UpSpannungsreglerU1V10F5)
+S1 | 1x | Switch | Eckstein <br>[AF805](https://eckstein-shop.de/AdafruitBreadboard-friendlySPDTSlideSwitchSchiebeschalter)
 S2 | 1x | Button | 
-Q1 | 1x | MOSFET DMG2305UX | Mouser [DMG2305UX](https://www.mouser.de/c/?q=DMG2305UX)
+Q1 | 1x | MOSFET DMG2305UX | Mouser <br>[DMG2305UX](https://www.mouser.de/c/?q=DMG2305UX)
 LED1 | 1x | 3-mm LED |
 R1, R3, R4 | 3x | 1kΩ
 R2, R5, R6 | 3x | 1.5kΩ 
 R7, R8 | 2x | 8.2kΩ
 R9 | 1x | 220Ω
-Microcontroller | 1x | Raspberry Pi Pico | e.g. Reichelt [RASP PI PICO](https://www.reichelt.de/raspberry-pi-pico-rp2040-cortex-m0-microusb-rasp-pi-pico-p295706.html?&trstct=pol_1&nbc=1)
-Display | 1x | 1.14" RGB LCD Pico Display Pack (Pimoroni) | e.g. Elektorstore [19762](https://www.elektor.de/pimoroni-raspberry-pi-pico-display-pack)
-Battery | 1x | 3,7V 1200mAh LiPo battery, JST-PH Connector | Eckstein [ZB07002](https://eckstein-shop.de/LiPoAkkuLithium-IonPolymerBatterie32C7V1200mAhJST-PHConnector)
-Charger | 1x | e.g. Adafruit Micro Lipo w/MicroUSB Jack - USB LiIon/LiPoly charger | Exp-Tech [EXP-R15-414](https://www.exp-tech.de/zubehoer/batterien-akkus/lipo-charger/5869/adafruit-micro-lipo-w/microusb-jack-usb-liion/lipoly-charger)
+Microcontroller | 1x | Raspberry Pi Pico | e.g. Reichelt <br>[RASP PI PICO](https://www.reichelt.de/raspberry-pi-pico-rp2040-cortex-m0-microusb-rasp-pi-pico-p295706.html?&trstct=pol_1&nbc=1)
+Display | 1x | 1.14" RGB LCD Pico Display Pack (Pimoroni) | e.g. Elektorstore <br>[19762](https://www.elektor.de/pimoroni-raspberry-pi-pico-display-pack)
+Battery | 1x | 3,7V 1200mAh LiPo battery, JST-PH Connector | Eckstein <br>[ZB07002](https://eckstein-shop.de/LiPoAkkuLithium-IonPolymerBatterie32C7V1200mAhJST-PHConnector)
+Charger | 1x | e.g. Adafruit Micro Lipo w/MicroUSB Jack - USB LiIon/LiPoly charger | Exp-Tech <br>[EXP-R15-414](https://www.exp-tech.de/zubehoer/batterien-akkus/lipo-charger/5869/adafruit-micro-lipo-w/microusb-jack-usb-liion/lipoly-charger)
 Servo motors | 3x | Tower Pro MG90 or compatible micro servo |
-Distance sensors | 3x | Pololu Distance Sensor <br> w/ Pulse Width Output 50cm | Exp-Tech [EXP-R25-1516](https://www.exp-tech.de/sensoren/lidar/10254/pololu-distance-sensor-w/pulse-width-output-50cm)
+Distance sensors | 3x | Pololu Distance Sensor <br> w/ Pulse Width Output 50cm | Exp-Tech <br>[EXP-R25-1516](https://www.exp-tech.de/sensoren/lidar/10254/pololu-distance-sensor-w/pulse-width-output-50cm)
 
 
