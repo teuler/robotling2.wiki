@@ -3,9 +3,7 @@
 - [PCB](#Electronics_PCB)
 - [Parts](#Electronics_Parts)
 
-## Electronics
-
-### Overview <a name="Electronics_Overview"></a>
+## Overview <a name="Electronics_Overview"></a>
 
 > Note: _The pictures show PCB version v0.2, which differs slightly from the current version v0.4 (see [below](https://github.com/teuler/robotling2/wiki/Electronics-and-PCB#pcb))._
 
@@ -17,7 +15,7 @@ Bottom side of board w/ RP2040 Pico:
 
 [<img src="https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_b_tn.jpg" alt="Drawing" width="720"/>](https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_b_tn.jpg)
 
-### Connectors <a name="Electronics_Connectors"></a>
+## Connectors <a name="Electronics_Connectors"></a>
 
 Connector | Description | MicroPython
 --- | --- | ---
