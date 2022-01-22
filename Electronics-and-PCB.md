@@ -48,3 +48,7 @@ Label(s) | Description(s) | Supplier
 --- | --- | ---
 J1,J3,J4,M1-3 | Diverse male headers |
 Sensor port | 10x2 header, angled | Reichelt [MPE 088-2-020](https://www.reichelt.de/stiftleisten-2-54-mm-2x10-gewinkelt-mpe-088-2-020-p119907.html?&trstct=vrt_pdn&nbc=1)
+J2 | Pololu 5V Step-Up Voltage Regulator U1V10F5 | Eckstein [PO2564](https://eckstein-shop.de/Pololu5VStep-UpSpannungsreglerU1V10F5)
+S1 | Switch | Eckstein [AF805](https://eckstein-shop.de/AdafruitBreadboard-friendlySPDTSlideSwitchSchiebeschalter)
+S2 | Button | 
+Q1 | MOSFET DMG2305UX | Mouser [DMG2305UX](https://www.mouser.de/c/?q=DMG2305UX)
