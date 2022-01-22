@@ -44,7 +44,7 @@ The current version is v0.4, which is shown here:
 
 ## Parts <a name="Electronics_Parts"></a>
 
-Label(s) | Description(s) | Supplier
+Label(s) | # | Description(s) | Supplier
 --- | --- | ---
 J1 | 2x1 pin male header |
 J3, J4, M1-3 | 3x1 pin male headers |
