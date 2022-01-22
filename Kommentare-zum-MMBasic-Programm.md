@@ -46,7 +46,7 @@ Const R.VERBOSE   = 0  ' 0=No logging to the console
 
 [<img src="https://github.com/teuler/robotling2/blob/main/pictures/tof_sensors.png" alt="Drawing" align="right" width="320"/>](https://github.com/teuler/robotling2/blob/main/pictures/tof_sensors.png)
 
-Der Roboter besitzt drei vorne montierte Abstandssensoren, die schräg nach unten ausgerichtet sind und den Abstand zum Boden messen. Durch diese Anordnung können nicht nur Hindernisse erkannt werden, sondern auch Tischkanten. Hier werden die relevanten Abstände definiert: Alles was im Bereich 5-20 cm gemessen wird, ist "freie Fläche", kleinere Abstände werden als Hindernisse interpretiert, größere als Kanten.
+Der Roboter besitzt drei vorne montierte [Abstandssensoren](https://www.pololu.com/product/4064), die Distanzen bis 50 cm erfassen und als gepulstes Signal zurückliefern. Sie sind schräg nach unten ausgerichtet und messen den Abstand zum Boden. Durch diese Anordnung können nicht nur Hindernisse erkannt werden, sondern auch Tischkanten. Hier werden die relevanten Abstände definiert: Alles was im Bereich 5-20 cm gemessen wird, ist "freie Fläche", kleinere Abstände werden als Hindernisse interpretiert, größere als Kanten.
 ```
 Const R.D_CLIFF   = 20 ' Distance threshold (cm) for cliff
 Const R.D_OBJECT  = 5  ' Distance threshold (cm) for obstacle
