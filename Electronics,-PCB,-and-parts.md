@@ -53,7 +53,6 @@ S1 | Switch | Eckstein [AF805](https://eckstein-shop.de/AdafruitBreadboard-frien
 S2 | Button | 
 Q1 | MOSFET DMG2305UX | Mouser [DMG2305UX](https://www.mouser.de/c/?q=DMG2305UX)
 LED1 | 3-mm LED |
-
 Microcontroller | Raspberry Pi Pico | e.g. Reichelt [RASP PI PICO](https://www.reichelt.de/raspberry-pi-pico-rp2040-cortex-m0-microusb-rasp-pi-pico-p295706.html?&trstct=pol_1&nbc=1)
 Display | 1.14" RGB LCD Pico Display Pack (Pimoroni) | e.g. Elektorstore [19762](https://www.elektor.de/pimoroni-raspberry-pi-pico-display-pack)
 
