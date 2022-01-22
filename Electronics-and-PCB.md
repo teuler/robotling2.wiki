@@ -1,6 +1,11 @@
+- [Overview](#Electronics_Overview)
+- [Connectors](#Electronics_Connectors)
+- [PCB](#Electronics_PCB)
+- [Parts](#Electronics_Parts)
+
 ## Electronics
 
-### Overview
+### Overview <a name="Electronics_Overview"></a>
 
 > Note: _The pictures show PCB version v0.2, which differs slightly from the current version v0.4 (see [below](https://github.com/teuler/robotling2/wiki/Electronics-and-PCB#pcb))._
 
@@ -12,7 +17,7 @@ Bottom side of board w/ RP2040 Pico:
 
 [<img src="https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_b_tn.jpg" alt="Drawing" width="720"/>](https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_b_tn.jpg)
 
-### Connectors 
+### Connectors <a name="Electronics_Connectors"></a>
 
 Connector | Description | MicroPython
 --- | --- | ---
@@ -25,7 +30,7 @@ Connector | Description | MicroPython
 <br> | UART channel 1 <br>I²C <br>Analog-in channel 0 <br>Analog-in channel 1 <br>Digital I/O pins <br>Analog-in channel 2 | `D4`(rx),`D5`(tx) <br>`D0`(sda),`D1`(scl) <br>`D26`(ADC0) <br>`D27`(ADC1) <br>`D3`,`D22` <br>`D28`(ADC2) |
 <br> | Note that except for the I²C connector, which has a 3V line, all connectors feature 5V support and ground. | 
 
-## PCB
+## PCB <a name="Electronics_PCB"></a>
 
 The current version is v0.4, which is shown here:
 
@@ -39,7 +44,7 @@ The current version is v0.4, which is shown here:
   - A new jumper (J3) allows to select from which voltage source the Pico is supplied - directly the battery or the 5V step-up converter. Supplying the Pico directly from 2 AAA batteries seem to have the disadvantage that even when the batteries are still quite o.k., voltage drops (e.g. by activating the motors) cause the Pico to reboot.
 * __v0.2 - Initial release__
 
-### Parts
+## Parts <a name="Electronics_Parts"></a>
 
 Label(s) | Description(s) | Supplier
 --- | --- | ---
