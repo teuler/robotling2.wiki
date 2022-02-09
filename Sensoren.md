@@ -9,16 +9,24 @@ Am hinteren Ende der Platine kann eine [STEMMA-QT](https://learn.adafruit.com/in
 
 ## Distanzsensoren<a name="Distance"></a>
 
-In der aktuellen Version sind drei vorne montierte Abstandssensoren vorgesehen. Sie sind schräg nach unten ausgerichtet und messen den Abstand zum Boden. Durch diese Anordnung können nicht nur Hindernisse erkannt werden, sondern auch Tischkanten. Hier werden die relevanten Abstände definiert: Alles was im Bereich 5-20 cm gemessen wird, ist "freie Fläche", kleinere Abstände werden als Hindernisse interpretiert, größere als Kanten.
+In der aktuellen Version sind drei vorne montierte Abstandssensoren vorgesehen. Sie sind schräg nach unten ausgerichtet und messen den Abstand zum Boden. Durch diese Anordnung können nicht nur Hindernisse erkannt werden, sondern auch Tischkanten. Alles was im Bereich von etwa 5-20 cm gemessen wird, wird als sichere, begehbare Fläche betrachtet; kleinere Abstände werden als Hindernisse interpretiert, größere als Kanten.
 
 Verschiedene Typen von Sensoren kommen hierfür in Frage. Am [Sensorport](https://github.com/teuler/robotling2/wiki/Electronics,-PCB-and-parts#Electronics_Connectors) gibt es 3 Pins, die als analoge Eingänge benutzt werden können; d.h. hier kommen z.B. die klassischen Sharp-Infrarotsensoren in Frage, die ein eine abstandsabhängige Spannung ausgeben. 
 
-Eine interessante Alternative sind digitale "time-of-flight"-Sensoren, wie die vom Typ [irs16a](https://www.pololu.com/product/4064) von Pololu. Sie messen Distanzen bis zu 50 cm und geben diese als gepulstes Signal zurück. 
+### Time-of-flight-Sensoren
+
+"Time-of-flight"-Sensoren messen den Abstand über die Laufzeit eines kurzen Infrarotpulses. Diese Sensoren gibt es in verschiedenen Ausführungen, die sich meist im Messbereich, der Messgenauigkeit und dem Ausgangssignal unterscheiden. 
+
+Die **Sensoren des Typs [irs16a](https://www.pololu.com/product/4064) von Pololu** messen Distanzen bis zu 50 cm und geben diese über die Pulsbreite eines digitalen Signals zurück. Sie benötigen jeweils nur einen digitalen Pin, was wertvolle Analogpins spart - von denen hat der Pico nur 3 verfügbar. 
+Die Verkabelung ist unten gezeigt: Das rote Kabel geht von 5V zum VCC-Pin des rechten Sensors, und von dort aus gehen Drahtbrücken zu den VCC-Pins der beiden anderen Sensoren. Das schwarze Kabel (GND) ist in analoger Weise verdrahtet. Die 3 weißen Kabel gehen zum jeweiligen Ausgangspin der Sensoren. Sie sind an D0, RX und TX angeschlossen, die als digitale Eingänge konfiguriert werden. Die STL-Datei für den entsprechenden Halter findet man [hier](xxx).
 
 <p float="center">
   <img src="https://github.com/teuler/robotling2/blob/main/pictures/tof_wiring.png" width="400" />
   <img src="https://github.com/teuler/robotling2/blob/main/pictures/IMG_8248.jpg" width="400" /> 
 </p>
+
+Eine elegantere Lösung bieten "time-of-flight"-Sensoren für den I2C-Bus, wie z.B. **Sensoren des Typs [v15310x](https://www.az-delivery.de/products/vl53l0x-time-of-flight-tof-laser-abstandssensor?variant=32344531402848)** - hier spart man einen Pin am Sensorport. 
+Diese Lösung hat **Carsten Otto** beigesteuert, der auch den entsprechenden [MicroPython-Code](xx) und die STL-Dateien für den Halter entwickelt hat.
 
 
 ## Andere Sensoren<a name="Other"></a>
