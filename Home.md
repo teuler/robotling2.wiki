@@ -28,7 +28,7 @@ For history, see release notes in [ReadMe](https://github.com/teuler/robotling2/
 4.1 [Kommentare zum Programm (German)](https://github.com/teuler/robotling2/wiki/Kommentare-zum-MMBasic-Programm)  
 5. Software - MicroPython  
 5.1 [Building MicroPython for the Pico](https://github.com/teuler/robotling2/wiki/Building-MicroPython)  
-6. [Erweiterungen & Modifikationen (German)]()
+6. [Erweiterungen & Modifikationen (German)](https://github.com/teuler/robotling2/wiki/Erweiterungen-&-Modifikationen)  
 
 ## Repository structure
 
