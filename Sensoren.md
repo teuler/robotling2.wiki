@@ -1,6 +1,8 @@
 Am vorderen Ende der [Platine](https://github.com/teuler/robotling2/wiki/Electronics,-PCB-and-parts#Electronics_Overview) befindet sich der [Sensorport](https://github.com/teuler/robotling2/wiki/Electronics,-PCB-and-parts#Electronics_Connectors), welcher Spannung (5V und 3.3V), Erde (GND) und verschiedene Microcontroller-Pins für den Anschluss z.B. von Sensoren bereitstellt. Im Folgenden wird beschrieben, wie man unterschiedliche Sensoren anschließen kann.
 
-> Anmerkung: _Die Verwendung der Pins ist flexibler, als die Beschriftung den Anschein hat. Das liegt daran, dass die Zuordnung von Funktionalität (I2C, SPI, PWM, etc.) und Pin nicht starr festgelegt ist und sich weitgehend flexibel (aber auch nicht beliebig) [konfigurieren](https://www.raspberrypi.com/documentation/microcontrollers/raspberry-pi-pico.html) lässt. Zum Beispiel können nicht nur die mit RX,TX bezeichneten Pins für eine serielle Schnittstelle (UART) verwendet werden, sondern auch die Pins SC,SD, die eigentlich für den I2C-Bus vorgesehen sind._
+> **Anmerkung**: _Die Verwendung der Pins ist flexibler, als die Beschriftung den Anschein hat. Das liegt daran, dass die Zuordnung von Funktionalität (I2C, SPI, PWM, etc.) und Pin nicht starr festgelegt ist und sich weitgehend flexibel (aber auch nicht beliebig) [konfigurieren](https://www.raspberrypi.com/documentation/microcontrollers/raspberry-pi-pico.html) lässt. Zum Beispiel können nicht nur die mit RX,TX bezeichneten Pins für eine serielle Schnittstelle (UART) verwendet werden, sondern auch die Pins SC,SD, die eigentlich für den I2C-Bus vorgesehen sind._
+
+Am hinteren Ende der Platine kann eine STEMMA-Buchse aufgelötet werden, die den I2C-Bus für [andere Sensoren](#Other) zur Verfügung stellt.
 
 - [Distanzsensoren](#Distance)
 - [Andere Sensoren](#Other)
@@ -17,4 +19,4 @@ Eine interessante Alternative sind digitale "time-of-flight"-Sensoren, wie die v
 
 ## Andere Sensoren<a name="Other"></a>
 
-Am hinteren Ende der [https://github.com/teuler/robotling2/wiki/Electronics,-PCB-and-parts#Electronics_Overview](Platine) - gegenüber vom Sensorport - kann eine [STEMMA-Buchse](https://learn.adafruit.com/introducing-adafruit-stemma-qt) aufgelötet werden. Für diesen standartisierten Anschluss gibt es eine Reihe von 
+Die [STEMMA-Buchse](https://learn.adafruit.com/introducing-adafruit-stemma-qt) stellt den I2C-Bus zur Verfügung. Für diesen standardisierten Anschluss gibt es eine Reihe von Breakout-Boards mit vieler Vielzahl an Sensoren.
