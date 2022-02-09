@@ -1,3 +1,7 @@
+Am vorderen Ende der [Platine](https://github.com/teuler/robotling2/wiki/Electronics,-PCB-and-parts#Electronics_Overview) befindet sich der [Sensorport](https://github.com/teuler/robotling2/wiki/Electronics,-PCB-and-parts#Electronics_Connectors), welcher Spannung (5V und 3.3V), Erde (GND) und verschiedene Microcontroller-Pins für den Anschluss z.B. von Sensoren bereitstellt. Im Folgenden wird beschrieben, wie man unterschiedliche Sensoren anschließen kann.
+
+> Anmerkung: _Die Verwendung der Pins ist flexibler, als die Beschriftung den Anschein hat. Das liegt daran, dass die Zuordnung von Funktionalität (I2C, SPI, PWM, etc.) und Pin nicht starr festgelegt ist und sich weitgehend flexibel (aber auch nicht beliebig) [konfigurieren](https://www.raspberrypi.com/documentation/microcontrollers/raspberry-pi-pico.html) lässt. Zum Beispiel können nicht nur die mit RX,TX bezeichneten Pins für eine serielle Schnittstelle (UART) verwendet werden, sondern auch die Pins SC,SD, die eigentlich für den I2C-Bus vorgesehen sind._
+
 - [Distanzsensoren](#Distance)
 - [Andere Sensoren](#Other)
 
