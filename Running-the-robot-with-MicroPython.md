@@ -2,11 +2,13 @@
 
 [MicroPython](https://micropython.org/) is an implementation of Python for microcontrollers, initiated by Damien George and further developed by a very active group around him. There are tons of websites, tutorials etc. on the web, which is why I keep the introduction short here.
 
-## Loading the MicroPython firmware
+## Flashing the MicroPython firmware
 
-Official builds for all microcontrollers for which a MicroPython port is available, can be downloaded [here](https://micropython.org/download/). There are also firmware versions for different boards with the [Raspberry Pi Pico (RM2040)](https://micropython.org/download/rp2-pico/) chip, where also detailed upload instructions are given. 
+Official builds for all microcontrollers for which a MicroPython port is available, can be downloaded [here](https://micropython.org/download/). There are also firmware versions for different boards with the [Raspberry Pi Pico (RM2040)](https://micropython.org/download/rp2-pico/) chip. 
 
 > _Important: If a display such as [Pimoroni's Pico Display Pack](https://shop.pimoroni.com/products/pico-display-pack) is to be used, then an extended firmware is required: Pimoroni maintains in their [Pico repository](https://github.com/pimoroni/pimoroni-pico) a fork of MicroPython that supports their gadgets in their repository, from where the [latest firmware](https://github.com/pimoroni/pimoroni-pico/releases/tag/v1.18.1) can be downloaded._
+
+If the Pico already contains UF2 bootloader, flashing the firmware is easy. To get the board in bootloader mode ready for the firmware update, execute `machine.bootloader()` at the MicroPython REPL. Alternatively, hold down the `BOOTSEL` button while plugging the board into USB. The `.uf2` file downloaded from the aforementioned repository should then be copied to the USB mass storage device that appears. Once programming of the new firmware is complete the device will automatically reset and be ready for use.
 
 Some hints:
 
