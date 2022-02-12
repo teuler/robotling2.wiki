@@ -10,6 +10,7 @@ Eine komplette Liste der Teile findet man [hier](https://github.com/teuler/robot
 
 ### 3D-Druck
 https://github.com/teuler/robotling2/blob/main/printed_parts/board_carrier.stl
+https://github.com/teuler/robotling2/blob/main/printed_parts/front_bottom.stl
 
 ...
 
