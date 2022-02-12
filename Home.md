@@ -38,6 +38,8 @@ Robotling2 was introduced as a community project in the German [Make issue 6'202
 
 [<img src="https://github.com/teuler/robotling2/blob/main/pictures/Make_06_21.png" width="210" />](https://github.com/teuler/robotling2/blob/main/pictures/Make_06_21.png)
 
+_Cover picture(s): Heise-Verlag. Editor: Carsten Wartmann._
+
 ## Repository structure
 
 ```
