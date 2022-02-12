@@ -5,6 +5,10 @@
 
 ## Übersicht <a name="Electronics_Overview"></a>
 
+[*Sensorport*](https://github.com/teuler/robotling2/wiki/Sensoren) (Sensor connector, links im Bild) und STEMMA-Anschluss (rechts im Bild) dienen dem Anschluss verschiedener Sensoren. Der *Reset button* löst einen Reboot des Pico aus. 
+
+Die Spannung vom LiPo-Akku wird auf 5V stabilisiert (5V step-up regulator). Die Platine hat keinen LiPo-Charger, daher soll der MOSFET (Q1) verhindern, dass Strom vom USB-Anschluss in den Akku fließt, wenn beide an das Board angeschlossen sind. Details sind auf den Seiten 19-20 des ["Raspberry Pi Pico Datasheet" PDFs](https://www.raspberrypi.com/documentation/microcontrollers/raspberry-pi-pico.html#raspberry-pi-pico) erklärt.
+
 > Achtung: _Die Bilder zeigen die Platinenversion v0.2, die sich leicht von der aktuellen Version v0.4 unterscheidet (siehe [unten](https://github.com/teuler/robotling2/wiki/Electronics-and-PCB#pcb))._
 
 Oberseite (ohne Display; siehe Auschnitt):
