@@ -21,7 +21,7 @@ Anschluss | Beschreibung | MicroPython
 --- | --- | ---
 **J1** | Batterieanschluss (e.g. LiPo-Akku) |
 **J2** | Sockel für [5V step-up Spannungswandler](https://www.pololu.com/product/2564) module, which supplies all 5V functions on the board. |
-**J3** | Auswahl der Spannungsquelle für den Pico. In der Ansicht wie im Foto: Jumperstellung  `[oo]o` verbindet den Pico mit dem 5V-Spannungswandler, `o[oo]` verbindet den Pico direkt mit der Batterie |
+**J3** | Auswahl der Spannungsquelle für den Pico. In der Platinensansicht (siehe unten): Jumperstellung  `[oo]o` verbindet den Pico mit dem 5V-Spannungswandler, `o[oo]` verbindet den Pico direkt mit der Batterie |
 **J4** | Erweiterungsanschluss mit `D9`, 5V und Erde (GND) | 
 **M1,2,3** | Anschlüsse für Servos 1, 2 und 3; `D` bezeichnet den digitalen Pin (normalerweise das gelbe Kabel) |
 **Sensorport** | Von oben links nach unten rechts: |
@@ -29,21 +29,23 @@ Anschluss | Beschreibung | MicroPython
 
 ## Platine (PCB) <a name="Electronics_PCB"></a>
 
-The current version is v0.4, which is shown here:
+Die aktuelle Version ist v0.4, wie hier gezeigt:
 
 [<img src="https://github.com/teuler/robotling2/blob/main/pictures/robotling2_v4_Leiterplatte.png" alt="Drawing" width="720"/>](https://github.com/teuler/robotling2/blob/main/pictures/robotling2_v4_Leiterplatte.png)
 
 * __v0.4 - Minor revisions__
-  - Pin 22 now available at the sensor port
-  - Pin 9 available via a new 3-pin socket (w/ ground and 5V), e.g. for a NeoPixel (not yet tested)
+  - Pin 22 am Sensorport
+  - Pin 9 verfügbar via 3-Pin Erweiterungsanschluss (mit GND und 5V), z.B. für einen NeoPixel (bisher nicht getestet)
 * __v0.3 - Minor revisions__
-  - Servo motor M3 nows uses pin 21 instead of pin 9, because pin 9 is affected by the pico display board (ie. the PWM control of the RGB LED; for details, see [here](https://github.com/pimoroni/pimoroni-pico/issues/119))
-  - A new jumper (J3) allows to select from which voltage source the Pico is supplied - directly the battery or the 5V step-up converter. Supplying the Pico directly from 2 AAA batteries seem to have the disadvantage that even when the batteries are still quite o.k., voltage drops (e.g. by activating the motors) cause the Pico to reboot.
+  - Servomotoren benutzen nun Pin 21 statt Pin 9, da Pin 9 beeinträchtig wird, wenn das Display angeschlossen ist (siehe[hier](https://github.com/pimoroni/pimoroni-pico/issues/119))
+  - Ein neuer Jumper (J3) erlaubt es, die Spannungsquelle für den Pico zu wählen - direkt aus der Batterie/dem Akku oder über den 5V-Spannungswandler. Die Spannungsversorgung direkt vom Akku hatte den Nachteil, dass die Spannung u.U. nicht so stabil ist (z.B., wenn die Servos starten), so dass es zu Reboots kam.
 * __v0.2 - Initial release__
 
-## Parts <a name="Electronics_Parts"></a>
+## Teile <a name="Electronics_Parts"></a>
 
-Label(s) | | Part | Supplier
+Bezeichnung | | Teil | mögliche Bezugsquelle
+--- | --- | --- | ---
+Elektronikkomponenten
 --- | --- | --- | ---
 J1 | 1x | 2x1 pin male header |
 J3, J4, M1-3 | 5x | 3x1 pin male headers |
@@ -63,5 +65,10 @@ Battery | 1x | 3,7V 1200mAh LiPo battery, JST-PH Connector | Eckstein <br>[ZB070
 Charger | 1x | e.g. Adafruit Micro Lipo w/MicroUSB Jack - USB LiIon/LiPoly charger | Exp-Tech <br>[EXP-R15-414](https://www.exp-tech.de/zubehoer/batterien-akkus/lipo-charger/5869/adafruit-micro-lipo-w/microusb-jack-usb-liion/lipoly-charger)
 Servo motors | 3x | Tower Pro MG90 or compatible micro servo |
 Distance sensors | 3x | Pololu Distance Sensor <br> w/ Pulse Width Output 50cm | Exp-Tech <br>[EXP-R25-1516](https://www.exp-tech.de/sensoren/lidar/10254/pololu-distance-sensor-w/pulse-width-output-50cm)
+--- | --- | --- | ---
+Mechanische Bauteile
+--- | --- | --- | ---
+Kugellager | 6x | Rillen-Kugellager 6 x 3 x 2,5 mm MR63ZZ | z.B. [Amazon](https://www.amazon.de/gp/product/B07BG96MH9/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
+
 
 Weiter zu [Erweiterungen & Modifikationen](https://github.com/teuler/robotling2/wiki/Erweiterungen-&-Modifikationen)  
