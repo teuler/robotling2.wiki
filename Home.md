@@ -28,7 +28,7 @@ For history, see release notes in [ReadMe](https://github.com/teuler/robotling2/
 4.2 [Kommentare zum Programm (DE)](https://github.com/teuler/robotling2/wiki/Kommentare-zum-MMBasic-Programm)  
 4.3 [Building PicoMite MMBasic](https://github.com/teuler/robotling2/wiki/Building-the-PicoMite-MMBasic-firmware)  
 5. Software - MicroPython  
-5.1 [Running the robot with MicroPython](https://github.com/teuler/robotling2/wiki/Running-the-robot-with-MicroPython)
+5.1 [Running the robot with MicroPython](https://github.com/teuler/robotling2/wiki/Running-the-robot-with-MicroPython)  
 5.2 [Building MicroPython for the Pico](https://github.com/teuler/robotling2/wiki/Building-MicroPython)  
 6. [Erweiterungen & Modifikationen (DE)](https://github.com/teuler/robotling2/wiki/Erweiterungen-&-Modifikationen)  
 
