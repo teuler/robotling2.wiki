@@ -19,7 +19,7 @@ For project history, see release notes in [ReadMe](https://github.com/teuler/rob
 ## Publications
 
 Robotling2 was introduced as a community project in  the German [Make issue 6'2021](https://www.heise.de/select/make/2021/6/2126409051436893009). 
-[<img src="https://github.com/teuler/robotling2/blob/main/pictures/Make_06_21.png" alt="Drawing" />](https://github.com/teuler/robotling2/blob/main/pictures/Make_06_21.png)
+[<img src="https://github.com/teuler/robotling2/blob/main/pictures/Make_06_21.png" align="center" />](https://github.com/teuler/robotling2/blob/main/pictures/Make_06_21.png)
 
 ## Content
 
