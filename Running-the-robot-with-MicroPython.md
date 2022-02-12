@@ -1,6 +1,6 @@
 ## MicroPython
 
-[MicroPython](https://micropython.org/) is an implementation of Python for microcontrollers, initiated by Damien George and further developed by a very active group around him. There are tons of websites, tutorials etc. on the web, which is why I say here no more.
+[MicroPython](https://micropython.org/) is an implementation of Python for microcontrollers, initiated by Damien George and further developed by a very active group around him. The [documentation](https://docs.micropython.org/en/latest/) is excellent and there are tons of websites, tutorials etc. on the web, which is why I say here no more.
 
 ## Flashing the MicroPython firmware
 
