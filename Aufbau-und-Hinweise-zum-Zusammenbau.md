@@ -8,8 +8,11 @@ Eine komplette Liste der Teile findet man [hier](https://github.com/teuler/robot
 
 ## Hinweise zum Zusammenbau
 
+### Verkabelung
+Die Servokabel fädelt man von unten durch das zentrale Loch in der Grundplatte; wenn man dann die Anschlüsse für die Servos unten an die Platine angelötet, liegt fast die ganze Verkabelung innen. Das Kabel um Akku führe ich außen herum, da man den Akku leicht wechseln können muss.
+
 ### 3D-Druck
-Alle `.stl`-Dateien sind (nun) so orientiert, wie sie gedruckt werden sollen. Manche Teile (Überhang) benötigen Support. Ich habe einen Dremel 3D45 verwendet (Standard-Einstellungen "Medium Quality - 0.2 mm; gradual infill") und als Druckfilament ECO-ABS. PLA funktioniert in der Regel auch; mein Eindruck ist allerdings, dass die Teile spröder sind und man vorsichtiger sein muss, wenn man Teile etwas aufbiegt um sie zu montieren.
+Alle `.stl`-Dateien sind (nun) so orientiert, wie sie gedruckt werden sollen. Manche Teile (Überhang) benötigen Support. Ich habe einen [Dremel 3D45](https://www.dremel.com/de/de/p/dremel-digilab-3d45-3d-drucker-3d45-01-v724) verwendet (Standard-Einstellungen "Medium Quality - 0.2 mm; gradual infill") und als Druckfilament ECO-ABS. PLA funktioniert in der Regel auch; mein Eindruck ist allerdings, dass die Teile spröder sind und man vorsichtiger sein muss, wenn man Teile etwas aufbiegt um sie zu montieren.
 
 ### Schrauben
 An allen Stellen, wo man eine Schraube durch stecken kann, werden M3 Nylonschrauben mit Muttern verwendet - außer bei der Montage der Platine, wo man M2 Metall-Durchsteckschrauben mit Mutter benötigt. Dort, wo etwas in einen Kunstoffblock verschraubt wird (z.B. die Servos), benötigt man kleine Einzugschrauben; hier verwende ich die Schrauben, die üblicherweise mit Servos geliefert werden. Für das "Scharnier" am Sensorarm verwende ich eine M4 Metallschraube mit Mutter.
@@ -23,9 +26,6 @@ Die Vorder- und Hinterbeine einer Seite sind unten mit einer [Stange](https://gi
 ### Füße
 Damit die Füße weniger rutschen, kann man ein kurzes Stück Schrumpfschlauch überstülpen (Tipp von *Carsten Wartmann*) oder alternativ "Gummischuhe" verwenden (z.B. [diese](https://www.amazon.de/gp/product/B07VC4MV21/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&th=1); Tipp von _Carsten Otto_).
 
-
-
-    Mit welchen Schrauben erfolgen die Verbindungen (M2 habe ich jetzt verwendet, bis auf 4 * M3)
     Wie ist die Kabelführung gedacht. Einige Öffnungen in den gedruckten Teilen lassen den Schluss zu, hier gibt es ein Konzept, leider bin ich nicht dahinter gekommen.
     Welche Positionen sind mit Muttern zu sichern, welche halten so.
     Welche Kugellager werden verwendet. (10 stücke MR63ZZ Mini Kugellager doppelt geschirmt Lager für 3D Drucker Modell 3x6x2,5mm : Amazon.de: Baumarkt)
