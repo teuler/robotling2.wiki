@@ -9,14 +9,10 @@ Eine komplette Liste der Teile findet man [hier](https://github.com/teuler/robot
 ## Hinweise zum Zusammenbau
 
 ### 3D-Druck
-https://github.com/teuler/robotling2/blob/main/printed_parts/board_carrier.stl
-https://github.com/teuler/robotling2/blob/main/printed_parts/front_bottom.stl
-
-...
+Alle `.stl`-Dateien sind (nun) so orientiert, wie sie gedruckt werden sollen. Manche Teile (Überhang) benötigen Support. Ich habe einen Dremel 3D45 verwendet (Standard-Einstellungen "Medium Quality - 0.2 mm; gradual infill") und als Druckfilament ECO-ABS. PLA funktioniert in der Regel auch; mein Eindruck ist allerdings, dass die Teile spröder sind und man vorsichtiger sein muss, wenn man Teile etwas aufbiegt um sie zu montieren.
 
 ### Schrauben
-... Mit welchen Schrauben erfolgen die Verbindungen (M2 habe ich jetzt verwendet, bis auf 4 * M3)
-
+An allen Stellen, wo man eine Schraube durch stecken kann, werden M3 Nylonschrauben mit Muttern verwendet - außer bei der Montage der Platine, wo man M2 Metall-Durchsteckschrauben mit Mutter benötigt. Dort, wo etwas in einen Kunstoffblock verschraubt wird (z.B. die Servos), benötigt man kleine Einzugschrauben; hier verwende ich die Schrauben, die üblicherweise mit Servos geliefert werden. Für das "Scharnier" am Sensorarm verwende ich eine M4 Metallschraube mit Mutter.
 
 ### Lagerung der Beine
 Vorne unten (links und rechts) sowie hinten oben und unten (links und rechts) müssen Rillenkugellager ([6 x 3 x 2,5 mm MR63ZZ](https://www.amazon.de/gp/product/B07BG96MH9/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)) eingesetzt werden, damit die Beine gut sitzen und sich leicht bewegen lassen.
