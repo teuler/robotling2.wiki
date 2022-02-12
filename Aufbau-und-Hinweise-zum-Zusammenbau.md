@@ -9,3 +9,5 @@ Eine komplette Liste der Teile findet man [hier](https://github.com/teuler/robot
 ## Hinweise zum Zusammenbau
 
 TODO
+
+[Elektronik, Platine und Teile](https://github.com/teuler/robotling2/wiki/Electronik,-Platine,-und-Teile)  
