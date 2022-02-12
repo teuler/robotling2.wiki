@@ -18,7 +18,7 @@ Unterseite mit Pico montiert:
 ## Anschlüsse <a name="Electronics_Connectors"></a>
 
 Anschluss | Beschreibung | MicroPython
---- | --- | ---
+|:---|:---|:---
 **J1** | Batterieanschluss (e.g. LiPo-Akku) |
 **J2** | Sockel für [5V step-up Spannungswandler](https://www.pololu.com/product/2564) module, which supplies all 5V functions on the board. |
 **J3** | Auswahl der Spannungsquelle für den Pico. In der Platinensansicht (siehe unten): Jumperstellung  `[oo]o` verbindet den Pico mit dem 5V-Spannungswandler, `o[oo]` verbindet den Pico direkt mit der Batterie |
