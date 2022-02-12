@@ -16,7 +16,6 @@ These instructions were compiled from [here](https://github.com/v923z/micropytho
    sudo apt install cmake gcc-arm-none-eabi build-essential
    ```
 
-
 3. Clone and prepare the pico SDK:
    ```
    git clone -b master https://github.com/raspberrypi/pico-sdk.git
@@ -69,19 +68,3 @@ These instructions were compiled from [here](https://github.com/v923z/micropytho
    The file `firmware.uf2` in the folder `build` contains the firmware image. 
 
    Disconnect the Pico board from the USB cable, press the button on the    board and keep it pressed while plugging in the USB cable. After releasing the button, a drive `RPI-RP2` pops up. Drag the file `firmware.uf2` onto that drive. The board should restart and offer the MicroPython REPL.
-
-
-## Notes
-
-Building for Nano RP2040 Connect:
-```
-cd ~/pico/micropython/
-git submodule update --init lib/mynewt-nimble
-cd ports/rp2
-make -j 8 BOARD=ARDUINO_NANO_RP2040_CONNECT
-```
-
-It may be necessary to install a higher version of the gcc:
-```
-sudo apt install gcc-10
-```
