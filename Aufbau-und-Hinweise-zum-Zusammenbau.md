@@ -10,4 +10,4 @@ Eine komplette Liste der Teile findet man [hier](https://github.com/teuler/robot
 
 TODO
 
-[Elektronik, Platine und Teile](https://github.com/teuler/robotling2/wiki/Electronik,-Platine,-und-Teile)  
+Weiter zu [Elektronik, Platine und Teile](https://github.com/teuler/robotling2/wiki/Electronik,-Platine,-und-Teile)  
