@@ -1,6 +1,6 @@
 [Home](https://github.com/teuler/robotling2/wiki)
 
-1. Mechanics
+1. [Mechanik (DE)](https://github.com/teuler/robotling2/wiki/Mechanik)  
 2. [Electronics, PCB and parts](https://github.com/teuler/robotling2/wiki/Electronics,-PCB-and-parts)
 3. [Sensoren (DE)](https://github.com/teuler/robotling2/wiki/Sensoren) 
 4. Software - MMBasic  
