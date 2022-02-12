@@ -4,6 +4,9 @@ Robotling2 is a small, simple 6-legged robot using the new Raspberry Pi microcon
 
 [<img src="https://github.com/teuler/robotling2/blob/main/pictures/Full.png" alt="Drawing" width="420"/>](https://github.com/teuler/robotling2/blob/main/pictures/Full.png)[<img src="https://github.com/teuler/robotling2/blob/main/pictures/GIF3.gif" alt="Drawing" width="420"/>](https://github.com/teuler/robotling2/blob/main/pictures/GIF3.gif)
 
+[<img src="https://github.com/teuler/robotling2/blob/main/pictures/Make_06_21.png" alt="Drawing" align="right"/>](https://github.com/teuler/robotling2/blob/main/pictures/Make_06_21.png)
+Featured in [Make 6`21)[https://www.heise.de/select/make/2021/6/2126409051436893009].
+
 ### Features
 * Robotling2 PCB hosts a [RP2040 Pico](https://www.raspberrypi.org/documentation/rp2040/getting-started/)
 * Board controls 3 servos and features a "sensor port" with connectors for 3 analog sensors (5V-tolerant), 1 digital I/O, I²C, and UART, as well as 5V and 3.3V power.
