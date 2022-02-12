@@ -12,5 +12,6 @@ If the Pico already contains UF2 bootloader, which is usually the case, flashing
 
 Some hints:
 
-- Before loading a new firmeware onto a microcontroller, it can be useful to first "nuke" the controller, meaning to [reset the flash completely](https://www.raspberrypi.com/documentation/microcontrollers/raspberry-pi-pico.html#resetting-flash-memory). **Note that this also deletes all files on in the flash! Before updating, always make sure that you have a backup of your code!**
+- Before loading a new firmeware onto a microcontroller, it can be useful to first "nuke" the controller, meaning to [reset the flash completely](https://www.raspberrypi.com/documentation/microcontrollers/raspberry-pi-pico.html#resetting-flash-memory). 
+  > **Important: Note that this also deletes all files on in the flash! Before updating, always make sure that you have a backup of your code!**
 - How to build the MicroPython firmware, is explained [here](https://github.com/teuler/robotling2/wiki/Building-MicroPython).
