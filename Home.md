@@ -20,10 +20,6 @@ For history, see release notes in [ReadMe](https://github.com/teuler/robotling2/
 
 [Home](https://github.com/teuler/robotling2/wiki)
 
-[Home](https://github.com/teuler/robotling2/wiki)
-
-[Home](https://github.com/teuler/robotling2/wiki)
-
 1. Mechanics
 2. [Electronics, PCB and parts](https://github.com/teuler/robotling2/wiki/Electronics,-PCB-and-parts)
 3. [Sensoren (German)](https://github.com/teuler/robotling2/wiki/Sensoren) 
