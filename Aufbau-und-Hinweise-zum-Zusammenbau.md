@@ -8,6 +8,10 @@ Eine komplette Liste der Teile findet man [hier](https://github.com/teuler/robot
 
 ## Hinweise zum Zusammenbau
 
+### Schrauben
+... Mit welchen Schrauben erfolgen die Verbindungen (M2 habe ich jetzt verwendet, bis auf 4 * M3)
+
+
 ### Lagerung der Beine
 Vorne unten (links und rechts) sowie hinten oben und unten (links und rechts) müssen Rillenkugellager ([6 x 3 x 2,5 mm MR63ZZ](https://www.amazon.de/gp/product/B07BG96MH9/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)) eingesetzt werden, damit die Beine gut sitzen und sich leicht bewegen lassen.
 
@@ -17,20 +21,7 @@ Die Vorder- und Hinterbeine einer Seite sind unten mit einer [Stange](https://gi
 ### Füße
 Damit die Füße weniger rutschen, kann man ein kurzes Stück Schrumpfschlauch überstülpen (Tipp von *Carsten Wartmann*) oder alternativ "Gummischuhe" verwenden (z.B. [diese](https://www.amazon.de/gp/product/B07VC4MV21/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&th=1); Tipp von _Carsten Otto_).
 
-Der Wechsel des Displays (Coolwell Waveshare 1.14inch LCD Display Module for Raspberry Pi Pico, Embedded ST7789 Driver, 65K RGB Colors, 240×135 Pixels, Using SPI Bus: Amazon.de: Computer & Zubehör) erzwang ein paar Änderungen auf dem PCB, dies habe ich auf dem bestehenden PCB durch geführt, die entsprechenden Leitungen habe ich aufgetrennt und mit einem Draht an die richtige Position am RPI Pico geführt. Um das Display noch gut stecken zu können und Platz für die Modifikationen zu haben wurden lange Pfostenverbinder (POPESQ® 5 Stk. x Stiftleiste 2.54mm 40 polig Ausschneidbar Gerade Lang #A2704 : Amazon.de: Computer & Zubehör) verwendet, allerdings rutschte dadurch der Pico 3 mm tiefer, dies habe ich durch eine Adapterplatte korrigiert, so dass der Stecker wieder passte.
 
- 
- 
-
-Abstandssensoren: VL53L0X Time-of-Flight (ToF) Laser Abstandssensor kompatibel mit Ardui – AZ-Delivery
-
-DC/DC-Wandler: MT3608 DC-DC Netzteil Adapter Step up Modul – AZ-Delivery
-
-Servomotoren: MG90S Micro Servomotor kompatibel mit Arduino – AZ-Delivery (! Fehlerteufel, es sind 180° Servos)
-
- 
-
-Für das Wiki wären folgende Hinweise für mich hilfreich gewesen:
 
     Mit welchen Schrauben erfolgen die Verbindungen (M2 habe ich jetzt verwendet, bis auf 4 * M3)
     Wie ist die Kabelführung gedacht. Einige Öffnungen in den gedruckten Teilen lassen den Schluss zu, hier gibt es ein Konzept, leider bin ich nicht dahinter gekommen.
