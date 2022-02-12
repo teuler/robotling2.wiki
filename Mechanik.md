@@ -1,14 +1,9 @@
+** Fortbewegung
 
 Der Roboter benutzt ein sehr einfaches Prinzip zur Fortbewegung, das im 20 Jahre alten Buch [„Insectronics“ von Karl Williams](https://www.amazon.de/Insectronics-Build-Walking-Electronics-Robotics/dp/0071412417) beschrieben ist.
-
-
-[<img src="https://github.com/teuler/robotling2/blob/main/pictures/Abb_Mechanik_2.png" alt="Drawing" width="720"/>](https://github.com/teuler/robotling2/blob/main/pictures/Abb_Mechanik_2.png)
-
 
 Der erste Servo bewegt das rechte Vorder- und Hinterbein vor oder zurück; der zweite Servo tut dies auf der linken Seite. Der dritte Servo bewegt die mittleren Beine auf und ab. Um vorwärtszulaufen, kippt der dritte Servo den Roboter zunächst auf eine Seite, sodass nur das Vorder- und Hinterbein der anderen Seite den Boden berühren. Schwingen diese Beine nun nach hinten, bewegt sich der Roboter schräg nach vorne. Gleichzeitig drehen sich die in der Luft hängenden Vorder- und Hinterbeine nach vorne. Dann kippt der Roboter auf die andere Seite, und die nun auf dem Boden stehenden Beine bewegen sich zurück – es entsteht eine etwas watschelnde Vorwärtsbewegung. 
 
 [<img src="https://github.com/teuler/robotling2/blob/main/pictures/Abb_Mechanik_1.png" alt="Drawing" width="720"/>](https://github.com/teuler/robotling2/blob/main/pictures/Abb_Mechanik_1.png)
 
-Um auf der Stelle zu drehen, muss man diese Sequenz nur leicht abändern; zum rückwärts krabbeln, kehrt man die Bewegungsrichtung der Beine einfach um. Wegen dieser einfachen Mechanik, benötigt das Design bis auf die 3D-gedruckten Teile nur die Servos, einen Akku und eine einfache Platine mit Pico-Controller. Kugellager an den Stellen, an denen sich Plastikteile gegeneinander bewegen, sind empfohlen, aber nicht notwendig. Die hier gezeigte Version besitzt außerdem ein kleines OLED-Display, auf dem der Zustand des Roboters angezeigt wird, sowie drei vorne montierte Abstandssensoren. Letztere sind schräg nach unten ausgerichtet und messen den Abstand zum Boden vor der Maschine. Durch diesen Trick können nicht nur Hindernisse erkannt werden (d.h. der Abstand kürzer als erwartet), sondern auch Tischkanten (d.h. der Abstand ist größer als erwartet). Gesteuert wird der Robotling2 von einem in MMBasic geschriebenen Programm. MMBasic wurde von Geoff Graham für Mikrocontroller geschrieben und ist unter Makern in Australien sehr populär. MMBasic erlaubt direkt auf die Hardware des Pico zuzugreifen und unterstützt SD-Karten, viele TFT-Displays und Sensoren. Als Besonderheit bietet MMBasic einen eingebauten Editor mit Syntax-Highlighting – d.h. programmieren kann man in einem Terminalprogramm direkt „auf dem Chip“. Obwohl der BASIC-Code interpretiert wird, läuft er sehr schnell. MMBasic bietet sich damit neben MicroPython und C(++) als weitere Programmiersprache für Mikrocontroller an – und bringt etwas vom unmittelbaren Programmiergefühl der 80er Jahre zurück. 
-
-[<img src="https://github.com/teuler/robotling2/blob/main/pictures/Full.png" alt="Drawing" width="420"/>](https://github.com/teuler/robotling2/blob/main/pictures/Full.png)
+Um auf der Stelle zu drehen, muss man diese Sequenz nur leicht abändern; zum rückwärts krabbeln, kehrt man die Bewegungsrichtung der Beine einfach um. 
