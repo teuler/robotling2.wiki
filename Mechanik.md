@@ -1,4 +1,4 @@
-** Fortbewegung
+## Fortbewegung
 
 Der Roboter benutzt ein sehr einfaches Prinzip zur Fortbewegung, das im 20 Jahre alten Buch [„Insectronics“ von Karl Williams](https://www.amazon.de/Insectronics-Build-Walking-Electronics-Robotics/dp/0071412417) beschrieben ist.
 
