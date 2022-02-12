@@ -1,1 +1,0 @@
-Weiter zu [Aubau und Hinweise zum Zusammenbau](https://github.com/teuler/robotling2/wiki/Aufbau-und-Hinweise-zum-Zusammenbau)  
