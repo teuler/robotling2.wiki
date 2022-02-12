@@ -14,7 +14,7 @@ Alle `.stl`-Dateien sind (nun) so orientiert, wie sie gedruckt werden sollen. Fo
 Ich habe einen [Dremel 3D45](https://www.dremel.com/de/de/p/dremel-digilab-3d45-3d-drucker-3d45-01-v724) verwendet (Standard-Einstellungen "Medium Quality - 0.2 mm; gradual infill") und als Druckfilament ECO-ABS. PLA funktioniert in der Regel auch; mein Eindruck ist allerdings, dass die Teile spröder sind und man vorsichtiger sein muss, wenn man Teile etwas aufbiegt um sie zu montieren.
 
 ### Schrauben
-An allen Stellen, wo man eine Schraube durch stecken kann, werden M3 Nylonschrauben mit Muttern verwendet - außer bei der Montage der Platine, wo man M2 Metall-Durchsteckschrauben mit Mutter benötigt. Dort, wo etwas in einen Kunstoffblock verschraubt wird (z.B. die Servos), benötigt man kleine Einzugschrauben; hier verwende ich die Schrauben, die üblicherweise mit Servos geliefert werden. Für das "Scharnier" am Sensorarm verwende ich eine M4 Metallschraube mit Mutter.
+An allen Stellen, wo man eine Schraube durch stecken kann, werden M3 Nylonschrauben mit Muttern verwendet - außer bei der Montage der Platine, wo man M2 Metall-Durchsteckschrauben mit Mutter benötigt. Dort, wo etwas in einen Kunststoffblock verschraubt wird (z.B. die Servos), benötigt man kleine Einzugschrauben; hier verwende ich die Schrauben, die üblicherweise mit Servos geliefert werden. Für das "Scharnier" am Sensorarm verwende ich eine M4 Metallschraube mit Mutter.
 
 ### Lagerung der Beine
 Vorne unten (links und rechts) sowie hinten oben und unten (links und rechts) müssen Rillenkugellager ([6 x 3 x 2,5 mm MR63ZZ](https://www.amazon.de/gp/product/B07BG96MH9/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)) eingesetzt werden, damit die Beine gut sitzen und sich leicht bewegen lassen.
