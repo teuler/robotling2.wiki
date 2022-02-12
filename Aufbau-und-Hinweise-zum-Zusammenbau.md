@@ -8,6 +8,6 @@ Eine komplette Liste der Teile findet man [hier](https://github.com/teuler/robot
 
 ## Hinweise zum Zusammenbau
 
-TODO
+* Die Vorder- und Hinterbeine einer Seite sind unten mit einer [Stange](https://github.com/teuler/robotling2/blob/main/printed_parts/bar_medium.stl) verbunden, um sie gemeinsam mit einem Servo zu bewegen. Es gibt drei verschieden lange Stangen; je nach Stangenlänge, ist die Grundstellung der Beine etwas anders (eher rechtwinklig zu den Seiten oder etwas nach vorne und hinten angewinkelt. Welche Stange man wählt, ist Geschmackssache; allerdings gilt: je länger die Stange, desto mehr wird der Bewegungsspielraum der Beine eingeschränkt.
 
 Weiter zu [Elektronik, Platine und Teile](https://github.com/teuler/robotling2/wiki/Electronik,-Platine,-und-Teile)  
