@@ -5,6 +5,7 @@ Robotling2 is a small, simple 6-legged robot using the new Raspberry Pi microcon
 [<img src="https://github.com/teuler/robotling2/blob/main/pictures/Full.png" alt="Drawing" width="420"/>](https://github.com/teuler/robotling2/blob/main/pictures/Full.png)[<img src="https://github.com/teuler/robotling2/blob/main/pictures/GIF3.gif" alt="Drawing" width="420"/>](https://github.com/teuler/robotling2/blob/main/pictures/GIF3.gif)
 
 ## Features
+
 * Robotling2 PCB hosts a [RP2040 Pico](https://www.raspberrypi.org/documentation/rp2040/getting-started/)
 * Board controls 3 servos and features a "sensor port" with connectors for 3 analog sensors (5V-tolerant), 1 digital I/O, I²C, and UART, as well as 5V and 3.3V power.
 * Fits an optional color display ([Pico Display Pack](https://shop.pimoroni.com/products/pico-display-pack))
@@ -22,8 +23,8 @@ For project history, see release notes in [ReadMe](https://github.com/teuler/rob
 
 1. [Mechanik](https://github.com/teuler/robotling2/wiki/Mechanik)  
 2. [Aubau und Hinweise zum Zusammenbau](https://github.com/teuler/robotling2/wiki/Aufbau-und-Hinweise-zum-Zusammenbau)  
-3. [Erweiterungen & Modifikationen](https://github.com/teuler/robotling2/wiki/Erweiterungen-&-Modifikationen)  
-4. [Elektronik, Platine und Teile](https://github.com/teuler/robotling2/wiki/Electronik,-Platine,-und-Teile)  
+3. [Elektronik, Platine und Teile](https://github.com/teuler/robotling2/wiki/Electronik,-Platine,-und-Teile)  
+4. [Erweiterungen & Modifikationen](https://github.com/teuler/robotling2/wiki/Erweiterungen-&-Modifikationen)  
 5. [Sensoren](https://github.com/teuler/robotling2/wiki/Sensoren) 
 6. Software - MMBasic  
 7.1 [Running MMBasic (EN)](https://github.com/teuler/robotling2/wiki/Running-the-robot-with-MMBasic)  
