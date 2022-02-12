@@ -1,34 +1,33 @@
-- [Overview](#Electronics_Overview)
-- [Connectors](#Electronics_Connectors)
-- [PCB](#Electronics_PCB)
-- [Parts](#Electronics_Parts)
+- [Übersicht](#Electronics_Overview)
+- [Anschlüsse](#Electronics_Connectors)
+- [Platine (PCB)](#Electronics_PCB)
+- [Teile](#Electronics_Parts)
 
-## Overview <a name="Electronics_Overview"></a>
+## Übersicht <a name="Electronics_Overview"></a>
 
-> Note: _The pictures show PCB version v0.2, which differs slightly from the current version v0.4 (see [below](https://github.com/teuler/robotling2/wiki/Electronics-and-PCB#pcb))._
+> Achtung: _Die Bilder zeigen die Platinenversion v0.2, die sich leicht von der aktuellen Version v0.4 unterscheidet (siehe [unten](https://github.com/teuler/robotling2/wiki/Electronics-and-PCB#pcb))._
 
-Top side of board (w/o Display Pack; see inset):
+Oberseite (ohne Display; siehe Auschnitt):
 
 [<img src="https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_a_tn.jpg" alt="Drawing" width="720"/>](https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_a_tn.jpg)
 
-Bottom side of board w/ RP2040 Pico:
+Unterseite mit Pico montiert:
 
 [<img src="https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_b_tn.jpg" alt="Drawing" width="720"/>](https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_b_tn.jpg)
 
-## Connectors <a name="Electronics_Connectors"></a>
+## Anschlüsse <a name="Electronics_Connectors"></a>
 
-Connector | Description | MicroPython
+Anschluss | Beschreibung | MicroPython
 --- | --- | ---
-**J1** | Battery connector (e.g. a 2x AAA battery pack) |
-**J2** | Socket for a [5V step-up voltage converter](https://www.pololu.com/product/2564) module, which supplies all 5V functions on the board. |
-**J3** | Selects the voltage source for the Pico. With sensor port to the left, setting the jumper [oo]o connects the Pico to the 5V step-up voltage converter, o[oo] connects it directly to the battery |
-**J4** | Auxiliary connector w/ `D9`, 5V and ground | 
-**M1,2,3** | Connectors for servos 1, 2 and 3, with `D` marking the digital signal (usually yellow) |
-**Sensor port** | From top left to bottom right: |
-<br> | UART channel 1 <br>I²C <br>Analog-in channel 0 <br>Analog-in channel 1 <br>Digital I/O pins <br>Analog-in channel 2 | `D4`(rx),`D5`(tx) <br>`D0`(sda),`D1`(scl) <br>`D26`(ADC0) <br>`D27`(ADC1) <br>`D3`,`D22` <br>`D28`(ADC2) |
-<br> | Note that except for the I²C connector, which has a 3V line, all connectors feature 5V support and ground. | 
+**J1** | Batterieanschluss (e.g. LiPo-Akku) |
+**J2** | Sockel für [5V step-up Spannungswandler](https://www.pololu.com/product/2564) module, which supplies all 5V functions on the board. |
+**J3** | Auswahl der Spannungsquelle für den Pico. In der Ansicht wie im Foto: Jumperstellung  `[oo]o` verbindet den Pico mit dem 5V-Spannungswandler, `o[oo]` verbindet den Pico direkt mit der Batterie |
+**J4** | Erweiterungsanschluss mit `D9`, 5V und Erde (GND) | 
+**M1,2,3** | Anschlüsse für Servos 1, 2 und 3; `D` bezeichnet den digitalen Pin (normalerweise das gelbe Kabel) |
+**Sensorport** | Von oben links nach unten rechts: |
+<br> | UART-Kanal 1 <br>I²C <br>Analog-in Kanal 0 <br>Analog-in Kanal 1 <br>Digitaler I/O-Pin <br>Analog-in Kanal 2 | `D4`(rx),`D5`(tx) <br>`D0`(sda),`D1`(scl) <br>`D26`(ADC0) <br>`D27`(ADC1) <br>`D3`,`D22` <br>`D28`(ADC2) |
 
-## PCB <a name="Electronics_PCB"></a>
+## Platine (PCB) <a name="Electronics_PCB"></a>
 
 The current version is v0.4, which is shown here:
 
