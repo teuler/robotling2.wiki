@@ -70,7 +70,7 @@ Bauteile | 1x | Ein kompletter [Bauteile](https://github.com/teuler/robotling2/t
 Kugellager | 6x | Rillen-Kugellager 6 x 3 x 2,5 mm MR63ZZ | z.B. [Amazon](https://www.amazon.de/gp/product/B07BG96MH9/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
 | | | 
 *Optional*
-Lader | 1x | e.g. Adafruit Micro Lipo w/MicroUSB Jack - USB LiIon/LiPoly charger | Exp-Tech <br>[EXP-R15-414](https://www.exp-tech.de/zubehoer/batterien-akkus/lipo-charger/5869/adafruit-micro-lipo-w/microusb-jack-usb-liion/lipoly-charger)
+Lader für LiPo-Akku | 1x | e.g. Adafruit Micro Lipo w/MicroUSB Jack - USB LiIon/LiPoly charger | Exp-Tech <br>[EXP-R15-414](https://www.exp-tech.de/zubehoer/batterien-akkus/lipo-charger/5869/adafruit-micro-lipo-w/microusb-jack-usb-liion/lipoly-charger)
 STEMMA QT | 1x | 4 Pin JST SH | 
 
 
