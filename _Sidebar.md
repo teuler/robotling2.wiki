@@ -2,7 +2,7 @@
 
 1. [Mechanik](https://github.com/teuler/robotling2/wiki/Mechanik)  
 2. [Aubau und Hinweise zum Zusammenbau](https://github.com/teuler/robotling2/wiki/Aufbau-und-Hinweise-zum-Zusammenbau)  
-3. [Elektronik, Platine und Teile](https://github.com/teuler/robotling2/wiki/Electronik,-Platine,-und-Teile)  
+3. [Elektronik, Platine und Teile](https://github.com/teuler/robotling2/wiki/Elektronik,-Platine,-und-Teile)  
 4. [Erweiterungen & Modifikationen](https://github.com/teuler/robotling2/wiki/Erweiterungen-&-Modifikationen)  
 5. [Sensoren](https://github.com/teuler/robotling2/wiki/Sensoren) 
 6. Software - MMBasic  
