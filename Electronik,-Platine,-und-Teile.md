@@ -37,16 +37,16 @@ Die aktuelle Version ist v0.4, wie hier gezeigt:
   - Pin 22 am Sensorport
   - Pin 9 verfügbar via 3-Pin Erweiterungsanschluss (mit GND und 5V), z.B. für einen NeoPixel (bisher nicht getestet)
 * __v0.3 - Minor revisions__
-  - Servomotoren benutzen nun Pin 21 statt Pin 9, da Pin 9 beeinträchtig wird, wenn das Display angeschlossen ist (siehe[hier](https://github.com/pimoroni/pimoroni-pico/issues/119))
+  - Servomotoren benutzen nun Pin 21 statt Pin 9, da Pin 9 beeinträchtig wird, wenn das Display angeschlossen ist (siehe [hier](https://github.com/pimoroni/pimoroni-pico/issues/119))
   - Ein neuer Jumper (J3) erlaubt es, die Spannungsquelle für den Pico zu wählen - direkt aus der Batterie/dem Akku oder über den 5V-Spannungswandler. Die Spannungsversorgung direkt vom Akku hatte den Nachteil, dass die Spannung u.U. nicht so stabil ist (z.B., wenn die Servos starten), so dass es zu Reboots kam.
 * __v0.2 - Initial release__
 
 ## Teile <a name="Electronics_Parts"></a>
 
 Bezeichnung | | Teil | mögliche Bezugsquelle
---- | --- | --- | ---
-Elektronikkomponenten
---- | --- | --- | ---
+|:---|:---|:---
+| | | 
+*Elektronikkomponenten*
 J1 | 1x | 2x1 pin male header |
 J3, J4, M1-3 | 5x | 3x1 pin male headers |
 Sensor port | 1x | 10x2 pin angled male header | Reichelt <br>[MPE 088-2-020](https://www.reichelt.de/stiftleisten-2-54-mm-2x10-gewinkelt-mpe-088-2-020-p119907.html?&trstct=vrt_pdn&nbc=1)
@@ -65,9 +65,9 @@ Battery | 1x | 3,7V 1200mAh LiPo battery, JST-PH Connector | Eckstein <br>[ZB070
 Charger | 1x | e.g. Adafruit Micro Lipo w/MicroUSB Jack - USB LiIon/LiPoly charger | Exp-Tech <br>[EXP-R15-414](https://www.exp-tech.de/zubehoer/batterien-akkus/lipo-charger/5869/adafruit-micro-lipo-w/microusb-jack-usb-liion/lipoly-charger)
 Servo motors | 3x | Tower Pro MG90 or compatible micro servo |
 Distance sensors | 3x | Pololu Distance Sensor <br> w/ Pulse Width Output 50cm | Exp-Tech <br>[EXP-R25-1516](https://www.exp-tech.de/sensoren/lidar/10254/pololu-distance-sensor-w/pulse-width-output-50cm)
---- | --- | --- | ---
-Mechanische Bauteile
---- | --- | --- | ---
+| | | 
+*Mechanische Bauteile*
+| 1x | 1 Satz [Bauteile](https://github.com/teuler/robotling2/tree/main/printed_parts) aus dem 3D-Drucker |
 Kugellager | 6x | Rillen-Kugellager 6 x 3 x 2,5 mm MR63ZZ | z.B. [Amazon](https://www.amazon.de/gp/product/B07BG96MH9/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
 
 
