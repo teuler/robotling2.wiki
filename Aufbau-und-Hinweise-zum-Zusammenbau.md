@@ -9,6 +9,7 @@ Eine komplette Liste der Teile findet man [hier](https://github.com/teuler/robot
 ## Hinweise zum Zusammenbau
 
 ### 3D-Druck
+https://github.com/teuler/robotling2/blob/main/printed_parts/board_carrier.stl
 
 ...
 
