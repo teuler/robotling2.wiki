@@ -4,12 +4,8 @@ Wegen der [einfachen Mechanik](https://github.com/teuler/robotling2/wiki/Mechani
 
 [<img src="https://github.com/teuler/robotling2/blob/main/pictures/Abb_Mechanik_2.png" alt="Drawing" width="720"/>](https://github.com/teuler/robotling2/blob/main/pictures/Abb_Mechanik_2.png)
 
-Eine komplette Liste der Teile findet man [hier](https://github.com/teuler/robotling2/wiki/Electronics,-PCB-and-parts#parts-); Alternativen sind unter [Modifikation](https://github.com/teuler/robotling2/wiki/Aufbau-und-Hinweise-zum-Zusammenbau#alternativen-und-modifikationen) aufgeführt. 
+Eine komplette Liste der Teile findet man [hier](https://github.com/teuler/robotling2/wiki/Electronics,-PCB-and-parts#parts-); Alternativen sind unter [Modifikation](https://github.com/teuler/robotling2/wiki/Erweiterungen-&-Modifikationen) aufgeführt. 
 
 ## Hinweise zum Zusammenbau
-
-TODO
-
-## Alternativen und Modifikationen
 
 TODO
