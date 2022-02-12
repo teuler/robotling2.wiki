@@ -28,4 +28,4 @@ Damit die Füße weniger rutschen, kann man ein kurzes Stück Schrumpfschlauch �
 ### Verkabelung
 Das Kabel des mittleren Servos führt man rechts (von hinten gesehen) durch das Loch in der Grundplatte zunächst nach unten. Nun kann man alle drei Servokabel von unten durch das zentrale Loch in der Grundplatte nach oben fädeln; wenn man dann die Anschlüsse für die Servos unten an die Platine angelötet hat, liegt fast die ganze Verkabelung innen. Das Kabel vom Akku führe ich allerdings außen herum, da man den Akku leicht wechseln können muss.
 
-Weiter zu [Elektronik, Platine und Teile](https://github.com/teuler/robotling2/wiki/Electronik,-Platine,-und-Teile)  
+Weiter zu [Elektronik, Platine und Teile](https://github.com/teuler/robotling2/wiki/Elektronik,-Platine,-und-Teile)  
