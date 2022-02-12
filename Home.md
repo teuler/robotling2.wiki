@@ -16,6 +16,8 @@ Robotling2 is a small, simple 6-legged robot using the new Raspberry Pi microcon
 
 For project history, see release notes in [ReadMe](https://github.com/teuler/robotling2/blob/main/README.md).
 
+### Publikations
+
 [<img src="https://github.com/teuler/robotling2/blob/main/pictures/Make_06_21.png" alt="Drawing" align="right"/>](https://github.com/teuler/robotling2/blob/main/pictures/Make_06_21.png)
 Featured in [Make 6`21](https://www.heise.de/select/make/2021/6/2126409051436893009).
 
