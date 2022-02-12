@@ -8,6 +8,10 @@ Eine komplette Liste der Teile findet man [hier](https://github.com/teuler/robot
 
 ## Hinweise zum Zusammenbau
 
+### 3D-Druck
+
+...
+
 ### Schrauben
 ... Mit welchen Schrauben erfolgen die Verbindungen (M2 habe ich jetzt verwendet, bis auf 4 * M3)
 
