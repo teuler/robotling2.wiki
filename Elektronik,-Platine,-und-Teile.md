@@ -69,6 +69,9 @@ Distanzsensoren | 3x | Pololu Distance Sensor <br> w/ Pulse Width Output 50cm | 
 *Mechanische Bauteile*
 Bauteile | 1x | Ein kompletter [Bauteile](https://github.com/teuler/robotling2/tree/main/printed_parts) aus dem 3D-Drucker |
 Kugellager | 6x | Rillen-Kugellager 6 x 3 x 2,5 mm MR63ZZ | z.B. [Amazon](https://www.amazon.de/gp/product/B07BG96MH9/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
+| | | 
+*Optional*
+STEMMA QT | 1x | 4 Pin JST SH | Verschiedene Quellen
 
 
 Weiter zu [Erweiterungen & Modifikationen](https://github.com/teuler/robotling2/wiki/Erweiterungen-&-Modifikationen)  
