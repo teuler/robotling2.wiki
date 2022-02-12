@@ -51,4 +51,6 @@ _Cover picture(s): Heise-Verlag. Editor: Carsten Wartmann._
 |    └───micropython               MicroPython code
 ├───pictures                       Pictures for WiKi
 └───printed_parts                  Printed parts, .stl, .fcstd
+     ├───FreeCAD_files 
+     └───preliminary               
 ```
