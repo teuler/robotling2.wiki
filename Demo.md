@@ -6,6 +6,6 @@ Nach dem Programmstart wartet der Roboter darauf, dass die `A`-Taste gedrückt w
 
 Das Display zeigt verschiedene Werte an, darunter den Batteriestand, welcher "Typ" Hindernis erkannt wurde und die Messwerte der Sensoren. Diese Anzeige unterscheidet sich derzeit zwischen der MicroPython- und der MMBasic-Version.
 
-## Kalibierung der Beinstellung
+## Kalibrierung der Beinstellung
 
 In Kürze.
