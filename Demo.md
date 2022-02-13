@@ -11,3 +11,5 @@ Das Display zeigt verschiedene Werte an, darunter den Batteriestand, welcher "Ty
 ## Kalibrierung der Beinstellung
 
 In Kürze.
+
+Weiter zu [Galerie](https://github.com/teuler/robotling2/wiki/Galerie) 
