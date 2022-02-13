@@ -15,5 +15,5 @@ How to load the MMBasic firmware onto the Pico is described in the [manual](http
 
 ## Uploading the code
 
-As described in the [PicoMite Manual]() I recommend [TeraTerm](https://www.heise.de/download/product/tera-term-51776) to interact with MMBasic on the Pico. To transfer one of the the [demo programms](https://github.com/teuler/robotling2/tree/main/code/mmbasic) to the Pico, type `xmodem receive` into the terminal, and then transfer the program from the PC via TeraTerm's menu (File/Transfer/XMODEM/Send). To save programs on the PC, type `xmodem send` and use File/Transfer/XMODEM/Receive.
+As described in the [PicoMite Manual](https://geoffg.net/Downloads/picomite/PicoMite_User_Manual.pdf) I recommend [TeraTerm](https://www.heise.de/download/product/tera-term-51776) to interact with MMBasic on the Pico. To transfer one of the the [demo programms](https://github.com/teuler/robotling2/tree/main/code/mmbasic) to the Pico, type `xmodem receive` into the terminal, and then transfer the program from the PC via TeraTerm's menu (File/Transfer/XMODEM/Send). To save programs on the PC, type `xmodem send` and use File/Transfer/XMODEM/Receive.
 
