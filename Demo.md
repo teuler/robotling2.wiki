@@ -1,0 +1,3 @@
+Jeweils ein einfaches Demoprogramm für [MMBasic](https://github.com/teuler/robotling2/wiki/Running-the-robot-with-MMBasic) und [MicroPython](https://github.com/teuler/robotling2/wiki/Running-the-robot-with-MicroPython) befindet sich in [Code](https://github.com/teuler/robotling2/tree/main/code). Die Grundfunktionalität der beiden Programme ist sehr ähnlich, aber es gibt kleine Unterschiede. Zum Aufbau des MMBasic-Programms gibt es [hier](https://github.com/teuler/robotling2/wiki/Kommentare-zum-MMBasic-Programm) detaillierte Erläuterungen.
+
+## Grundfunktionalität
