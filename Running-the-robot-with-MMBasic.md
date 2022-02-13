@@ -12,3 +12,8 @@ How to load the MMBasic firmware onto the Pico is described in the [manual](http
 - When the MMBasic firmware is already installed: Instead of using the BOOTSEL button, simply entering `update firmware` brings up the RPI-RP2 drive and a new version of the MMBasic firmware can be uploaded. 
   > **Note that this also deletes all files on in the flash! Before updating, always make sure that you have a backup of your code!**
 - For completeness sake, how to build the PicoMite MMBasic firmware from the Peter Mather's repository, is explained [here](https://github.com/teuler/robotling2/wiki/Building-MicroPython). But there is currently no need for that except maybe curiosity.
+
+## Uploading the code
+
+As described in the [PicoMite Manual]() I recommend [TeraTerm](https://www.heise.de/download/product/tera-term-51776) to interact with MMBasic on the Pico. To transfer one of the the [demo programms](https://github.com/teuler/robotling2/tree/main/code/mmbasic) to the Pico, type `xmodem receive` into the terminal, and then transfer the program from the PC via TeraTerm's menu (File/Transfer/XMODEM/Send). To save programs on the PC, type `xmodem send` and use File/Transfer/XMODEM/Receive.
+
