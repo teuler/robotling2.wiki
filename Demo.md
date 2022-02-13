@@ -12,4 +12,4 @@ Das Display zeigt verschiedene Werte an, darunter den Batteriestand, welcher "Ty
 
 In Kürze.
 
-Weiter zu [Galerie](https://github.com/teuler/robotling2/wiki/Galerie) 
+Weiter zu [Erweiterungen & Modifikationen](https://github.com/teuler/robotling2/wiki/Erweiterungen-&-Modifikationen)  
