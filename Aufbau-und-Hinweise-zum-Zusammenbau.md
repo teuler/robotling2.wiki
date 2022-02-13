@@ -19,6 +19,9 @@ An allen Stellen, wo man eine Schraube durch stecken kann, werden M3 Nylonschrau
 ### Lagerung der Beine
 Vorne unten (links und rechts) sowie hinten oben und unten (links und rechts) müssen Rillenkugellager ([6 x 3 x 2,5 mm MR63ZZ](https://www.amazon.de/gp/product/B07BG96MH9/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)) eingesetzt werden, damit die Beine gut sitzen und sich leicht bewegen lassen.
 
+### Montage der Servohörner
+Die Servohörner sollten so aufgesteckt werden, dass sie in der Neutralstellung des jeweiligen Beinpaares möglichst genau in der Mitte des Servobereichs sitzen. 
+
 ### Länge der Verbindungsstange
 Die Vorder- und Hinterbeine einer Seite sind unten mit einer [Stange](https://github.com/teuler/robotling2/blob/main/printed_parts/bar_medium.stl) verbunden, um sie gemeinsam mit einem Servo zu bewegen. Es gibt drei verschieden lange Stangen; je nach Stangenlänge, ist die Grundstellung der Beine etwas anders (eher rechtwinklig zu den Seiten oder etwas nach vorne und hinten angewinkelt). Welche Stange man wählt, ist Geschmackssache; allerdings gilt: je länger die Stange, desto mehr wird der Bewegungsspielraum der Beine eingeschränkt.
 
