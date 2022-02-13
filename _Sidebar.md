@@ -5,7 +5,7 @@
 3. [Elektronik, Platine und Teile](https://github.com/teuler/robotling2/wiki/Elektronik,-Platine,-und-Teile)  
 4. [Erweiterungen & Modifikationen](https://github.com/teuler/robotling2/wiki/Erweiterungen-&-Modifikationen)  
 5. [Sensoren](https://github.com/teuler/robotling2/wiki/Sensoren) 
-6. [Demo](https://github.com/teuler/robotling2/wiki/Demo]  
+6. [Demo](https://github.com/teuler/robotling2/wiki/Demo)  
 7. Software - MMBasic  
 7.1 [Running MMBasic (EN)](https://github.com/teuler/robotling2/wiki/Running-the-robot-with-MMBasic)  
 7.2 [Kommentare zum Programm](https://github.com/teuler/robotling2/wiki/Kommentare-zum-MMBasic-Programm)  
