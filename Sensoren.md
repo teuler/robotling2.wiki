@@ -32,3 +32,5 @@ Diese Lösung hat **Carsten Otto** beigesteuert, der auch den entsprechenden [Mi
 ## Andere Sensoren<a name="Other"></a>
 
 Die 4-Pin [STEMMA-QT-Buchse](https://learn.adafruit.com/introducing-adafruit-stemma-qt/what-is-stemma-qt) stellt den I2C-Bus (SDA, SCL) sowie 3.3V und GND für den Anschluss von Breakout-Boards zur Verfügung. Für diesen von Adafruit standardisierten Anschluss gibt es eine Reihe von Gadgets, darunter praktisch alle möglichen Arten von Sensoren.
+
+Weiter zu [Demo](https://github.com/teuler/robotling2/wiki/Demo)  
