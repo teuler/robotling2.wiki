@@ -18,4 +18,4 @@ Some hints:
 
 ## Uploading the code
 
-Use your favorite MicroPython IDE to upload the [MicroPython code](https://github.com/teuler/robotling2/tree/main/code/micropython). A relatively simple but very useful IDE is [Thonny](https://thonny.org/), which works out-of-the-box. Alternatively, [Atom]() offers a plugin called `pymakr` to interact with MicroPython on a microcontroller, but for some reasons it currently (February 2022) does not work well with together with the Pico.
+Use your favorite MicroPython IDE to upload the [MicroPython code](https://github.com/teuler/robotling2/tree/main/code/micropython). A relatively simple but very useful IDE is [Thonny](https://thonny.org/), which works out-of-the-box. Alternatively, [Atom](https://atom.io/) offers a plugin called `pymakr` to interact with MicroPython on a microcontroller, but for some reasons it currently (February 2022) does not work well with together with the Pico.
