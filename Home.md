@@ -24,9 +24,9 @@ For project history, see release notes in [ReadMe](https://github.com/teuler/rob
 1. [Mechanik](https://github.com/teuler/robotling2/wiki/Mechanik)  
 2. [Aubau und Hinweise zum Zusammenbau](https://github.com/teuler/robotling2/wiki/Aufbau-und-Hinweise-zum-Zusammenbau)  
 3. [Elektronik, Platine und Teile](https://github.com/teuler/robotling2/wiki/Elektronik,-Platine,-und-Teile)  
-4. [Erweiterungen & Modifikationen](https://github.com/teuler/robotling2/wiki/Erweiterungen-&-Modifikationen)  
-5. [Sensoren](https://github.com/teuler/robotling2/wiki/Sensoren) 
-6. [Demo](https://github.com/teuler/robotling2/wiki/Demo)  
+4. [Sensoren](https://github.com/teuler/robotling2/wiki/Sensoren) 
+5. [Demo](https://github.com/teuler/robotling2/wiki/Demo)  
+6. [Erweiterungen & Modifikationen](https://github.com/teuler/robotling2/wiki/Erweiterungen-&-Modifikationen)  
 7. [Galerie](https://github.com/teuler/robotling2/wiki/Galerie)  
 8. Software - MMBasic  
 8.1 [Running MMBasic (EN)](https://github.com/teuler/robotling2/wiki/Running-the-robot-with-MMBasic)  
@@ -35,6 +35,7 @@ For project history, see release notes in [ReadMe](https://github.com/teuler/rob
 9. Software - MicroPython  
 9.1 [Running MicroPython (EN)](https://github.com/teuler/robotling2/wiki/Running-the-robot-with-MicroPython)  
 9.2 [Building MicroPython (EN)](https://github.com/teuler/robotling2/wiki/Building-MicroPython)  
+
 
 ## Publications
 
