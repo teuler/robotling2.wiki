@@ -1,14 +1,5 @@
 ## Alternatives Display
 
-Diese Lösung hat **Carsten Otto** beigesteuert. 
-
-Der Wechsel des Displays (Coolwell Waveshare 1.14inch LCD Display Module for Raspberry Pi Pico, Embedded ST7789 Driver, 65K RGB Colors, 240×135 Pixels, Using SPI Bus: Amazon.de: Computer & Zubehör) erzwang ein paar Änderungen auf dem PCB, dies habe ich auf dem bestehenden PCB durch geführt, die entsprechenden Leitungen habe ich aufgetrennt und mit einem Draht an die richtige Position am RPI Pico geführt. Um das Display noch gut stecken zu können und Platz für die Modifikationen zu haben wurden lange Pfostenverbinder (POPESQ® 5 Stk. x Stiftleiste 2.54mm 40 polig Ausschneidbar Gerade Lang #A2704 : Amazon.de: Computer & Zubehör) verwendet, allerdings rutschte dadurch der Pico 3 mm tiefer, dies habe ich durch eine Adapterplatte korrigiert, so dass der Stecker wieder passte.
-
-https://github.com/teuler/robotling2/tree/main/printed_parts/mods_c_otto
-
-https://github.com/teuler/robotling2/blob/main/printed_parts/mods_c_otto/Adapterplatte.stl
-
-Servomotoren: MG90S Micro Servomotor kompatibel mit Arduino – AZ-Delivery (! Fehlerteufel, es sind 180° Servos)
-
+Diese Lösung hat **Carsten Otto** beigesteuert. Statt des [Displays von Pimoroni](https://shop.pimoroni.com/products/pico-display-pack) kann man auch ein Display von Waveshare ([Coolwell Waveshare 1.14inch LCD](https://www.amazon.de/gp/product/B08W52DQMV/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1) verwenden. Dies erfordert allerdings ein paar Änderungen auf der Platine. Um das Display noch gut stecken zu können und Platz für die Modifikationen zu haben, benötigt man [lange Pfostenverbinder](https://www.amazon.de/gp/product/B083S1RP25/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1). Dadurch sitzt der Pico etwa 3 mm tiefer, was durch eine [dickere Adapterplatte](https://github.com/teuler/robotling2/blob/main/printed_parts/mods_c_otto/Adapterplatte.stl) korrigiert werden kann.
 
 Weiter zu [Sensoren](https://github.com/teuler/robotling2/wiki/Sensoren) 
