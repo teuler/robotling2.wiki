@@ -4,7 +4,7 @@
 
 Original Robotling2 mit [Pimoroni Display pack](https://shop.pimoroni.com/products/pico-display-pack) und Pololu [time-of-flight Sensoren](https://www.pololu.com/product/4064) mit PWM-Ausgang:
 
-[<img src="https://github.com/teuler/robotling2/blob/main/pictures/GIF3.gif" alt="Drawing" width="400"/>](https://github.com/teuler/robotling2/blob/main/pictures/GIF3.gif)[<img src="https://github.com/teuler/robotling2/blob/main/pictures/IMG_7990.png" alt="Drawing" width="400"/>](https://github.com/teuler/robotling2/blob/main/pictures/IMG_7990.png)
+[<img src="https://github.com/teuler/robotling2/blob/main/pictures/tof_sensors.png" alt="Drawing" width="400"/>](https://github.com/teuler/robotling2/blob/main/pictures/tof_sensors.png)[<img src="https://github.com/teuler/robotling2/blob/main/pictures/IMG_7990.png" alt="Drawing" width="400"/>](https://github.com/teuler/robotling2/blob/main/pictures/IMG_7990.png)
 
 
 
