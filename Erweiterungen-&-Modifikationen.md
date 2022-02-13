@@ -5,3 +5,7 @@ Diese Lösung hat **Carsten Otto** beigesteuert. Statt des [Displays von Pimoron
 Um das Display noch gut stecken zu können und Platz für die Modifikationen zu haben, benötigt man [lange Pfostenverbinder](https://www.amazon.de/gp/product/B083S1RP25/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1). Dadurch sitzt der Pico etwa 3 mm tiefer, was durch eine [dickere Adapterplatte](https://github.com/teuler/robotling2/blob/main/printed_parts/mods_c_otto/Adapterplatte.stl) korrigiert werden kann.
 
 Weiter zu [Sensoren](https://github.com/teuler/robotling2/wiki/Sensoren) 
+
+## Robotling2 mit [Waveshare-Display]() und time-of-flight Sensoren mit I2C-Anschluss
+
+https://www.az-delivery.de/products/vl53l0x-time-of-flight-tof-laser-abstandssensor?variant=32344531402848
