@@ -9,9 +9,9 @@
     ([DE](https://github.com/teuler/robotling2/wiki/Erweiterungen-&-Modifikationen) | [EN](https://github.com/teuler/robotling2/wiki/Extensions-&-Modifications))    
 7. [Galerie](https://github.com/teuler/robotling2/wiki/Galerie)  
 8. Software - MMBasic  
-8.1 [Running MMBasic (EN)](https://github.com/teuler/robotling2/wiki/Running-the-robot-with-MMBasic)  
-8.2 [Kommentare zum Programm](https://github.com/teuler/robotling2/wiki/Kommentare-zum-MMBasic-Programm)  
-8.3 [Building PicoMite MMBasic (EN)](https://github.com/teuler/robotling2/wiki/Building-the-PicoMite-MMBasic-firmware)  
+8.1 Running MMBasic ([EN](https://github.com/teuler/robotling2/wiki/Running-the-robot-with-MMBasic))  
+8.2 Kommentare zum Programm ([DE](https://github.com/teuler/robotling2/wiki/Kommentare-zum-MMBasic-Programm))  
+8.3 Building PicoMite MMBasic ([EN](https://github.com/teuler/robotling2/wiki/Building-the-PicoMite-MMBasic-firmware))     
 9. Software - MicroPython  
-9.1 [Running MicroPython (EN)](https://github.com/teuler/robotling2/wiki/Running-the-robot-with-MicroPython)  
-9.2 [Building MicroPython (EN)](https://github.com/teuler/robotling2/wiki/Building-MicroPython)  
+9.1 Running MicroPython ([EN](https://github.com/teuler/robotling2/wiki/Running-the-robot-with-MicroPython))  
+9.2 Building MicroPython ([EN](https://github.com/teuler/robotling2/wiki/Building-MicroPython))  
