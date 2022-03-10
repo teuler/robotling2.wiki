@@ -1,7 +1,7 @@
 [Home](https://github.com/teuler/robotling2/wiki)
 
 1. [Mechanik](https://github.com/teuler/robotling2/wiki/Mechanik) | [Mechanics](https://github.com/teuler/robotling2/wiki/Mechanics)  
-2. [Aubau und Hinweise zum Zusammenbau](https://github.com/teuler/robotling2/wiki/Aufbau-und-Hinweise-zum-Zusammenbau)  
+2. [Aufbau und Hinweise zum Zusammenbau](https://github.com/teuler/robotling2/wiki/Aufbau-und-Hinweise-zum-Zusammenbau)  
 3. [Elektronik, Platine und Teile](https://github.com/teuler/robotling2/wiki/Elektronik,-Platine,-und-Teile)  
 4. [Sensoren](https://github.com/teuler/robotling2/wiki/Sensoren) 
 5. [Demo](https://github.com/teuler/robotling2/wiki/Demo)  
