@@ -11,4 +11,4 @@ To turn on the spot, you only have to modify this sequence slightly; to crawl ba
 
 Continue to [Assembly and assembly instructions](https://github.com/teuler/robotling2/wiki/Aufbau-und-Hinweise-zum-Zusammenbau)  
 
-Translated with www.DeepL.com/Translator (free version)
+_Translated with www.DeepL.com/Translator (free version)_
