@@ -4,7 +4,7 @@
 2. Aufbau und Hinweise zum Zusammenbau ([DE](https://github.com/teuler/robotling2/wiki/Aufbau-und-Hinweise-zum-Zusammenbau) | [EN](https://github.com/teuler/robotling2/wiki/Design-and-assembly-notes))   
 3. [Elektronik, Platine und Teile](https://github.com/teuler/robotling2/wiki/Elektronik,-Platine,-und-Teile)  
 4. [Sensoren](https://github.com/teuler/robotling2/wiki/Sensoren) 
-5. [Demo](https://github.com/teuler/robotling2/wiki/Demo)  
+5. Demo ([DE](https://github.com/teuler/robotling2/wiki/Demo) | [EN](https://github.com/teuler/robotling2/wiki/Demo-(EN)))    
 6. [Erweiterungen & Modifikationen](https://github.com/teuler/robotling2/wiki/Erweiterungen-&-Modifikationen)  
 7. [Galerie](https://github.com/teuler/robotling2/wiki/Galerie)  
 8. Software - MMBasic  
