@@ -1,4 +1,4 @@
-## Setup
+## Design
 
 Because of the [simple mechanics](https://github.com/teuler/robotling2/wiki/Mechanik), except for the 3D-printed parts, the design requires only the servos, ball bearings (where plastic parts move against each other), a battery, and a simple circuit board with pico-controller. The standard version also includes a small OLED display showing the state of the robot, and three front-mounted distance sensors. 
 
