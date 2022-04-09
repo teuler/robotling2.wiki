@@ -10,6 +10,15 @@ The display shows various values, including the battery level, what "type" of ob
 
 ## Calibration of the leg position
 
-Coming soon.
+A short [MicroPython script](https://github.com/teuler/robotling2/blob/main/code/micropython/calibrate_servos.py) helps to calibrate the leg and servo positions. One loads it into the editor of choice and executes it in the REPL directly on the microcontroller. It queries all servos and their extreme positions one after the other; one can then confirm the current position in each case (`y`) or correct it by entering a positive or negative amount in microseconds.
+
+At the beginning of the script it expects the following information:
+```
+SRV_ID = bytearray([0,1,2])
+SRV_PIN = bytearray([board.D21, board.D10, board.D2])
+SRV_RANGE_US = [(1110, 1810), (1100, 1800), (1291, 1565)]
+SRV_RANGE_DEG = [(-40, 40), (-40, 40), (-20, 20)]
+```
+When the script has run, it prints the lines `SRV_RANGE_US` and `SRV_RANGE_DEG` to the history, which can be used to replace the corresponding lines in [`rbl2_config.py`](https://github.com/teuler/robotling2/blob/main/code/micropython/rbl2_config.py).
 
 Continue to [Extensions & Modifications](https://github.com/teuler/robotling2/wiki/Erweiterungen-&-Modifikationen)  
