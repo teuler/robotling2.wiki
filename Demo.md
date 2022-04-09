@@ -10,6 +10,15 @@ Das Display zeigt verschiedene Werte an, darunter den Batteriestand, welcher "Ty
 
 ## Kalibrierung der Beinstellung
 
-In Kürze.
+Ein kurzes [MicroPython-Skript](https://github.com/teuler/robotling2/blob/main/code/micropython/calibrate_servos.py) hilft bei der Kalibrierung der Bein- bzw. Servopositionen. Mal lädt es in den Editor der Wahl und führt es in der REPL direkt auf dem Mikrocontroller aus. Es fragt nacheinander alle Servos und deren Extrempositionen ab; man kann die aktuelle Position dann jeweils bestätigen (`y`) oder durch die Eingabe eines positiven oder negativen Betrags in Mikrosekunden korrigieren.
+
+Am Anfang des Skripts erwartet es die folgende Informationen:
+```
+SRV_ID         = bytearray([0,1,2])
+SRV_PIN        = bytearray([board.D21, board.D10, board.D2])
+SRV_RANGE_US   = [(1110, 1810), (1100, 1800), (1291, 1565)]
+SRV_RANGE_DEG  = [(-40, 40), (-40, 40), (-20, 20)]
+```
+Wenn das Skript durchgelaufen ist, gibt es in der History die Zeilen `SRV_RANGE_US` und `SRV_RANGE_DEG` aus, mit denen man in [`rbl2_config.py`](https://github.com/teuler/robotling2/blob/main/code/micropython/rbl2_config.py) die entsprechenden Zeilen ersetzen kann.
 
 Weiter zu [Erweiterungen & Modifikationen](https://github.com/teuler/robotling2/wiki/Erweiterungen-&-Modifikationen)  
