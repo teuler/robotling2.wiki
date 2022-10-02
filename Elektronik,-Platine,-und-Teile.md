@@ -1,7 +1,8 @@
 - [Übersicht](#Electronics_Overview)
 - [Anschlüsse](#Electronics_Connectors)
 - [Platine (PCB)](#Electronics_PCB)
-- [Teile](#Electronics_Parts)
+- [Werkzeuge]()
+- [Material]()
 
 ## Übersicht <a name="Electronics_Overview"></a>
 
@@ -45,7 +46,13 @@ Abb. 3.3 - Platine (v0.4) |
   - Ein neuer Jumper (J3) erlaubt es, die Spannungsquelle für den Pico zu wählen - direkt aus der Batterie/dem Akku oder über den 5V-Spannungswandler. Die Spannungsversorgung direkt vom Akku hatte den Nachteil, dass die Spannung u.U. nicht so stabil ist (z.B., wenn die Servos starten), so dass es zu Reboots kam.
 * __v0.2 - Initial release__
 
-## Teile <a name="Electronics_Parts"></a>
+## Werkzeuge
+
+* [OpenSCAD](http://openscad.org/) für die Konstruktion der 3D-Objekte mittels Skriptsprache.
+* [Thonny](https://thonny.org/) oder [Atom](https://github.com/atom/atom) mit dem [`pymakr`-Plugin](https://docs.pycom.io/pybytes/pymakr-online/) als Entwicklungsumgebung für [MicroPython](https://micropython.org/)
+* Die Prototypen der Teile wurden auf einem [DigiLab 3D45 3D-Drucker](https://www.dremel.com/de/de/p/dremel-digilab-3d45-3d-drucker-3d45-01-v724) von DREMEL gedruckt. Als Filament habe ich ECO-ABS (im Grunde eine Art von PLA) verwendet.
+
+## Material 
 
 Bezeichnung | | Teil | mögliche Bezugsquelle
 :---|:---|:---|:---
