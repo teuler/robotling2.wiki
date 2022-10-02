@@ -19,8 +19,6 @@ For project history, see release notes in [ReadMe](https://github.com/teuler/rob
 
 ## Content
 
-[Home](https://github.com/teuler/robotling2/wiki)
-
 1. Werkzeuge und Material ([DE](https://github.com/teuler/robotling2/wiki/Werkzeuge-und-Material) | EN)  
 2. Aufbau  
 2.1 Mechanik ([DE](https://github.com/teuler/robotling2/wiki/Mechanik) | [EN](https://github.com/teuler/robotling2/wiki/Mechanics))  
