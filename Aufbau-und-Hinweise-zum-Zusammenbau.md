@@ -4,9 +4,9 @@ Wegen der [einfachen Mechanik](https://github.com/teuler/robotling2/wiki/Mechani
 
 Eine komplette Liste der Teile findet man [hier](https://github.com/teuler/robotling2/wiki/Elektronik,-Platine,-und-Teile#Electronics_Parts); Alternativen sind unter [Modifikation](https://github.com/teuler/robotling2/wiki/Erweiterungen-&-Modifikationen) und [Sensoren](https://github.com/teuler/robotling2/wiki/Sensoren) genannt. 
 
-Abb. 1.1 - Übersicht der Mechanik |
+Abb. 1.1 - Übersicht |
 :--|
-[<img src="https://github.com/teuler/robotling2/blob/main/pictures/Abb_Mechanik_2.png" alt="Drawing" width="800"/>](https://github.com/teuler/robotling2/blob/main/pictures/Abb_Mechanik_2.png) |
+[<img src="https://github.com/teuler/robotling2/blob/main/pictures/Abb_Mechanik_2.png" alt="Drawing" width="880"/>](https://github.com/teuler/robotling2/blob/main/pictures/Abb_Mechanik_2.png) |
 
 ## Hinweise zum Zusammenbau
 
