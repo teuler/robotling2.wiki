@@ -13,7 +13,7 @@ Abb. 3.1 - Oberseite (ohne Display; siehe Auschnitt) |
 :--|
 [<img src="https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_a_tn.jpg" alt="Drawing" width="880"/>](https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_a_tn.jpg) |
 
-Abb. 3.1 - Unterseite, mit Pico montiert |
+Abb. 3.2 - Unterseite, mit Pico montiert |
 :--|
 [<img src="https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_b_tn.jpg" alt="Drawing" width="880"/>](https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_b_tn.jpg) |
 
@@ -33,9 +33,9 @@ Anschluss | Beschreibung | MicroPython
 
 ## Platine (PCB) <a name="Electronics_PCB"></a>
 
-Die aktuelle Version ist v0.4, wie hier gezeigt:
-
-[<img src="https://github.com/teuler/robotling2/blob/main/pictures/robotling2_v4_Leiterplatte.png" alt="Drawing" width="720"/>](https://github.com/teuler/robotling2/blob/main/pictures/robotling2_v4_Leiterplatte.png)
+Abb. 3.3 - Platine (v0.4) |
+:--|
+[<img src="https://github.com/teuler/robotling2/blob/main/pictures/robotling2_v4_Leiterplatte.png" alt="Drawing" width="880"/>](https://github.com/teuler/robotling2/blob/main/pictures/robotling2_v4_Leiterplatte.png)
 
 * __v0.4 - Minor revisions__
   - Pin 22 am Sensorport
