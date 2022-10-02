@@ -5,7 +5,7 @@ The robot uses a very simple principle for locomotion inspired by the 20-year-ol
 
 Fig. 1.1 - Mechanics |
 :--|
-[<img src="https://github.com/teuler/robotling2/blob/main/pictures/Abb_Mechanik_1.png" alt="Drawing" width="720"/>](https://github.com/teuler/robotling2/blob/main/pictures/Abb_Mechanik_1.png)
+[<img src="https://github.com/teuler/robotling2/blob/main/pictures/Abb_Mechanik_1.png" alt="Drawing" width="880"/>](https://github.com/teuler/robotling2/blob/main/pictures/Abb_Mechanik_1.png) |
 
 To walk forward, the third servo first tilts the robot to one side so that only the front and back legs on the other side touch the ground. If these legs now swing backward, the robot moves forward at an angle. At the same time, the front and rear legs hanging in the air rotate forward. Then the robot tilts to the other side, and the legs now on the ground move back - creating a somewhat waddling forward motion. 
 
