@@ -11,9 +11,9 @@ Die Spannung vom LiPo-Akku wird auf 5V stabilisiert (5V step-up regulator). Die 
 
 > Hinweis: _Die Bilder zeigen die Platinenversion v0.2, die sich leicht von der aktuellen Version v0.4 unterscheidet (siehe [unten](https://github.com/teuler/robotling2/wiki/Electronics-and-PCB#pcb))._
 
-Oberseite (ohne Display; siehe Auschnitt):
-
-[<img src="https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_a_tn.jpg" alt="Drawing" width="720"/>](https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_a_tn.jpg)
+Abb. 3.1 - Oberseite (ohne Display; siehe Auschnitt) |
+:--|
+[<img src="https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_a_tn.jpg" alt="Drawing" width="880"/>](https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_a_tn.jpg) |
 
 Unterseite mit Pico montiert:
 
