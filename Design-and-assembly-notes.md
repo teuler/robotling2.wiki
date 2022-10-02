@@ -1,10 +1,13 @@
 ## Design
 
-Because of the [simple mechanics](https://github.com/teuler/robotling2/wiki/Mechanik), except for the 3D-printed parts, the design requires only the servos, ball bearings (where plastic parts move against each other), a battery, and a simple circuit board with pico-controller. The standard version also includes a small OLED display showing the state of the robot, and three front-mounted distance sensors. 
+Because of the [simple mechanics](https://github.com/teuler/robotling2/wiki/Mechanik), except for the 3D-printed parts, the design requires only the servos, ball bearings (where plastic parts move against each other), a battery, and a simple circuit board with pico-controller (__Fig. 2.1__). The standard version also includes a small OLED display showing the state of the robot, and three front-mounted distance sensors. 
 
 A complete list of parts can be found [here](https://github.com/teuler/robotling2/wiki/Elektronik,-Platine,-und-Teile#Electronics_Parts); alternatives are listed under [modification](https://github.com/teuler/robotling2/wiki/Erweiterungen-&-Modifikationen) and [sensors](https://github.com/teuler/robotling2/wiki/Sensoren). 
 
-[<img src="https://github.com/teuler/robotling2/blob/main/pictures/Abb_Mechanik_2.png" alt="Drawing" width="720"/>](https://github.com/teuler/robotling2/blob/main/pictures/Abb_Mechanik_2.png)
+
+Fig. 2.1 - Overview |
+:--|
+[<img src="https://github.com/teuler/robotling2/blob/main/pictures/Abb_Mechanik_2.png" alt="Drawing" width="880"/>](https://github.com/teuler/robotling2/blob/main/pictures/Abb_Mechanik_2.png) |
 
 ## Assembly instructions
 
