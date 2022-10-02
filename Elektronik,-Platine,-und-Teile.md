@@ -48,9 +48,11 @@ Abb. 3.3 - Platine (v0.4) |
 
 ## Werkzeuge
 
-* [OpenSCAD](http://openscad.org/) für die Konstruktion der 3D-Objekte mittels Skriptsprache.
-* [Thonny](https://thonny.org/) oder [Atom](https://github.com/atom/atom) mit dem [`pymakr`-Plugin](https://docs.pycom.io/pybytes/pymakr-online/) als Entwicklungsumgebung für [MicroPython](https://micropython.org/)
-* Die Prototypen der Teile wurden auf einem [DigiLab 3D45 3D-Drucker](https://www.dremel.com/de/de/p/dremel-digilab-3d45-3d-drucker-3d45-01-v724) von DREMEL gedruckt. Als Filament habe ich ECO-ABS (im Grunde eine Art von PLA) verwendet.
+* [Fritzing](https://fritzing.org/) für den Entwurf der Platine
+* [FreeCAD](https://www.freecadweb.org/) für die Konstruktion der 3D-Objekte
+* Die Teile wurden auf einem [DigiLab 3D45 3D-Drucker](https://www.dremel.com/de/de/p/dremel-digilab-3d45-3d-drucker-3d45-01-v724) von DREMEL gedruckt. Als Filament habe ich ECO-ABS (im Grunde eine Art von PLA) verwendet.
+* Das übliche Werkzeuge (Seitenschneider, Rundzangen, Kabelzange, ein Satz Schraubendreher, etc)
+* Eine einfache Lötstation
 
 ## Material 
 
