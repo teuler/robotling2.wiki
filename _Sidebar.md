@@ -4,7 +4,7 @@
 2. Aufbau  
 2.1 Mechanik ([DE](https://github.com/teuler/robotling2/wiki/Mechanik) | [EN](https://github.com/teuler/robotling2/wiki/Mechanics))  
 2.2 Aufbau und Hinweise ([DE](https://github.com/teuler/robotling2/wiki/Aufbau-und-Hinweise-zum-Zusammenbau) | [EN](https://github.com/teuler/robotling2/wiki/Design-and-assembly-notes))   
-2.3 Elektronik, Platine und Teile ([DE](https://github.com/teuler/robotling2/wiki/Elektronik,-Platine,-und-Teile))  
+2.3 Elektronik, Platine und Teile ([DE](https://github.com/teuler/robotling2/wiki/Elektronik,-Platine,-und-Teile)|EN)  
 3. Sensoren ([DE](https://github.com/teuler/robotling2/wiki/Sensoren))  
 4. Demo ([DE](https://github.com/teuler/robotling2/wiki/Demo) | [EN](https://github.com/teuler/robotling2/wiki/Demo-(EN)))    
 5. Erweiterungen & Modifikationen   
