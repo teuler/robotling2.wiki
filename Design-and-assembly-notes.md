@@ -35,5 +35,3 @@ To make the feet slip less, you can put a short piece of shrink tubing over them
 Lead the cable of the middle servo down through the hole in the base plate on the right side (seen from behind). Now you can thread all three servo cables from below through the central hole in the base plate to the top; when you have soldered the connections for the servos to the bottom of the board, almost all the wiring is inside. The cable from the battery, however, I lead around the outside, because you have to be able to change the battery easily. Depending on the length of the cables, you have to shorten them a bit.
 
 Continue to [Electronics, board and parts](https://github.com/teuler/robotling2/wiki/Elektronik,-Platine,-und-Teile)  
-
-_Translated with www.DeepL.com/Translator (free version)_
