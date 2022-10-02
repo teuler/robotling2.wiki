@@ -1,3 +1,6 @@
+* [Aufbau]()
+* [Hinweise zum Zusammenbau]()
+
 ## Aufbau
 
 Wegen der [einfachen Mechanik](https://github.com/teuler/robotling2/wiki/Mechanik), benötigt das Design bis auf die 3D-gedruckten Teile nur die Servos, Kugellager (an den Stellen, an denen sich Plastikteile gegeneinander bewegen), einen Akku und eine einfache Platine mit Pico-Controller (__Abb. 2.1__). In der Standardversion ist außerdem ein kleines OLED-Display, auf dem der Zustand des Roboters angezeigt wird, sowie drei vorne montierte Abstandssensoren vorgesehen. 
