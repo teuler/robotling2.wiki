@@ -43,4 +43,5 @@ Lader für LiPo-Akku | 1x | e.g. Adafruit Micro Lipo w/MicroUSB Jack - USB LiIon
 STEMMA QT | 1x | 4 Pin JST SH | 
 
 ---
-Weiter zu [Sensoren](https://github.com/teuler/robotling2/wiki/Sensoren)  
+Weiter zu [Mechanik](https://github.com/teuler/robotling2/wiki/Mechanik)
+  
