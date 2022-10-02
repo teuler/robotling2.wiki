@@ -1,5 +1,5 @@
-* [Aufbau]()
-* [Hinweise zum Zusammenbau]()
+* [Aufbau](https://github.com/teuler/robotling2/wiki/Aufbau-und-Hinweise-zum-Zusammenbau#aufbau)
+* [Hinweise zum Zusammenbau](https://github.com/teuler/robotling2/wiki/Aufbau-und-Hinweise-zum-Zusammenbau#aufbau)
 
 ## Aufbau
 
