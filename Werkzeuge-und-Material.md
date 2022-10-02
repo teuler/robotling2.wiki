@@ -1,5 +1,5 @@
-- [Werkzeuge](https://github.com/teuler/robotling2/wiki/Elektronik,-Platine,-und-Teile#werkzeuge)
-- [Material](https://github.com/teuler/robotling2/wiki/Elektronik,-Platine,-und-Teile#material)
+- [Werkzeuge](https://github.com/teuler/robotling2/wiki/Werkzeuge-und-Material#werkzeuge)
+- [Material](https://github.com/teuler/robotling2/wiki/Werkzeuge-und-Material#material)
 
 ## Werkzeuge
 
