@@ -18,7 +18,7 @@ Bezeichnung | | Teil | mögliche Bezugsquelle
 J1 | 1x | 2x1 RM 2.54 Steckerleiste |
 J2, J3, J4, M2 | 4x | 3x1 RM 2.54 Steckerleiste |
 M1/3 | 4x | 3x2 RM 2.54 Steckerleiste |
- | 2x | 20x1 RM 2.54 Steckerleiste, für Pico-Montage
+- | 2x | 20x1 RM 2.54 Steckerleiste, für Pico-Montage
 Sensor port | 1x | 10x2 pin angled male header | Reichelt <br>[MPE 088-2-020](https://www.reichelt.de/stiftleisten-2-54-mm-2x10-gewinkelt-mpe-088-2-020-p119907.html?&trstct=vrt_pdn&nbc=1)
 J2 | 1x | Pololu 5V Step-Up Spannungswandler U1V10F5 | Eckstein <br>[PO2564](https://eckstein-shop.de/Pololu5VStep-UpSpannungsreglerU1V10F5)
 S1 | 1x | Schalter| Eckstein <br>[AF805](https://eckstein-shop.de/AdafruitBreadboard-friendlySPDTSlideSwitchSchiebeschalter)
