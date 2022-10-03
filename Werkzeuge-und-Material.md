@@ -14,7 +14,7 @@
 Bezeichnung | | Teil | mögliche Bezugsquelle
 :---|:---|:---|:---
 | | | 
-| **Elektronikkomponenten**
+| ***Elektronikkomponenten***
 J1 | 1x | 2x1 RM 2.54 Steckerleiste |
 J2, J3, J4, M2 | 4x | 3x1 RM 2.54 Steckerleiste |
 M1/3 | 4x | 3x2 RM 2.54 Steckerleiste |
