@@ -8,7 +8,7 @@
 
 Die Spannung vom LiPo-Akku wird auf 5V stabilisiert (5V step-up regulator). Die Platine hat keinen LiPo-Charger, daher soll der MOSFET (Q1) verhindern, dass Strom vom USB-Anschluss in den Akku fließt, wenn beide an das Board angeschlossen sind. Die Details hierzu sind auf den Seiten 19-20 des ["Raspberry Pi Pico Datasheet" PDFs](https://www.raspberrypi.com/documentation/microcontrollers/raspberry-pi-pico.html#raspberry-pi-pico) erklärt.
 
-Abb. 3.1 - Oberseite (ohne Display; siehe Auschnitt) |
+Abb. 3.1 - Oberseite (ohne Display; siehe Ausschnitt) |
 :--|
 [<img src="https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_a_tn.jpg" alt="Drawing" width="880"/>](https://github.com/teuler/robotling2/blob/main/pictures/Robotling2_board_v1_a_tn.jpg) |
 
