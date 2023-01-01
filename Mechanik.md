@@ -11,4 +11,4 @@ Um vorwärtszulaufen, kippt der dritte Servo den Roboter zunächst auf eine Seit
 Um auf der Stelle zu drehen, muss man diese Sequenz nur leicht abändern; zum rückwärts krabbeln, kehrt man die Bewegungsrichtung der Beine einfach um. 
 
 ---
-Weiter zu [Aubau und Hinweise zum Zusammenbau](https://github.com/teuler/robotling2/wiki/Aufbau-und-Hinweise-zum-Zusammenbau)  
+Weiter zu [Aufbau und Hinweise zum Zusammenbau](https://github.com/teuler/robotling2/wiki/Aufbau-und-Hinweise-zum-Zusammenbau)  
