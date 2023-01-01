@@ -28,8 +28,7 @@ For project history, see release notes in [ReadMe](https://github.com/teuler/rob
 2.3 Elektronik und Platine ([DE](https://github.com/teuler/robotling2/wiki/Elektronik-und-Platine) | EN)  
 3. Sensoren ([DE](https://github.com/teuler/robotling2/wiki/Sensoren))  
 4. Demo ([DE](https://github.com/teuler/robotling2/wiki/Demo) | [EN](https://github.com/teuler/robotling2/wiki/Demo-(EN)))    
-5. Erweiterungen & Modifikationen   
-    ([DE](https://github.com/teuler/robotling2/wiki/Erweiterungen-&-Modifikationen) | [EN](https://github.com/teuler/robotling2/wiki/Extensions-&-Modifications))    
+5. Erweiterungen & Modifikationen ([DE](https://github.com/teuler/robotling2/wiki/Erweiterungen-&-Modifikationen) | [EN](https://github.com/teuler/robotling2/wiki/Extensions-&-Modifications))    
 5.1 CO2-Wächter ([DE](https://github.com/teuler/robotling2/wiki/CO2-W%C3%A4chter)|[EN])  
 6. Galerie ([DE](https://github.com/teuler/robotling2/wiki/Galerie) | EN)  
 7. Software - MMBasic  
@@ -58,5 +57,6 @@ _Cover picture(s): Heise-Verlag. Editor: Carsten Wartmann._
 ├───pictures                       Pictures for WiKi
 └───printed_parts                  Printed parts, .stl, .fcstd
      ├───FreeCAD_files 
-     └───preliminary               
+     ├───mods_c_otto
+     └───deprecated               
 ```
