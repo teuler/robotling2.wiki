@@ -9,6 +9,7 @@
 4. Demo ([DE](https://github.com/teuler/robotling2/wiki/Demo) | [EN](https://github.com/teuler/robotling2/wiki/Demo-(EN)))    
 5. Erweiterungen & Modifikationen   
     ([DE](https://github.com/teuler/robotling2/wiki/Erweiterungen-&-Modifikationen) | [EN](https://github.com/teuler/robotling2/wiki/Extensions-&-Modifications))    
+5.1 CO2-Wächter ([DE](https://github.com/teuler/robotling2/wiki/CO2-W%C3%A4chter)|[EN])  
 6. Galerie ([DE](https://github.com/teuler/robotling2/wiki/Galerie) | EN)  
 7. Software - MMBasic  
 7.1 Running MMBasic (DE | [EN](https://github.com/teuler/robotling2/wiki/Running-the-robot-with-MMBasic))  
