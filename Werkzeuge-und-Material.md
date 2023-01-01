@@ -46,7 +46,7 @@ Kugellager | 10x | Rillen-Kugellager 6 x 3 x 2,5 mm MR63ZZ | z.B. [Amazon](https
 | ***Optional (generell)***
 Lader für LiPo-Akku | 1x | e.g. Adafruit Micro Lipo w/MicroUSB Jack - USB LiIon/LiPoly charger | Exp-Tech <br>[EXP-R15-414](https://www.exp-tech.de/zubehoer/batterien-akkus/lipo-charger/5869/adafruit-micro-lipo-w/microusb-jack-usb-liion/lipoly-charger)
 | | | 
-| ***Für CO2-Wächter-Version***
+| ***Für CO2-Wächter***
 
 
 SCD41-Sensor-Breakout, ca. 50 €
