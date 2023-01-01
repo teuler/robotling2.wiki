@@ -48,7 +48,7 @@ Lader für LiPo-Akku | 1x | e.g. Adafruit Micro Lipo w/MicroUSB Jack - USB LiIon
 | | | 
 | ***Für CO2-Wächter***
 CO2-Sensor | 1x | SCD41-Sensor-Breakout | [Pimoroni](https://shop.pimoroni.com/products/scd41-co2-sensor-breakout?variant=39652270833747)
-Mikroservo | 1x Mikro-Servomotor, ca. 21 x 12 x 7 mm<br>(ggf. muss der Servohalter angepasst werden) | e.g. [Exp-Tech](https://www.exp-tech.de/motoren/servomotoren/7782/feetech-fs90-micro-servo)
+Mikroservo | 1x | Mikro-Servomotor, ca. 21 x 12 x 7 mm<br>(ggf. muss der Servohalter angepasst werden) | e.g. [Exp-Tech](https://www.exp-tech.de/motoren/servomotoren/7782/feetech-fs90-micro-servo)
 LCD-Display | 1x | 1.54" SPI Farb-LCD (240 x 240 Pixel) | [Pimoroni](https://shop.pimoroni.com/products/1-54-spi-colour-square-lcd-240x240-breakout?variant=39351811702867)
 
 ---
