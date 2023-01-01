@@ -47,12 +47,9 @@ Kugellager | 10x | Rillen-Kugellager 6 x 3 x 2,5 mm MR63ZZ | z.B. [Amazon](https
 Lader für LiPo-Akku | 1x | e.g. Adafruit Micro Lipo w/MicroUSB Jack - USB LiIon/LiPoly charger | Exp-Tech <br>[EXP-R15-414](https://www.exp-tech.de/zubehoer/batterien-akkus/lipo-charger/5869/adafruit-micro-lipo-w/microusb-jack-usb-liion/lipoly-charger)
 | | | 
 | ***Für CO2-Wächter***
-
-
-SCD41-Sensor-Breakout, ca. 50 €
-micro servo
-LCD Display, ca. 20 €
-
+CO2-Sensor | 1x | SCD41-Sensor-Breakout | [Pimoroni](https://shop.pimoroni.com/products/scd41-co2-sensor-breakout?variant=39652270833747)
+Mikroservo | 1x Mikro-Servomotor, ca. 21 x 12 x 7 mm<br>(ggf. muss der Servohalter angepasst werden) | e.g. [Exp-Tech](https://www.exp-tech.de/motoren/servomotoren/7782/feetech-fs90-micro-servo)
+LCD-Display | 1x | 1.54" SPI Farb-LCD (240 x 240 Pixel) | [Pimoroni](https://shop.pimoroni.com/products/1-54-spi-colour-square-lcd-240x240-breakout?variant=39351811702867)
 
 ---
 Weiter zu [Mechanik](https://github.com/teuler/robotling2/wiki/Mechanik)
