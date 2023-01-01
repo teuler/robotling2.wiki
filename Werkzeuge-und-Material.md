@@ -43,8 +43,16 @@ Bauteile | 1x | Ein kompletter [Bauteile](https://github.com/teuler/robotling2/t
 Schrauben | | Durchsteckschrauben mit Muttern, [verschiedene Größen](https://github.com/teuler/robotling2/wiki/Aufbau-und-Hinweise-zum-Zusammenbau#schrauben) (M2, M3); kleine Einzugschrauben (z.B. solche, die Servos beiliegen)
 Kugellager | 10x | Rillen-Kugellager 6 x 3 x 2,5 mm MR63ZZ | z.B. [Amazon](https://www.amazon.de/gp/product/B07BG96MH9/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
 | | | 
-| ***Optional***
+| ***Optional (generell)***
 Lader für LiPo-Akku | 1x | e.g. Adafruit Micro Lipo w/MicroUSB Jack - USB LiIon/LiPoly charger | Exp-Tech <br>[EXP-R15-414](https://www.exp-tech.de/zubehoer/batterien-akkus/lipo-charger/5869/adafruit-micro-lipo-w/microusb-jack-usb-liion/lipoly-charger)
+| | | 
+| ***Für CO2-Wächter-Version***
+
+
+SCD41-Sensor-Breakout, ca. 50 €
+micro servo
+LCD Display, ca. 20 €
+
 
 ---
 Weiter zu [Mechanik](https://github.com/teuler/robotling2/wiki/Mechanik)
