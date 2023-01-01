@@ -33,5 +33,7 @@ Diese Lösung hat **Carsten Otto** beigesteuert, der auch den entsprechenden [Mi
 
 Die 4-Pin [STEMMA-QT-Buchse](https://learn.adafruit.com/introducing-adafruit-stemma-qt/what-is-stemma-qt) stellt den I2C-Bus (SDA, SCL) sowie 3.3V und GND für den Anschluss von Breakout-Boards zur Verfügung. Für diesen von Adafruit standardisierten Anschluss gibt es eine Reihe von Gadgets, darunter praktisch alle möglichen Arten von Sensoren.
 
+Bei der [CO2-Wächterversion](https://github.com/teuler/robotling2/wiki/CO2-W%C3%A4chter) des Roboters, wird hier das [SCD41-Breakout](https://shop.pimoroni.com/products/scd41-co2-sensor-breakout?variant=39652270833747) mit dem kombinierten CO2/Temperatur /Luftfeuchtesensor angeschlossen.
+
 ---
 Weiter zu [Demo](https://github.com/teuler/robotling2/wiki/Demo)  
