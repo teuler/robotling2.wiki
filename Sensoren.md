@@ -22,8 +22,7 @@ Die Verkabelung ist unten gezeigt: Das rote Kabel geht von 5V zum VCC-Pin des re
 
 Abb. 3.2 - "Time-of-flight Distanzsensoren|
 :--|
-[<img src="https://github.com/teuler/robotling2/blob/main/pictures/tof_wiring.png" alt="Drawing" width="440"/>](https://github.com/teuler/robotling2/blob/main/pictures/tof_wiring.png)
-[<img src="https://github.com/teuler/robotling2/blob/main/pictures/IMG_8248.jpg" width="440" />](https://github.com/teuler/robotling2/blob/main/pictures/IMG_8248.jpg) |
+[<img src="https://github.com/teuler/robotling2/blob/main/pictures/Abb_tof.png" alt="Drawing" width="880"/>](https://github.com/teuler/robotling2/blob/main/pictures/Abb_tof.png) |
 
 Eine elegante Lösung bieten "time-of-flight"-Sensoren für den I2C-Bus, wie z.B. **Sensoren des Typs [v15310x](https://www.az-delivery.de/products/vl53l0x-time-of-flight-tof-laser-abstandssensor?variant=32344531402848)** - hier spart man einen Pin am Sensorport. 
 Diese Lösung hat **Carsten Otto** beigesteuert, der auch den entsprechenden [MicroPython-Code](xx) und die STL-Datei für den [Halter](https://github.com/teuler/robotling2/blob/main/printed_parts/mods_c_otto/ToF%20Sensor.stl) entwickelt hat.
