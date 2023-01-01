@@ -25,7 +25,7 @@ Abb. 4.1 - "Time-of-flight Distanzsensoren|
 <p float="center">
   <img src="https://github.com/teuler/robotling2/blob/main/pictures/tof_wiring.png" width="400" />
   <img src="https://github.com/teuler/robotling2/blob/main/pictures/IMG_8248.jpg" width="400" /> 
-</p>
+</p>|
 
 Eine elegante Lösung bieten "time-of-flight"-Sensoren für den I2C-Bus, wie z.B. **Sensoren des Typs [v15310x](https://www.az-delivery.de/products/vl53l0x-time-of-flight-tof-laser-abstandssensor?variant=32344531402848)** - hier spart man einen Pin am Sensorport. 
 Diese Lösung hat **Carsten Otto** beigesteuert, der auch den entsprechenden [MicroPython-Code](xx) und die STL-Datei für den [Halter](https://github.com/teuler/robotling2/blob/main/printed_parts/mods_c_otto/ToF%20Sensor.stl) entwickelt hat.
