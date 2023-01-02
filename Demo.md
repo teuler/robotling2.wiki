@@ -21,4 +21,4 @@ SRV_RANGE_DEG  = [(-40, 40), (-40, 40), (-20, 20)]
 ```
 Wenn das Skript durchgelaufen ist, gibt es in der History die Zeilen `SRV_RANGE_US` und `SRV_RANGE_DEG` aus, mit denen man in [`rbl2_config.py`](https://github.com/teuler/robotling2/blob/main/code/micropython/rbl2_config.py) die entsprechenden Zeilen ersetzen kann.
 
-Weiter zu [Erweiterungen & Modifikationen](https://github.com/teuler/robotling2/wiki/Erweiterungen-&-Modifikationen)  
+Weiter zu [Erweiterungen & Modifikationen](https://github.com/teuler/robotling2/wiki/Alternatives-Display)  
