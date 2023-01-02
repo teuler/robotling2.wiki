@@ -1,6 +1,6 @@
 Kommt bald.
 
-Abb. 4.1 - CO2-Wächter|
+Abb. 5.1 - CO2-Wächter|
 :--|
 [<img src="https://github.com/teuler/robotling2/blob/main/pictures/Abb_%C3%9Cbersicht.png" alt="Drawing" width="880"/>](https://github.com/teuler/robotling2/blob/main/pictures/Abb_%C3%9Cbersicht.png) |
 
