@@ -21,15 +21,18 @@ For project history, see release notes in [ReadMe](https://github.com/teuler/rob
 
 [Home](https://github.com/teuler/robotling2/wiki)
 
+[Home](https://github.com/teuler/robotling2/wiki)
+
 1. Werkzeuge und Material ([DE](https://github.com/teuler/robotling2/wiki/Werkzeuge-und-Material) | EN)  
 2. Aufbau  
 2.1 Mechanik ([DE](https://github.com/teuler/robotling2/wiki/Mechanik) | [EN](https://github.com/teuler/robotling2/wiki/Mechanics))  
 2.2 Aufbau und Hinweise ([DE](https://github.com/teuler/robotling2/wiki/Aufbau-und-Hinweise-zum-Zusammenbau) | [EN](https://github.com/teuler/robotling2/wiki/Design-and-assembly-notes))   
 2.3 Elektronik und Platine ([DE](https://github.com/teuler/robotling2/wiki/Elektronik-und-Platine) | EN)  
-3. Sensoren ([DE](https://github.com/teuler/robotling2/wiki/Sensoren))  
+3. Sensoren ([DE](https://github.com/teuler/robotling2/wiki/Sensoren) | EN)  
 4. Demo ([DE](https://github.com/teuler/robotling2/wiki/Demo) | [EN](https://github.com/teuler/robotling2/wiki/Demo-(EN)))    
-5. Erweiterungen & Modifikationen ([DE](https://github.com/teuler/robotling2/wiki/Erweiterungen-&-Modifikationen) | [EN](https://github.com/teuler/robotling2/wiki/Extensions-&-Modifications))    
-5.1 CO2-Wächter ([DE](https://github.com/teuler/robotling2/wiki/CO2-W%C3%A4chter) | EN)  
+5. Erweiterungen & Modifikationen   
+5.1 Alternatives Display ([DE](https://github.com/teuler/robotling2/wiki/Alternatives-Display) | [EN](https://github.com/teuler/robotling2/wiki/Extensions-&-Modifications))    
+5.2 CO2-Wächter ([DE](https://github.com/teuler/robotling2/wiki/CO2-W%C3%A4chter) | EN)  
 6. Galerie ([DE](https://github.com/teuler/robotling2/wiki/Galerie) | EN)  
 7. Software - MMBasic  
 7.1 Running MMBasic (DE | [EN](https://github.com/teuler/robotling2/wiki/Running-the-robot-with-MMBasic))  
@@ -38,6 +41,7 @@ For project history, see release notes in [ReadMe](https://github.com/teuler/rob
 8. Software - MicroPython  
 8.1 Running MicroPython (DE | [EN](https://github.com/teuler/robotling2/wiki/Running-the-robot-with-MicroPython))  
 8.2 Building MicroPython (DE | [EN](https://github.com/teuler/robotling2/wiki/Building-MicroPython))  
+
 
 ## Publications
 
