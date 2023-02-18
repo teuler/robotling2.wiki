@@ -23,8 +23,7 @@ Abb. 3.2 - Unterseite, mit Pico montiert |
 Anschluss | Beschreibung | MicroPython
 |:---|:---|:---
 **J1** | Batterieanschluss (e.g. LiPo-Akku) |
-**J2** | Sockel für ein 5V step-up Spannungswandler-Modul (Pololu U1V10F5), das die 5V-Versorgung des Boards übernimmt. <br>
-ACHTUNG: Das Modul ist nicht mehr verfügbar. Ein fast gleichwertiger Ersatz ist das Modul [U3V16F5](https://shop.pimoroni.com/products/step-up-voltage-regulator-1?variant=40494325203027). Dort sind aber die Pins für VIn und VOut vertauscht, d.h. das Ersatzmodul muss "kopfunter" (=Komponenten zum Board hin) eingesteckt werden!! |
+**J2** | Sockel für ein 5V step-up Spannungswandler-Modul (Pololu U1V10F5), das die 5V-Versorgung des Boards übernimmt. <br> ACHTUNG: Das Modul ist nicht mehr verfügbar. Ein fast gleichwertiger Ersatz ist das Modul [U3V16F5](https://shop.pimoroni.com/products/step-up-voltage-regulator-1?variant=40494325203027). Dort sind aber die Pins für VIn und VOut vertauscht, d.h. das Ersatzmodul muss "kopfunter" (=Komponenten zum Board hin) eingesteckt werden!! |
 **J3** | Auswahl der Spannungsquelle für den Pico. In der Platinensansicht (siehe unten): Jumperstellung  `[oo]o` verbindet den Pico mit dem 5V-Spannungswandler, `o[oo]` verbindet den Pico direkt mit der Batterie |
 **J4** | Erweiterungsanschluss mit `D9`, 5V und Erde (GND) | 
 **M1,2,3** | Anschlüsse für Servos 1, 2 und 3; `D` bezeichnet den digitalen Pin (normalerweise das gelbe Kabel) |
