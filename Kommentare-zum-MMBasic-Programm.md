@@ -3,7 +3,9 @@
 
 ### <a name="Programm"></a> Das Hauptprogramm
 
-In diesem Abschnitt wird das Hauptprogramm ausschnittweise erklärt. Das komplette Programm findet man [hier](https://github.com/teuler/robotling2/blob/main/code/mmbasic/robasling_v1_01.bas)..
+In diesem Abschnitt wird das Hauptprogramm ausschnittweise erklärt. Das komplette Programm findet man [hier](https://github.com/teuler/robotling2/blob/main/code/mmbasic/robasling_v1_01.bas).
+
+[<img align="left" src="https://github.com/teuler/robotling/blob/master/pictures/warnung.png" alt="Drawing" width="32"/>](https://github.com/teuler/robotling/blob/master/pictures/warnung.png) **Hinweis**: __Hier wird eine ältere Version des Programms beschrieben, aber grundsätzlich sind Funktionen und Aufbau bei den aktuellen Programmversionen sehr ähnlich.__
 
 #### 1. Definitionen
 
