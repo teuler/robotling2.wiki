@@ -33,6 +33,9 @@ Die Vorder- und Hinterbeine einer Seite sind unten mit einer [Stange](https://gi
 ### Füße
 Damit die Füße weniger rutschen, kann man ein kurzes Stück Schrumpfschlauch überstülpen (Tipp von *Carsten Wartmann*) oder alternativ "Gummischuhe" verwenden (z.B. [diese](https://www.amazon.de/gp/product/B07VC4MV21/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&th=1); Tipp von _Carsten Otto_).
 
+### Spannungswander-Modul
+Der Sockel `J2` wurde für das 5V step-up Spannungswandler-Modul Pololu U1V10F5 entworfen. Das Modul ist aber nicht mehr verfügbar. Ein fast gleichwertiger Ersatz ist das Modul [U3V16F5](https://shop.pimoroni.com/products/step-up-voltage-regulator-1?variant=40494325203027). Dort sind aber die Pins für VIn und VOut vertauscht, d.h. das Ersatzmodul muss "kopfunter" (=Komponenten zum Board hin) eingesteckt werden!!
+
 ### Verkabelung
 Das Kabel des mittleren Servos führt man rechts (von hinten gesehen) durch das Loch in der Grundplatte zunächst nach unten. Nun kann man alle drei Servokabel von unten durch das zentrale Loch in der Grundplatte nach oben fädeln; wenn man dann die Anschlüsse für die Servos unten an die Platine angelötet hat, liegt fast die ganze Verkabelung innen. Das Kabel vom Akku führe ich allerdings außen herum, da man den Akku leicht wechseln können muss. Je nach Kabellänge, muss man diese etwas kürzen.
 
