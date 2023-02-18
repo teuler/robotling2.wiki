@@ -1,4 +1,4 @@
-- [Das Hauptprogramm](#Programm)
+- [Das Hauptprogramm](https://github.com/teuler/robotling2/wiki/Kommentare-zum-MMBasic-Programm#-das-hauptprogramm)
 - [Die Roboter-API](#API)
 
 ### <a name="Programm"></a> Das Hauptprogramm
