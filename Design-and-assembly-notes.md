@@ -31,6 +31,10 @@ The front and rear legs of one side are connected at the bottom with a [rod](htt
 ### Feet
 To make the feet slip less, you can put a short piece of shrink tubing over them (tip from *Carsten Wartmann*) or alternatively use "rubber shoes" (e.g. [these](https://www.amazon.de/gp/product/B07VC4MV21/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&th=1); tip from _Carsten Otto_).
 
+### Voltage regulator module
+[<img align="left" src="https://github.com/teuler/robotling/blob/master/pictures/warnung.png" alt="Drawing" width="32"/>](https://github.com/teuler/robotling/blob/master/pictures/warnung.png)
+**WARNING**: _The socket `J2` was designed for the 5V step-up voltage converter module Pololu U1V10F5. However, this module is no longer available. An almost equivalent replacement is the module [U3V16F5](https://shop.pimoroni.com/products/step-up-voltage-regulator-1?variant=40494325203027). But there the pins for VIn and VOut are swapped, i.e. the replacement module must be plugged in "head down" (=components towards the board)!!_
+
 ### Wiring
 Lead the cable of the middle servo down through the hole in the base plate on the right side (seen from behind). Now you can thread all three servo cables from below through the central hole in the base plate to the top; when you have soldered the connections for the servos to the bottom of the board, almost all the wiring is inside. The cable from the battery, however, I lead around the outside, because you have to be able to change the battery easily. Depending on the length of the cables, you have to shorten them a bit.
 
