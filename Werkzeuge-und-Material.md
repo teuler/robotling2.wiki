@@ -20,7 +20,7 @@ J2, J3, J4, M2 | 4x | 3x1 RM 2.54 Steckerleiste |
 M1/3 | 4x | 3x2 RM 2.54 Steckerleiste |
 n/a | 2x | 20x1 RM 2.54 Steckerleiste, für Pico-Montage
 Sensor port | 1x | 10x2 pin angled male header | Reichelt <br>[MPE 088-2-020](https://www.reichelt.de/stiftleisten-2-54-mm-2x10-gewinkelt-mpe-088-2-020-p119907.html?&trstct=vrt_pdn&nbc=1)
-J2 | 1x | Pololu 5V Step-Up Spannungswandler U3V16F5 <br> Ersatz für den nicht mehr verfügbaren U1V10F5 <br> ACHTUNG: Einbauhinweise beachten!! | Pimoroni <br>[U3V16F5](https://shop.pimoroni.com/products/step-up-voltage-regulator-1?variant=40494325203027)
+J2 | 1x | Pololu 5V Step-Up Spannungswandler U3V16F5 <br> Ersatz für den nicht mehr verfügbaren U1V10F5 <br> ACHTUNG: [Einbauhinweise beachten!!](https://github.com/teuler/robotling2/wiki/Aufbau-und-Hinweise-zum-Zusammenbau#spannungswander-modul) | Pimoroni <br>[U3V16F5](https://shop.pimoroni.com/products/step-up-voltage-regulator-1?variant=40494325203027)
 S1 | 1x | Schalter| Eckstein <br>[AF805](https://eckstein-shop.de/AdafruitBreadboard-friendlySPDTSlideSwitchSchiebeschalter)
 S2 | 1x | Taster | 
 Q1 | 1x | MOSFET DMG2305UX | Mouser <br>[DMG2305UX](https://www.mouser.de/c/?q=DMG2305UX)
