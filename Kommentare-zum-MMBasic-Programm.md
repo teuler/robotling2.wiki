@@ -1,5 +1,7 @@
 - [Das Hauptprogramm](https://github.com/teuler/robotling2/wiki/Kommentare-zum-MMBasic-Programm#-das-hauptprogramm)
 - [Die Roboter-API](https://github.com/teuler/robotling2/wiki/Kommentare-zum-MMBasic-Programm#-die-roboter-api)
+- [Hinweise zur Servo-Pin-Belegung]
+
 
 ### <a name="Programm"></a> Das Hauptprogramm
 
@@ -246,3 +248,35 @@ End
 
 - ```R.Log type, msg$```
   Gibt die Nachricht `msg$` vom Typ `type` (`NONE`, `INFO` oder `ERR`) im Terminal aus.
+
+### Hinweise zu Servo-Pin-Belegung
+
+Die Pins der Servomotoren werden entsprechend der Belegung auf der Platine im Programm über Konstanten festgelegt:
+```
+  Const R.M1  = 14 ' Servo motor 1 (PWM5A)
+  Const R.M2  = 27 ' Servo motor 2 (PWM2B)
+  Const R.M3  = 4  ' Servo motor 3 (PWM1A)
+```
+Man sollte daher meinen, dass man einfach die Pins ändern, um die Servos über andere Pins zu betreiben. Leider macht dies MMBasic nicht einfach, denn obwohl die Zuordnung von Pin und PWM-Kanal (z.B. Pin 14 -> PWM5A) eigentlich beim Pico festgelegt ist - jeder Pin kann nur einen bestimmten Kanal steuern - verlangt SetPin explizit die Kanalnummer (z.B. `SetPin 14, PWM5A`). Als Kanalnummer wird hier keine Variable akzeptiert. Bei der Ansteuerung des PWM-Kanals durch `PWM` (z.B. PWM 5, SERV_FREQ_HZ, p0) kann der Kanal zwar eine Variable sein, aber der Befehl steuert ein PWM-Kanalpaar, d.h. die Angabe `PWM5A` landet als Kanalpaarnummer (5) und Argumentposition (=Kanal A oder B) in der Parameterliste. D.h. man kann aus der Pin-Nummer zwar auf den Kanal schließen, aber der Code, der ein flexibles Wechseln der Pins ermöglicht, ist umständlich.
+
+Der Einfachheit halber stehen daher am Ende des Programms zwei Subroutinen, die immer benutzt werden, wenn die Servos bewegt werden sollen. Möchte man also die Servo-Pins anpassen, muss man nur hier den Code ändern, damit die richtigen PWM-Kanäle angesteuert werden:
+```
+Sub _SetPin_M123
+  SetPin R.M1, PWM5A
+  SetPin R.M2, PWM2B
+  SetPin R.M3, PWM1A
+End Sub
+
+Sub _PWM_M123 p0, p1, p2, off
+  ' Set PWM for all walk servos or switch off (`off` == 1)
+  If off Then
+    PWM 5, OFF
+    PWM 2, OFF
+    PWM 1, OFF
+  Else
+    PWM 5, SERV_FREQ_HZ, p0
+    PWM 2, SERV_FREQ_HZ,,p1
+    PWM 1, SERV_FREQ_HZ, p2
+  EndIf
+End Sub
+``` 
