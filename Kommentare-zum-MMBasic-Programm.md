@@ -1,6 +1,6 @@
 - [Das Hauptprogramm](https://github.com/teuler/robotling2/wiki/Kommentare-zum-MMBasic-Programm#-das-hauptprogramm)
 - [Die Roboter-API](https://github.com/teuler/robotling2/wiki/Kommentare-zum-MMBasic-Programm#-die-roboter-api)
-- [Hinweise zur Servo-Pin-Belegung]
+- [Hinweise zur Servo-Pin-Belegung](https://github.com/teuler/robotling2/wiki/Kommentare-zum-MMBasic-Programm#hinweise-zu-servo-pin-belegung)
 
 
 ### <a name="Programm"></a> Das Hauptprogramm
