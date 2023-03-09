@@ -1,4 +1,4 @@
-[Blending](https://github.com/teuler/robotling2/blob/main/mods/c_wartmann/Readme.md) von **Carsten Wartmann** (caw beim [make-magazin.de](https://www.heise.de/make/))
+[Blending](https://github.com/teuler/robotling2/tree/main/mods/c_wartmann) von **Carsten Wartmann** (caw beim [make-magazin.de](https://www.heise.de/make/))
 
 [<img src="https://github.com/teuler/robotling2/blob/main/mods/c_wartmann/Blendling.jpg" width="420" />](https://github.com/teuler/robotling2/blob/main/mods/c_wartmann/Blendling.jpg)[<img src="https://github.com/teuler/robotling2/blob/main/mods/c_wartmann/Blenderbug.jpg" width="380" />](https://github.com/teuler/robotling2/blob/main/mods/c_wartmann/Blenderbug.jpg) 
 
