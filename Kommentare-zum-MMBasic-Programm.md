@@ -249,6 +249,138 @@ End
 - ```R.Log type, msg$```
   Gibt die Nachricht `msg$` vom Typ `type` (`NONE`, `INFO` oder `ERR`) im Terminal aus.
 
+```
+' Assumes that:
+'   M1  = Pin 14 (GP10) -> Servo motor 1 (PWM5A)
+'   M2  = Pin 27 (GP21) -> Servo motor 2 (PWM2B)
+'   M3  = Pin 4  (GP2)  -> Servo motor 3 (PWM1A)
+'   LED = Pin 15 (GP11) -> Onboard LED
+'
+' If Pololu time-of-flight sensors (w/ PWM digital out) are used:
+'   A0  = Pin 32 (GP26) -> left distance sensor out
+'   A1  = Pin 32 (GP27) -> centre distance sensor out
+'   D0  = Pin 5  (GP3)  -> right distance sensor out
+```
+
+
+R.LibVersion
+R.Name$    
+
+' Sensor port pin definitions (robotling2 board)
+```
+Const R.TX  = 6   ' GP4  / COM2
+Const R.RX  = 7   ' GP5
+Const R.SDA = 1   ' GP0  / I2C
+Const R.SCL = 2   ' GP1
+Const R.A0  = 31  ' GP26 / ADC0
+Const R.A1  = 32  ' GP27 / ADC1
+Const R.A2  = 34  ' GP28 / ADC2
+Const R.D0  = 5   ' GP3
+Const R.D1  = 29  ' GP22
+```
+R.Servos_On = 1   ' 0=Servos stay off (for testing purposes)
+R.Verbose   = 1   ' 0=No debugging messages
+R.Debug     = 0   ' 0=No logging to the console
+
+R.D_Cliff   = 20  ' Distance threshold (cm) for cliff
+R.D_Object  = 5   ' Distance threshold (cm) for obstacle
+R.D_Max     = 30  ' Max. displayed distance (cm)
+
+```
+Const STOP          = 0
+Const FORWARD       = 1
+Const TURN_LEFT     = 2
+Const TURN_RIGHT    = 3
+Const BACKWARD      = 4
+
+Const END_OF_MOVE   = 1
+Const START_BEAT    = 1
+Const STOP_BEAT     = 2
+Const USE_PULSIN    = 1
+```
+
+R.State$() 
+
+
+```
+Const SHARP_IR_15    = 1 ' GP2Y0AF15X, 1.5-15 cm, analog
+Const POLOLU_TOF_50  = 2 ' #4064, 1-50 cm, pulse-width
+```
+
+R.DISPLAY
+
+Sub R.Init
+  ' Prepare hardware
+
+Function R.GetDisplayType()
+  ' Try detecting the display (within limits)
+      ' Pimoroni 240x240 1.3" display
+      R.GetDisplayType = 2
+      ' Pimoroni 240x135 pico display pack (1)
+      R.GetDisplayType = 1
+
+Sub R.Power(state)
+  ' Power robot up or down
+
+Sub R.Move(mode, vel)
+  ' Let the robot walk (FORWARD, TURN_LEFT, etc.) at 'vel' percent speed
+Sub R.Stop
+  ' Stop the robot
+
+Sub R.Shutdown
+  ' Switch off servor motors
+
+Function R.Mode()
+  R.Mode = _curMode
+
+Sub R.CreateSensor(i, pin, type, nAv, mode)
+  ' Initialize sensor # `i` of `type` connected to `pin`.
+  ' `nAv` : >1 sliding average
+  ' `mode`: depends on sensor
+  '         SHARP_IR_15   : mode ignored
+  '         POLOLU_TOF_50 : 0=use interrupts, 1=use Pulsin
+
+Function R.Dist_cm(i)
+  ' Return measured distance in cm, if sensor # `i` is ranging sensor
+
+Sub R.Splash(t_ms)
+  ' Splash screen
+
+Sub R.CreateGUI()
+  ' Create GUI
+  ' (Define GUI elements here, if any; currently unused)
+
+Sub R.UpdateGUI(t_on_s)
+  ' Update GUI controls; if `t_on_s` > 0 then update the GUI for that time
+  ' span also when robot is sleeping
+
+Sub R.SetLED(state)
+
+Sub R.SetRGBLED(rgb, mode)
+  ' Set LED color, with `mode` being 0=just set color, 1=restart pulsing,
+  ' 2=stop pulsing
+
+Sub R.OnKey(key, cb$)
+  ' Allow user to defined interrupt routines for switches
+  If R.DISPLAY = 1 And key >= 0 And key < 4 Then
+
+Sub R.ServoPower(state)
+  ' Switch servos on/off
+
+Sub R.MoveServos(dt_ms, a1_deg, a2_deg, a3_deg)
+  ' Move servo motors within `dt_ms` to `ax_deg`
+Function R.isMoving() As integer
+  ' Return 1 if servo motors are still moving
+
+Sub R.Spin(tout_ms, untilMoveDone)
+  ' Wait for maximally `tout_ms' or until condition
+  '
+Sub R.Log(type, msg$)
+  ' Log a message
+
+Function _Angle2Duty(i, a_deg) As float
+  ' Converts angle (deg) into duty cycle (%) for servo motor i
+
 ### Hinweise zu Servo-Pin-Belegung
 
 Die Pins der Servomotoren werden entsprechend der Belegung auf der Platine im Programm über Konstanten festgelegt:
