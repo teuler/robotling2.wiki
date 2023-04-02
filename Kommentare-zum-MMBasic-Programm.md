@@ -206,7 +206,7 @@ Falls ein Time-Of_Flight Distanzsensor von Pololu angeschlossen ist:
 '   D0  = Pin 5  (GP3)  -> right distance sensor out
 ```
 
-#### Wichtige Konstanten
+#### _Wichtige Konstanten_
 
 Die Belegung der Erweiterungsleiste (servo port):
 ```
@@ -223,7 +223,7 @@ Const R.D1  = 29  ' GP22
 - ```R.DISPLAY```
   Gibt die Art des erkannten Displays an (siehe `R.GetDisplayType()`)
 
-#### Globale Variablen
+#### _Globale Variablen_
 
 - ```R.LibVersion```  
   liefert die Version der Bibliothek als Gleitkommazahl
@@ -244,7 +244,7 @@ Const R.D1  = 29  ' GP22
 
 #### Subroutinen und Funktionen
 
-#### Bewegung
+_Bewegung_
 
 - ```R.Move mode, vel```  
   Lässt den Roboter abhängig von `mode`zu loslaufen.
@@ -264,7 +264,7 @@ Const R.D1  = 29  ' GP22
 - ```_Angle2Duty(i, a_deg) As float```   
   Berechnet für Servomotor `i` anhand eines Winkels (in °) den "duty cycle" (in %).
 
-#### Power
+_Power_
 
 - ```R.Shutdown```  
   Fährt den Roboter herunter
@@ -272,7 +272,7 @@ Const R.D1  = 29  ' GP22
 - ```R.Power state```  
   Schaltet die Servos und ggf. ein Display an (1) oder aus (0)
 
-#### LEDs
+_LEDs_
 
 - ```R.SetLED state```  
   Schaltet die LED auf dem Robotling2-Board an (1) oder aus (0).
@@ -281,7 +281,7 @@ Const R.D1  = 29  ' GP22
   Setzt die RGB-LED auf dem Breakout des PicoDisplays auf die Farbe `rgb`.
   `mode` kann weggelassen werden (=nur Farbe setzen), `START_BEAT` (Pulsieren starten) oder `STOP_BEAT` (Pulsieren anhalten) sein.
 
-#### Sensoren  
+_Sensoren_
 
 - ```R.CreateSensor i, pin, type, nAv, mode```  
   Initialisiert den Sensor `i` des Typs `type` am Pin `pin`.
@@ -292,7 +292,7 @@ Const R.D1  = 29  ' GP22
 - ```R.Dist_cm(i)```   
   Liefert die gemessene Distanz (in cm) für Sensor `i` zurück.
 
-#### Display
+_Display_
 
 - ```R.GetDisplayType()```
   Versucht das angeschlossene Display zu erkennen:  
@@ -316,7 +316,7 @@ Const R.D1  = 29  ' GP22
   `key` kann `R.KEY_A`, `R.KEY_B`, `R.KEY_X` oder `R.KEY_Y` sein.  
   **Nur für `R.DISPLAY = 1`**
 
-#### Status und Kontrolle
+_Status und Kontrolle_
 
 - ```R.Spin tout_ms, untilMoveDone```  
   Wartet für `tout_ms` Millisekunden; wenn `untilMoveDone = END_OF_MOVE`
