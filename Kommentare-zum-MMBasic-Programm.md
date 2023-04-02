@@ -1,6 +1,6 @@
 - [Das Hauptprogramm](https://github.com/teuler/robotling2/wiki/Kommentare-zum-MMBasic-Programm#-das-hauptprogramm)
 
-### <a name="Programm"></a> Das Hauptprogramm
+## <a name="Programm"></a> Das Hauptprogramm
 
 In diesem Abschnitt wird das Hauptprogramm ausschnittweise erklärt. Das komplette Programm findet man [hier](https://github.com/teuler/robotling2/blob/main/code/mmbasic/robasling_v1_01.bas).
 
