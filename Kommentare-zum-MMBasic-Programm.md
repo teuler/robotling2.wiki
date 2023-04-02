@@ -189,7 +189,7 @@ End
 
 ### <a name="API"></a> Die Roboter-API (nun in `rbl_lib.bas`)
 
-#### Pinbelegung
+#### _Pinbelegung_
 
 Die Robotling2-Funktionsbibliothek (library) erwartet die folgende Pin-Belegung:
 ```
