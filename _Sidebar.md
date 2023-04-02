@@ -14,7 +14,8 @@
 7. Software - MMBasic  
 7.1 Running MMBasic (DE | [EN](https://github.com/teuler/robotling2/wiki/Running-the-robot-with-MMBasic))  
 7.2 Kommentare zum Programm ([DE](https://github.com/teuler/robotling2/wiki/Kommentare-zum-MMBasic-Programm) | EN)  
-7.3 Building PicoMite MMBasic (DE | [EN](https://github.com/teuler/robotling2/wiki/Building-the-PicoMite-MMBasic-firmware))     
+7.3 Robotling API ([DE](https://github.com/teuler/robotling2/wiki/Robotling-API-(MMBasic)) | EN)  
+7.4 Building PicoMite MMBasic (DE | [EN](https://github.com/teuler/robotling2/wiki/Building-the-PicoMite-MMBasic-firmware))     
 8. Software - MicroPython  
 8.1 Running MicroPython (DE | [EN](https://github.com/teuler/robotling2/wiki/Running-the-robot-with-MicroPython))  
 8.2 Building MicroPython (DE | [EN](https://github.com/teuler/robotling2/wiki/Building-MicroPython))  
