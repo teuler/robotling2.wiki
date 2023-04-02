@@ -4,7 +4,7 @@
 
 In diesem Abschnitt wird das Hauptprogramm ausschnittweise erklärt. Das komplette Programm findet man [hier](https://github.com/teuler/robotling2/blob/main/code/mmbasic/robasling_v1_01.bas).
 
-Die Programmierschnittstelle (API) für die Roboterfunktionen findet man unter Robotling-API (MMBasic)](https://github.com/teuler/robotling2/wiki/Robotling-API-(MMBasic)).
+Die Programmierschnittstelle (API) für die Roboterfunktionen findet man unter [Robotling-API (MMBasic)](https://github.com/teuler/robotling2/wiki/Robotling-API-(MMBasic)).
 
 [<img align="left" src="https://github.com/teuler/robotling/blob/master/pictures/warnung.png" alt="Drawing" width="32"/>](https://github.com/teuler/robotling/blob/master/pictures/warnung.png) **Hinweis**: __Hier wird eine ältere Version des Programms (v1.01) beschrieben, aber grundsätzlich sind Funktionen und Aufbau bei den aktuellen Programmversionen (v1.1x) sehr ähnlich.__
 
