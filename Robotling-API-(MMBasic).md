@@ -1,5 +1,5 @@
 - [Die Roboter-API](https://github.com/teuler/robotling2/wiki/Robotling-API-(MMBasic)#-die-roboter-api-nun-in-rbl_libbas)
-- [Hinweise zur Servo-Pin-Belegung](https://github.com/teuler/robotling2/wiki/Kommentare-zum-MMBasic-Programm#hinweise-zu-servo-pin-belegung)
+- [Hinweise zur Servo-Pin-Belegung](https://github.com/teuler/robotling2/wiki/Robotling-API-(MMBasic)#hinweise-zu-servo-pin-belegung)
 
 ## <a name="API"></a> Die Roboter-API (nun in `rbl_lib.bas`)
 
