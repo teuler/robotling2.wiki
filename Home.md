@@ -17,6 +17,15 @@ Robotling2 is a small, simple 6-legged robot using the new Raspberry Pi microcon
 
 For project history, see release notes in [ReadMe](https://github.com/teuler/robotling2/blob/main/README.md).
 
+## Publications
+
+Robotling2 was introduced as a community project in the German [Make issue 6'2021](https://www.heise.de/select/make/2021/6/2126409051436893009). The CO2-version was featured in [Make issue 2'2023](https://www.heise.de/select/make/2023/2/2304416150000430138).
+
+[<img src="https://github.com/teuler/robotling2/blob/main/pictures/Make_06_21.png" width="210" />](https://github.com/teuler/robotling2/blob/main/pictures/Make_06_21.png)
+[<img src="https://github.com/teuler/robotling2/blob/main/pictures/Make_02_23.png" width="210" />](https://github.com/teuler/robotling2/blob/main/pictures/Make_02_23.png)
+
+_Cover picture(s): Heise-Verlag. Editor: Carsten Wartmann._
+
 ## Content
 
 [Home](https://github.com/teuler/robotling2/wiki)
@@ -40,16 +49,6 @@ For project history, see release notes in [ReadMe](https://github.com/teuler/rob
 8. Software - MicroPython  
 8.1 Running MicroPython (DE | [EN](https://github.com/teuler/robotling2/wiki/Running-the-robot-with-MicroPython))  
 8.2 Building MicroPython (DE | [EN](https://github.com/teuler/robotling2/wiki/Building-MicroPython))  
-
-
-## Publications
-
-Robotling2 was introduced as a community project in the German [Make issue 6'2021](https://www.heise.de/select/make/2021/6/2126409051436893009). 
-
-[<img src="https://github.com/teuler/robotling2/blob/main/pictures/Make_06_21.png" width="210" />](https://github.com/teuler/robotling2/blob/main/pictures/Make_06_21.png)
-[<img src="https://github.com/teuler/robotling2/blob/main/pictures/Make_02_23.png" width="210" />](https://github.com/teuler/robotling2/blob/main/pictures/Make_02_23.png)
-
-_Cover picture(s): Heise-Verlag. Editor: Carsten Wartmann._
 
 ## Repository structure
 
