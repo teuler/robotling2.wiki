@@ -19,7 +19,7 @@ For project history, see release notes in [ReadMe](https://github.com/teuler/rob
 
 ## Publications
 
-Robotling2 was introduced as a community project in the German [Make issue 6'2021](https://www.heise.de/select/make/2021/6/2126409051436893009). The CO2-version was featured in [Make issue 2'2023](https://www.heise.de/select/make/2023/2/2304416150000430138).
+Robotling2 was introduced as a community project in the German [Make issue 6'2021](https://www.heise.de/select/make/2021/6/2126409051436893009). The [CO2-sensing version](https://github.com/teuler/robotling2/wiki/CO2-W%C3%A4chter) was featured in [Make issue 2'2023](https://www.heise.de/select/make/2023/2/2304416150000430138).
 
 [<img src="https://github.com/teuler/robotling2/blob/main/pictures/Make_06_21.png" width="210" />](https://github.com/teuler/robotling2/blob/main/pictures/Make_06_21.png)
 [<img src="https://github.com/teuler/robotling2/blob/main/pictures/Make_02_23.png" width="210" />](https://github.com/teuler/robotling2/blob/main/pictures/Make_02_23.png)
