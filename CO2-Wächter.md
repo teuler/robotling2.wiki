@@ -1,4 +1,4 @@
-Die komplette Beschreibung des Roboters findet sich in einem Artikel im Make Magazin 2/23. 
+Die komplette Beschreibung des Roboters findet sich in einem [Artikel](https://www.heise.de/select/make/2023/2/2304416150000430138) im Make Magazin 2/23. 
 
 Abb. 5.1 - CO2-Wächter|
 :--|
