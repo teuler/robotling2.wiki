@@ -15,7 +15,13 @@ Das Display zeigt verschiedene Werte an, darunter den Batteriestand, welcher "Ty
 
 ### MMBasic
 
-Das Programm [`rbl_servo_calibration.bas`](https://github.com/teuler/robotling2/blob/main/code/mmbasic/rbl_servo_calibration.bas) hilf bei der Kalibrierung der Beinsensoren. Das Programm benötigt die API-Bibliothek [`rbl_lib.bas`](https://github.com/teuler/robotling2/blob/main/code/mmbasic/rbl_lib.bas), in der alle Grundfunktionen des Roboters zusammengefasst sind (siehe auch [Program versions using `rbl_lib.bas`](https://github.com/teuler/robotling2/blob/main/code/mmbasic/readme.md#program-versions-using-rbl_lib)).
+Das Programm [`rbl_servo_calibration.bas`](https://github.com/teuler/robotling2/blob/main/code/mmbasic/rbl_servo_calibration.bas) hilft bei der Kalibrierung der Beinsensoren. Das Programm benötigt die API-Bibliothek [`rbl_lib.bas`](https://github.com/teuler/robotling2/blob/main/code/mmbasic/rbl_lib.bas), in der alle Grundfunktionen des Roboters zusammengefasst sind (siehe auch [Program versions using `rbl_lib.bas`](https://github.com/teuler/robotling2/blob/main/code/mmbasic/readme.md#program-versions-using-rbl_lib)).
+
+Das Kalibrierungsprogramm gibt zwei Zeilen MMBasic-Programmcode aus, die entweder in ein Stand-alone-Programm oder in `rbl_lib.bas` übernommen werden müssen. Die entsprechenden Programmzeilen erkennt man anhand der Variablennamen:
+```
+Dim integer _serv_range_us(1,2)  = (899,1600, 1149,1800, 1869,2065)
+Dim integer _serv_range_deg(1,2) = (-40, 40, -40, 40, -20, 20)
+```
 
 ### MicroPython
 
