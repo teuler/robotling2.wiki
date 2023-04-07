@@ -18,7 +18,7 @@ Verschiedene Typen von Sensoren kommen hierfür in Frage. Am [Sensorport](https:
 "Time-of-flight"-Sensoren messen den Abstand über die Laufzeit eines kurzen Infrarotpulses. Diese Sensoren gibt es in verschiedenen Ausführungen, die sich meist im Messbereich, der Messgenauigkeit und dem Ausgangssignal unterscheiden. 
 
 Die **Sensoren des Typs [irs16a](https://www.pololu.com/product/4064) von Pololu** messen Distanzen bis zu 50 cm und geben diese über die Pulsbreite eines digitalen Signals zurück. Sie benötigen jeweils nur einen digitalen Pin, was wertvolle Analogpins spart - von denen hat der Pico nur 3 verfügbar. 
-Die Verkabelung ist unten gezeigt: Das rote Kabel geht von 5V zum VCC-Pin des rechten Sensors, und von dort aus gehen Drahtbrücken zu den VCC-Pins der beiden anderen Sensoren. Das schwarze Kabel (GND) ist in analoger Weise verdrahtet. Die 3 weißen Kabel gehen zum jeweiligen Ausgangspin der Sensoren. Sie sind an D0, RX und TX angeschlossen, die als digitale Eingänge konfiguriert werden. Die STL-Datei für den entsprechenden Halter findet man [hier](xxx).
+Die Verkabelung ist unten gezeigt: Das rote Kabel geht von 5V zum VCC-Pin des rechten Sensors, und von dort aus gehen Drahtbrücken zu den VCC-Pins der beiden anderen Sensoren. Das schwarze Kabel (GND) ist in analoger Weise verdrahtet. Die 3 weißen Kabel gehen zum jeweiligen Ausgangspin der Sensoren. Sie sind an D0, RX und TX angeschlossen, die als digitale Eingänge konfiguriert werden. Die STL-Datei für den entsprechenden Halter findet man [hier](https://github.com/teuler/robotling2/blob/main/printed_parts/sensor_adapter_tof_pololu.stl).
 
 Abb. 3.2 - "Time-of-flight Distanzsensoren|
 :--|
