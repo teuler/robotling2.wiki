@@ -13,6 +13,12 @@ Das Display zeigt verschiedene Werte an, darunter den Batteriestand, welcher "Ty
 
 ## Kalibrierung der Beinstellung
 
+### MMBasic
+
+Das Programm [`rbl_servo_calibration.bas`](https://github.com/teuler/robotling2/blob/main/code/mmbasic/rbl_servo_calibration.bas) hilf bei der Kalibrierung der Beinsensoren. Das Programm benötigt die API-Bibliothek [`rbl_lib.bas`](https://github.com/teuler/robotling2/blob/main/code/mmbasic/rbl_lib.bas), in der alle Grundfunktionen des Roboters zusammengefasst sind (siehe auch [hier](https://github.com/teuler/robotling2/blob/main/code/mmbasic/readme.md#program-versions-using-rbl_lib).
+
+### MicroPython
+
 Ein kurzes [MicroPython-Skript](https://github.com/teuler/robotling2/blob/main/code/micropython/calibrate_servos.py) hilft bei der Kalibrierung der Bein- bzw. Servopositionen. Mal lädt es in den Editor der Wahl und führt es in der REPL direkt auf dem Mikrocontroller aus. Es fragt nacheinander alle Servos und deren Extrempositionen ab; man kann die aktuelle Position dann jeweils bestätigen (`y`) oder durch die Eingabe eines positiven oder negativen Betrags in Mikrosekunden korrigieren.
 
 Am Anfang des Skripts erwartet es die folgende Informationen:
