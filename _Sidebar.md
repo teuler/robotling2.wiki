@@ -12,7 +12,7 @@
 5.2 CO2-Wächter ([DE](https://github.com/teuler/robotling2/wiki/CO2-W%C3%A4chter) | EN)  
 6. Galerie ([DE](https://github.com/teuler/robotling2/wiki/Galerie) | EN)  
 7. Software - MMBasic  
-7.1 Running MMBasic (DE | [EN](https://github.com/teuler/robotling2/wiki/Running-the-robot-with-MMBasic))  
+7.1 MMBasic zum Laufen bringen ([DE](https://github.com/teuler/robotling2/wiki/MMBasic-zum-Laufen-bringen-...) | [EN](https://github.com/teuler/robotling2/wiki/Running-the-robot-with-MMBasic))  
 7.2 Kommentare zum Programm ([DE](https://github.com/teuler/robotling2/wiki/Kommentare-zum-MMBasic-Programm) | EN)  
 7.3 Robotling API ([DE](https://github.com/teuler/robotling2/wiki/Robotling-API-(MMBasic)) | EN)  
 7.4 Building PicoMite MMBasic (DE | [EN](https://github.com/teuler/robotling2/wiki/Building-the-PicoMite-MMBasic-firmware))     
