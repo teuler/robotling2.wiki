@@ -15,7 +15,7 @@ Das Display zeigt verschiedene Werte an, darunter den Batteriestand, welcher "Ty
 
 ### MMBasic
 
-Das Programm [`rbl_servo_calibration.bas`](https://github.com/teuler/robotling2/blob/main/code/mmbasic/rbl_servo_calibration.bas) hilf bei der Kalibrierung der Beinsensoren. Das Programm benötigt die API-Bibliothek [`rbl_lib.bas`](https://github.com/teuler/robotling2/blob/main/code/mmbasic/rbl_lib.bas), in der alle Grundfunktionen des Roboters zusammengefasst sind (siehe auch [hier](https://github.com/teuler/robotling2/blob/main/code/mmbasic/readme.md#program-versions-using-rbl_lib).
+Das Programm [`rbl_servo_calibration.bas`](https://github.com/teuler/robotling2/blob/main/code/mmbasic/rbl_servo_calibration.bas) hilf bei der Kalibrierung der Beinsensoren. Das Programm benötigt die API-Bibliothek [`rbl_lib.bas`](https://github.com/teuler/robotling2/blob/main/code/mmbasic/rbl_lib.bas), in der alle Grundfunktionen des Roboters zusammengefasst sind (siehe auch [hier](https://github.com/teuler/robotling2/blob/main/code/mmbasic/readme.md#program-versions-using-rbl_lib)).
 
 ### MicroPython
 
