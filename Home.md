@@ -57,9 +57,14 @@ _Cover picture(s): Heise-Verlag. Editor: Carsten Wartmann._
 ├───code                           
 |    ├───mmbasic                   MMBasic code
 |    └───micropython               MicroPython code
+├───mods
+|    ├───c_otto                    MicroPython code by C. Otto
+|         └───robotling_lib
+|    └───c_wartmann                Blender files by C. Wartmann
+|         └───STL
 ├───pictures                       Pictures for WiKi
 └───printed_parts                  Printed parts, .stl, .fcstd
-     ├───FreeCAD_files 
-     ├───mods_c_otto
+     ├───FreeCAD_files             Original FreeCAD files
+     ├───mods_c_otto               Additional FreeCAD, .stl files by C. Otto
      └───deprecated               
 ```
