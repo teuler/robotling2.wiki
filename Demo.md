@@ -23,6 +23,8 @@ Dim integer _serv_range_us(1,2)  = (899,1600, 1149,1800, 1869,2065)
 Dim integer _serv_range_deg(1,2) = (-40, 40, -40, 40, -20, 20)
 ```
 
+Alternativ schreibt das Kalibrierungsprogramm eine Konfigurationsdatei `rbl.cfg` auf das interne Laufwerk `A:`. Wenn diese Datei vorhanden ist, benutzt `rbl_lib.bas` die Werte in der Datei anstatt der Standardwerte.
+
 ### MicroPython
 
 Ein kurzes [MicroPython-Skript](https://github.com/teuler/robotling2/blob/main/code/micropython/calibrate_servos.py) hilft bei der Kalibrierung der Bein- bzw. Servopositionen. Mal lädt es in den Editor der Wahl und führt es in der REPL direkt auf dem Mikrocontroller aus. Es fragt nacheinander alle Servos und deren Extrempositionen ab; man kann die aktuelle Position dann jeweils bestätigen (`y`) oder durch die Eingabe eines positiven oder negativen Betrags in Mikrosekunden korrigieren.
